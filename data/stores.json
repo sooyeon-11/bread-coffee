@@ -49457,62 +49457,6 @@
     "folderName": "카페 빵집"
   },
   {
-    "id": "1414668838",
-    "name": "노아로스팅롯데백화점광복점",
-    "address": "부산 중구 중앙대로 2",
-    "roadAddress": "부산 중구 중앙대로 2 롯데백화점광복점",
-    "region": "부산",
-    "district": "중구",
-    "subRegion": "남포/중구",
-    "lat": 35.0978,
-    "lng": 129.03669,
-    "category": "디저트",
-    "mcid": "CAFE",
-    "naverCategory": "카페,디저트",
-    "phone": "",
-    "virtualPhone": "",
-    "hours": "10:30에 영업 시작",
-    "images": [],
-    "thumbnail": "",
-    "reviews": "",
-    "naverPlaceUrl": "https://m.place.naver.com/place/1414668838",
-    "instagramUrl": "",
-    "blogUrl": "",
-    "homepageUrl": "",
-    "menus": [],
-    "microReview": "",
-    "conveniences": [],
-    "roadGuide": "",
-    "nearestSubway": {
-      "name": "남포역",
-      "exit": "8",
-      "walkTime": 1
-    },
-    "seatInfo": [],
-    "blogReviews": [
-      {
-        "title": "부산 중구 중앙동 노아로스팅 롯데백화점광복점",
-        "url": "https://m.blog.naver.com/countinstars/223976333159",
-        "name": "Counting Stars"
-      },
-      {
-        "title": "28. [부산 남포동 핫플] 영도대교와 부산항이 한눈에! 롯데백화점 광복점 옥상정원 전망 좋은 까페, ‘카페노아(Cafe Noah)’ 솔직 후기",
-        "url": "https://m.blog.naver.com/sophicare/224304472569",
-        "name": "크리티컬 케어 노트 : 간호·경제·일상"
-      },
-      {
-        "title": "[부산중구/광복동] 노아로스팅 롯데백화점 광복점",
-        "url": "https://m.blog.naver.com/tumble_roll/223514837964",
-        "name": "인생은 떼굴떼굴"
-      }
-    ],
-    "reviewTotal": 0,
-    "imageReviewCount": 0,
-    "reviewThemes": [],
-    "visitorReviews": [],
-    "folderName": "카페 빵집"
-  },
-  {
     "id": "2091662610",
     "name": "밀집",
     "address": "부산 연제구 월드컵대로73번길 4",
@@ -85523,6 +85467,3556 @@
           "https://pup-review-phinf.pstatic.net/MjAyNjEwMjRfMjMy/MDAxNzkyODI0NzcyNDgx.fcIffCjl1sCdpBxziE8nbd4keWYoa4NehRxZKBc_X-Eg.xBqhmIyLPFJ3Emeae6IxDvwdJJho5EMN04cYi1fVQvwg.JPEG/20261021_100036.jpg.jpg?type=w1500_60_sharpen"
         ],
         "author": "attain"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1679014148",
+    "name": "심미안",
+    "address": "부산 해운대구 청사포로 70-29",
+    "roadAddress": "부산 해운대구 청사포로 70-29 심미안",
+    "region": "부산",
+    "district": "해운대구",
+    "subRegion": "해운대",
+    "lat": 35.1617175,
+    "lng": 129.1886999,
+    "category": "카페",
+    "mcid": "SHOPPING",
+    "naverCategory": "차,커피",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "21:00에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20230428_193/1682665479049hNinC_JPEG/IMG_4806.jpeg",
+      "https://ldb-phinf.pstatic.net/20230428_233/1682665562435bwONn_JPEG/IMG_4953.jpeg",
+      "https://ldb-phinf.pstatic.net/20230428_26/1682665773071SFfSN_JPEG/IMG_4969.jpeg",
+      "https://ldb-phinf.pstatic.net/20230428_21/1682665585734oOwfD_JPEG/IMG_5681.jpeg",
+      "https://ldb-phinf.pstatic.net/20230428_168/1682665772994xkFwl_JPEG/IMG_5676.jpeg",
+      "https://ldb-phinf.pstatic.net/20230428_28/1682665585718Ybzun_JPEG/IMG_5675.jpeg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20230428_193/1682665479049hNinC_JPEG/IMG_4806.jpeg",
+    "reviews": "방문자 리뷰 287",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1679014148",
+    "instagramUrl": "https://www.instagram.com/sim.mi.an",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [
+      {
+        "name": "말차젠자이",
+        "price": "14000",
+        "image": ""
+      },
+      {
+        "name": "말차눈꽃빙수",
+        "price": "13000",
+        "image": "https://ldb-phinf.pstatic.net/20230612_58/1686505097067zi5sv_JPEG/IMG_5749.jpeg"
+      },
+      {
+        "name": "말차 서월",
+        "price": "12000",
+        "image": ""
+      },
+      {
+        "name": "말차 담수",
+        "price": "19000",
+        "image": ""
+      },
+      {
+        "name": "말차 료송",
+        "price": "29000",
+        "image": "https://ldb-phinf.pstatic.net/20231029_264/1698572342979zn8Tn_JPEG/3472510802753120316_20230624190715147.jpeg"
+      },
+      {
+        "name": "말차라떼",
+        "price": "7500",
+        "image": ""
+      },
+      {
+        "name": "말차밀크티",
+        "price": "7500",
+        "image": ""
+      },
+      {
+        "name": "말차초코(latte)",
+        "price": "8000",
+        "image": ""
+      },
+      {
+        "name": "말차유자(tea/ade)",
+        "price": "8000",
+        "image": ""
+      },
+      {
+        "name": "말차매실(tea)",
+        "price": "8000",
+        "image": ""
+      }
+    ],
+    "microReview": "",
+    "conveniences": [
+      "노키즈존",
+      "포장",
+      "무선 인터넷",
+      "남/녀 화장실 구분"
+    ],
+    "roadGuide": "해운대구 마을버스 2번-청사포입구 하차\n해운대구 마을버스 10번-새터 하차",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "[부산 청사포 카페] 스카이캡슐 뷰 말차 전문점 &#39;심미안&#39; 내돈내산 | 4탄 일본 감성 디저트 & 주차 꿀팁",
+        "url": "https://m.blog.naver.com/akobako_yum/224490780677",
+        "name": "아코바코랑 폴짝폴짝"
+      },
+      {
+        "title": "[부산/카페] 고즈넉한 분위기의 말차 카페 &#39;심미안&#39;",
+        "url": "https://m.blog.naver.com/parkha9753/224494618119",
+        "name": "철암이의 어쩌다보니 방탈출"
+      },
+      {
+        "title": "부산 해운대 청사포 말차카페: 심미안(격불말차라떼, 화과자)",
+        "url": "https://m.blog.naver.com/nutsluv/224487756567",
+        "name": "뜨리고노's"
+      }
+    ],
+    "reviewTotal": 287,
+    "imageReviewCount": 217,
+    "reviewThemes": [],
+    "visitorReviews": [
+      {
+        "body": "말차눈꽃빙수 맛있어요 ㅎㅎ\n분위기도 아늑하고 말차 좋아하신다면 추천 🍃💚",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjNfMTIx/MDAxNzk1NDI1MDQ1MTg2.lJx3wuMdOijrWqL6WS7LZuSGF3CFO5TKeLeeQ5wSBEAg.k3YFHumb0y3KTE8cFdI9o9oqbu11uYz3LnEHjIqoRIMg.JPEG/6EEB1877-550C-4CEF-87DF-F96B472BC405.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "민초댄당"
+      },
+      {
+        "body": "분위기 넘 좋아서 서울 돌아가기전에 또 방문 했는데 \n손님 가득 웨이팅이 가득해서 테이크아웃 했어요! \n걸어가면서 먹어도 행복한 맛!!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTdfNDQg/MDAxNzk0OTE4MjQzOTQz.giSmExPV_qo95EYClgBsFnecHXtzWHrCAAZSaf-L3cIg.Bj8lEFKjdrQv__izgBm4M4nYLrEmuEqKKc9UpI-qXOkg.JPEG/IMG_3098.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "레나레나시레나"
+      },
+      {
+        "body": "오랫만에 방문했는데 내부 공간이 여전히 좋네요.말차전문 매장이다보니 제대로 말차를 즐길고 싶을땐 여기 추천하고싶네요.^^.",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDJfMTIy/MDAxNzkwOTQ4NDg1NjI0.8BR1KBHQH63Xtn2QsJ9rkf21Tile7pJ_Ew0lb439xV4g.nFUnoQjQrji-vu9amDFjhPNoVGSyhiLBusT1oqT_nxgg.JPEG/20261002_134144.heic.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDJfMjY5/MDAxNzkwOTQ4NDg1NTc0.PCSol5t_-tYtOv8oyAp8dd1IRpgHvW2i452g_lDGURwg.OX08bRaPGQoTLE26Bx7knttSEOtxUIx8Mt4PEJ1eLBIg.JPEG/20261002_134140.heic.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDJfMTQ5/MDAxNzkwOTQ4NDg1NzM4.qnxERjUFHwiBdgeoBkDalAHkjWIaB0L5XyBl2wnNiOwg.6zcx4A4LOKZGMjfZ8j_4G21qHAu9Toh_8R7mFYgv5Pog.JPEG/20261002_143157.heic.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "mri****"
+      },
+      {
+        "body": "분위기가 너무 좋았던 심미안 다음에도 재방문하고 싶네요",
+        "images": [],
+        "author": "하품이아빠"
+      },
+      {
+        "body": "쉼을 느낄 수 있는 심미안 청사포 바다가 보이고 조용한 가운데 녹차를 즐길 수 있어 편하게 쉬다 갑니다.",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjNfNjkg/MDAxNzkwMTM0ODE3ODcy.bfIlP13IsyYr_MXtdPcvT3rzaA_zQO_ftZFMiqQkogUg.8A76Qrb31WFabXR72PSPrvBxguE3hhZZ4uV7T7gQs8sg.JPEG/20260923_112646.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjNfMjE1/MDAxNzkwMTM0ODE3OTQy.SplCdKDl0VB8FrL8ZqjyqBW3Ln2PZxCMqYU4JgzoS0Mg.gqxE7bsxYMqg8npPCeIh2gAtAeN3EmByIPbFsVW0knog.JPEG/20260923_112706.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "딜리셔스브릴란떼"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1480283420",
+    "name": "딥플로우 해리단길점",
+    "address": "부산 해운대구 우동1로20번길 37",
+    "roadAddress": "부산 해운대구 우동1로20번길 37 1층 DEEP FLOW",
+    "region": "부산",
+    "district": "해운대구",
+    "subRegion": "해운대",
+    "lat": 35.1646074,
+    "lng": 129.1584096,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "0507-1368-6337",
+    "hours": "19:00에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20260205_54/1770274993838uHlKI_JPEG/IMG_0093.jpeg",
+      "https://ldb-phinf.pstatic.net/20230328_26/1679956699376fbRw1_JPEG/6F83579D-8FBA-49B7-810F-088D86BF7985.jpeg",
+      "https://ldb-phinf.pstatic.net/20260822_25/1787366788580oqU8j_JPEG/IMG_1402.jpg",
+      "https://ldb-phinf.pstatic.net/20260301_67/1772348281734keh2P_JPEG/IMG_1994.jpeg",
+      "https://ldb-phinf.pstatic.net/20260325_47/1774413918857Lt3hU_JPEG/IMG_9078.jpeg",
+      "https://ldb-phinf.pstatic.net/20230622_113/1687415995037GNLdp_JPEG/KakaoTalk_20230622_153937253.jpg",
+      "https://ldb-phinf.pstatic.net/20261129_219/1795930315007oBCqf_JPEG/773D44DB-AC8B-4555-9BC6-267DEDD0A724_1_102_o.jpg",
+      "https://ldb-phinf.pstatic.net/20261129_67/1795930320482OVf1n_JPEG/F55D660E-A8B3-4FA1-B2D4-9EFE2593BF95_1_102_o.jpg",
+      "https://ldb-phinf.pstatic.net/20261129_134/1795930619031nGpka_JPEG/6F596D3E-34F5-4293-A8AE-F77A93350875_1_102_o.jpg",
+      "https://ldb-phinf.pstatic.net/20261129_38/1795930623063GY4WW_JPEG/C2822BB9-3F55-4AF7-A562-FCE6340273C1_1_102_o.jpg",
+      "https://ldb-phinf.pstatic.net/20230622_166/1687416258644uGCge_PNG/Beige_Green_Modern_Minimal_Coconut_Oil_Label_%283_%A1%BF_3in%29_%28%C6%F7%BD%BA%C5%CD%28%BC%BC%B7%CE%29%2842%A1%BF59.4cm%29%29_%28299.png",
+      "https://ldb-phinf.pstatic.net/20261129_109/1795927482345p7FoM_JPEG/edited-1795927480122-0.jpg",
+      "https://ldb-phinf.pstatic.net/20261129_248/1795927748801ik6Ur_JPEG/01B68FD3-13D7-4B6C-A510-5E16DA897E1F_4_5005_c.jpg",
+      "https://ldb-phinf.pstatic.net/20261129_105/1795927767251gwGNL_JPEG/575AA105-B596-4BC5-94BA-1E603250AAA7_4_5005_c.jpg",
+      "https://ldb-phinf.pstatic.net/20261129_266/1795931118417w5A0h_JPEG/E5E822EE-2550-4C37-9E00-EE0DCE93DAD4_1_105_c.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20260205_54/1770274993838uHlKI_JPEG/IMG_0093.jpeg",
+    "reviews": "방문자 리뷰 2,883",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1480283420",
+    "instagramUrl": "https://www.instagram.com/deepflow_coffee",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "아늑한 공간에서 즐기는 커피 한 잔",
+    "conveniences": [
+      "무선 인터넷",
+      "포장",
+      "간편결제",
+      "주차"
+    ],
+    "roadGuide": "부산광역시 해운대구 우동 532-22 1층\nDEEP FLOW COFFEE입니다.\n해리단길 구 해운대역주차장 무료 이용\n\n대중교통 이용시 해운대역 2,4번출구로 나오셔서 해리단길 입구로\n들어오셔서 첫번째 도로에서 오른쪽으로 오시면 찾으실 수 있습니다.",
+    "nearestSubway": {
+      "name": "해운대역",
+      "exit": "4",
+      "walkTime": 2
+    },
+    "seatInfo": [
+      {
+        "name": "테라스",
+        "description": ""
+      }
+    ],
+    "blogReviews": [
+      {
+        "title": "부산 해운대 해리단길 대표 로스터리카페 핸드드립 커피 맛집 딥플로우",
+        "url": "https://m.blog.naver.com/ban05033/224504819753",
+        "name": "Wooya blog"
+      },
+      {
+        "title": "해리단길카페 딥플로우커피, 해운대에서 만난 핸드드립 맛집",
+        "url": "https://m.blog.naver.com/bluesky7290/224477818403",
+        "name": "♡ 민슐랭의 맛집투어 ♡"
+      },
+      {
+        "title": "[해운대/딥플로우커피 해리단길점] 해운대 대표 로스터리카페 딥플로우커피 해리단길점",
+        "url": "https://m.blog.naver.com/wnh917/224478044601",
+        "name": "HYONG"
+      }
+    ],
+    "reviewTotal": 2883,
+    "imageReviewCount": 2047,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "분위기",
+      "서비스",
+      "메뉴"
+    ],
+    "visitorReviews": [
+      {
+        "body": "가을비 내리던 오후, 지인들과 함께 방문한 딥플로우커피 해리단길점.  비 오는 날에는 입구 쪽 테라스 자리가 정말 운치 있더라고요. 투명한 창에 떨어지는 빗방울을 바라보며 커피를 즐겼어요.\n\n콜드브루 아메리카노, 라떼, 시그니처 브루잉을 주문했는데 모두 맛있었어요. 특히 직원분이 추천해 주신 꽃향기 시그니처 브루잉은 와인잔에 제공되어 더욱 특별했답니다.\n\n",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTVfMjI2/MDAxNzk0NzM2MjI1ODM0.LcnFcaj7x28vYTCRMIfMu7ssTnG1ZxIrB68dKNU56Yog.EnoM-CFcJ6UMdunPIuudAx3UWZhMjw3sWkytc3JEH30g.JPEG/20261109_150955.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTVfMjAz/MDAxNzk0NzM2MjI1Nzcy.7U0VW1ErNjPqmdrconFEvYSfBEPgmf5jHyQLgT9Miywg.ysphfAQkJvx6KKfLghjjOrS7edzVrBrwrQCHMj3ZJSgg.JPEG/20261109_151006.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTVfMTEx/MDAxNzk0NzM2MjI1ODIw.qabyTe9SCoCKwX72EBXz4aYwIRtQbElzdpRuYMMK5Fsg.0mX3GK6DUHScVLoKfcksdsdPYvdIXW2NSl0AuuJ8N5gg.JPEG/20261109_150959.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "미소CS"
+      },
+      {
+        "body": "시그니처 브루잉을 마셨는데 와인잔에 담겨 나와서 분위기까지 좋았어요! ☕️\n잔 하나에도 감성이 느껴지더라구요. 무엇보다 티라미수가 정말 찐이었어요…🥹 베이킹하시는 엄마두 너무 맛있다고,,,\n부드럽고 맛있어서 계속 생각나는 맛! 커피와 디저트 조합이 참 좋았던 곳이에요 ㅎㅎ",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTNfMTQ1/MDAxNzk0NTU4MzUxNDcx.mWFXLg8zQdEV1BZ88gQknqLt21dGEAxxAqO_AdNEFSYg.dCfSahh0A5jz_JEJHEha0GPMMGtbw0_XuH44cjZZGIYg.JPEG/EAECF909-D30F-43EC-9BE9-0E3D6EA56142.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTNfMjEg/MDAxNzk0NTU4MzUxNDg3.gRB-JTQC4W8z0uq38c-1S-oRlTFq6RmFLV8fDyiZb4Yg.wN07Ox8l4I-S1l1SO2qIGGWkDU38EXifzFjhFWVrlBAg.JPEG/8AC85329-C212-4B21-A84D-A09240E21C03.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTNfNjAg/MDAxNzk0NTU4MzUyNDM3.ROp5R8AcV23bT0VsoO78qSUelpYYqWZXdoGgyLNBmhQg.GOYjaqaZt_0_VMTG2V9PpDTpmzSaG1XXt1wBRB8uYDQg.JPEG/921872EC-1677-44BD-B9FD-545B04121C91.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "맛집은못참지77"
+      },
+      {
+        "body": "커피 맛 나는거 마시러 다니는게 소소한 나를 위한 사치라고 해야 하나? \n해리단길 의외의 커피숍을 찾았다. \n그리 자주 해리단길 와도, 들어 와 볼 생각은 못했다~ 인테리어 평범하고, 팬시하지 않은 커피숍이라 그랬을까? \n한결같이 이 위치에 있고, 한결같이 사람이 있는 이유가 단연, 커피맛이었구나. \n바리스타도 커피 맛나게 내리는 소신있는 커피숍이네~ \n\n",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTlfMTEz/MDAxNzk1MDY4NDAyNjE0.GANEwsfLlSbT_zbE89E62Rxiyjv9Evt6yYdClEOygaMg.KItuFK6DRjgbjmG3WmKDOYRu_Ygt1JCXHZUYZ527Zl8g.JPEG/2FA1BB0D-E5F4-4B29-B269-5F1432358EB6.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTlfMjI0/MDAxNzk1MDY4NDAyODIy.J8oKY5W95H4X5gDGVAjrR7FAPtFZ4qqwGyAHhlC1HaAg.6c-usr9tHM1YxKuex_w7c4LG-8Feh-YKkCaSHaF3EdMg.JPEG/85DB9DB6-C6ED-44B8-BDC0-A446101C2C0C.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTlfMjUx/MDAxNzk1MDY4NDAzODQx._E_JGBYWNwWoJgJgKufi3VUV6WWGwMD1jlo2n83BM-Qg.Er_pEK0yYdLAgErKKRXNRUQ5zcTjEdl8kLsZfujYnVYg.JPEG/0A292CC4-85F6-4B88-9389-9C96A2A19869.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "챙기래이"
+      },
+      {
+        "body": "부산 여행 마무리로 맛있는 드립커피가 마시고 싶어 해리단길 카페 찾아왔어요!\n지하철역 가까워서 접근성도 좋고 야외테이블 앉으니 해리단길 구경하며 커피맛 즐기기 좋네요! \n드립커피 넘 부드럽고 맛있습니다! 딥라떼도 굿굿!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTVfODcg/MDAxNzk0NzEzMDc4NjQ3.kSzTYhrjg6o4RDGKQrlTOCYRq9VYNX1rOhdJFOJMC2Eg.2hMEawQ8-5fnbiroWpp8HcC8onjft2FL-JOprV0HTEAg.JPEG/8E2011BB-0B8D-4A1E-B800-41F9F8A57942.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTVfNDEg/MDAxNzk0NzEzMDc4NTIw.Mq-jXC8amaoY3eBtG97IXpsbK0RRLn9CKZJtAifFfo4g.-uL0Bi6E4MeHaY2aatVDtIwijIP_UetKSeykgIz7uLgg.JPEG/B79AF427-949D-47EA-B291-CF0700516501.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "ori****"
+      },
+      {
+        "body": "남편이랑 아이랑 여행와서 들렸는데 일단 사장님께서 너무 친절하시구 뷰도 너무좋구 커피원두 종류도 엄청많구요 무엇보다도 로스터리 전문점답게 커피향과맛이 끝장납니다😋😋😋 전 브라질헤이즐넛초코를 마셨는데 달달하니 풍부한 초코향과 기분좋은 모닝커피로 하루를 시작할수있었네요😊 부산와서 마신 커피중 탑이예요🫶 원두도 살수있어서 여러종류도 구매도 가능하고 너무",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTdfMjg1/MDAxNzk0ODgzNjc5MTAx.osSn8YzqEIHC_5ZKxAecjV1IV6PjtngLdL-6UGC1sNIg.msnfjEksHR8skG9N4ZEPMmuRSX0-dIhHsB95U-2ECPcg.JPEG/20261117_113741.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTdfMyAg/MDAxNzk0ODgzOTA2MDE5.4WnyUvgomEAhKuhCUPKw1DuA7Pwa5cST3YW3EMLIbNUg.GtWxF2z62v6-8WEOANapobm_13JQBcuUuNf2o8QMYjIg.JPEG/20261117_115133.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "미륵비"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1088209226",
+    "name": "카페히토",
+    "address": "부산 해운대구 우동1로20번길 56",
+    "roadAddress": "부산 해운대구 우동1로20번길 56 1층",
+    "region": "부산",
+    "district": "해운대구",
+    "subRegion": "해운대",
+    "lat": 35.1649547,
+    "lng": 129.159377,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "0507-1487-1500",
+    "hours": "16:55에 라스트오더",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20261026_78/1793005520792AnliF_JPEG/IMG_5245.jpg",
+      "https://ldb-phinf.pstatic.net/20261021_282/1792574599138qPwo1_JPEG/E30E046F-0050-476C-A9EF-B224E08DAA68.jpg",
+      "https://ldb-phinf.pstatic.net/20261026_57/179300552026776LhB_JPEG/IMG_5243.jpg",
+      "https://ldb-phinf.pstatic.net/20261026_298/1793005520452CrQb7_JPEG/IMG_5239.jpg",
+      "https://ldb-phinf.pstatic.net/20261115_233/1794712260480FEkfd_JPEG/DE03A3B7-C9EA-48F6-9ECA-51D59F3D742B.jpg",
+      "https://ldb-phinf.pstatic.net/20261115_232/1794712251194xqcij_JPEG/C1397594-5164-4266-B6DF-B0F6C5D210AD.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20261026_78/1793005520792AnliF_JPEG/IMG_5245.jpg",
+    "reviews": "방문자 리뷰 837",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1088209226",
+    "instagramUrl": "",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "교토말차라떼의 깊은 여운",
+    "conveniences": [
+      "남/녀 화장실 구분",
+      "무선 인터넷",
+      "포장",
+      "간편결제",
+      "반려동물 동반"
+    ],
+    "roadGuide": "따로 주차시설이 마련되어 있지 않습니다.\n근처에 해운대역 공영주차장을 이용바라겠습니다.",
+    "nearestSubway": {
+      "name": "해운대역",
+      "exit": "4",
+      "walkTime": 4
+    },
+    "seatInfo": [
+      {
+        "name": "단체석",
+        "description": "최소 4명 ~ 최대 10명"
+      },
+      {
+        "name": "테라스",
+        "description": ""
+      },
+      {
+        "name": "루프탑",
+        "description": ""
+      }
+    ],
+    "blogReviews": [
+      {
+        "title": "[해리단길 카페히토] 교토 감성 해운대 해리단길 카페",
+        "url": "https://m.blog.naver.com/minglee1712/224500394640",
+        "name": "홈바이밍inBUSAN"
+      },
+      {
+        "title": "부산 해리단길 감성 카페 카페히토 일본풍 작은 정원이 매력적인 카페",
+        "url": "https://m.blog.naver.com/ddokddok_1719/224506217210",
+        "name": "시작이 반, 우리집 데일리 노트"
+      },
+      {
+        "title": "부산 해리단길카페 추천-시그니처 커피메뉴가 있는 히토(최애 카페 등극)",
+        "url": "https://m.blog.naver.com/hyj2095/224500381933",
+        "name": "하트윈스"
+      }
+    ],
+    "reviewTotal": 837,
+    "imageReviewCount": 341,
+    "reviewThemes": [
+      "만족도",
+      "맛",
+      "분위기",
+      "서비스",
+      "메뉴"
+    ],
+    "visitorReviews": [
+      {
+        "body": "부산 휴가왔다가 들렀어요! \n해리단길 처음 왔다가 특별한 메뉴에 끌려서 들렀어요. \n맛있는 디저트 종류와 말차 라떼 메뉴 있었어요. \n카페 내부는 좀 협소하지만, 안추우면 기찻길 쪽으로 야외 좌석에 앉을 수 있어요!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjJfMjg4/MDAxNzk1MzI1Njc3ODE3.lCyNt0HVkDf6LIQJ8Ml2NrBUijaFbglfyH1sHarBeOMg.oO_j29SAIRTpldPCBlNUww2C12mkTModZ4LeKXx-xkEg.JPEG/IMG_9481.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjJfNDAg/MDAxNzk1MzI1Njc3NzI0.S_2zTLrKawYR0Zauk9vDfeZg9ujwI3aUMpDI5xBW6qcg.nA53_U4cVnnWvVb4bHOo1xdaBjE3ZNZ18bSrIMd2KXYg.JPEG/IMG_9482.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjJfMTc4/MDAxNzk1MzI1Njc3NTU3.hFx0Ife8ZnysfM1xRZBhiGNmTqtNSIF4sTikTxXfwsAg.LvPLXDoNvurNd2MluFtqi8WBUg5gN9lvEKKewUEnR7sg.JPEG/IMG_9483.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "뉴윰911"
+      },
+      {
+        "body": "겨울이 다가오는데 늦가을이  느껴지는 날이었던\n나는 해운대에 왔지만 일본인지 한국인이 묘한 느낌덕에\n일본가고 싶다 노래부르던 순간 진짜 일본인관광객의 등장!\n시그니처 커피선택마저 괜찮았던 곳.\n\n#오늘클립챌린지",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDdfODgg/MDAxNzk2NjUzMjA3ODc4.k77Hf1vlJCAM_guWIn_qWzHEn0I-FrEAWDKXcouUCNog.n1mYhOUFzjLbVW3etfYdQhFYjcf3HWz9gmd6k0_kdn0g.JPEG/20261129_154252.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDdfMjU1/MDAxNzk2NjUzMjA3ODM1.YN_-U77n7QrvOIhCnPe1-JbfgE6hy2pGPqu3bnx5t_wg.sorj3M4F73sEL8GlaGlEa5ltjonR4o1bY8yrqyGdWOUg.JPEG/20261129_155428.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDdfMjQ0/MDAxNzk2NjUzMjA4MTQ3.UemNX9WQGAa7QlwZGKRreJOjCeY1hYcolXq0pJ_JyTgg.vpSoKIVgwtYErvV8k3cXkhKHBuWf50w5rb9kzIqZur0g.JPEG/20261129_154512.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "everyday jjoo"
+      },
+      {
+        "body": "새로생긴 카페라 놀러왔어요!! \n디저트도 너무너무 맛있고, 커피가 정말 맛있고 특이하네요 🩷🩷\n다음번엔 , 손님 모시고도 와봐야겠어요 !! \n여긴 와서 먹어봐야 알아요!! \n특이하면서 맛있는 커피 있는곳 🩷🩷🩷🩷",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTFfMjM1/MDAxNzk0Mzc0NjM5NDY0.MPkxhmHXbgCD70lAOUA0WxM8NJ609DCPjP6TvTgrgZIg.3Xoink0Jh6IYSUUrc396f4D02fcdnFq5t6qQTf34GF8g.JPEG/9831B9EC-9877-4D41-A9B7-94A4CF0D41B8.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTFfOTEg/MDAxNzk0Mzc0NjM5NjUz.h3Hn0RuS91Z8oGrN4-_z32-TmqCTW3uExHy0xMKxjlIg.Nva-uKXLBuhgLoalX6BRkCNIMVJTdpiPmKXy_r79MKIg.JPEG/117E28C8-F097-4A0B-8665-44F128F58020.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTFfMTI4/MDAxNzk0Mzc0NjQwOTQz.3Aw4kGPokG4BpTdo9a3rclqS-3y9bVsCPJLmA_MNHNMg.kerjiflABrcMjl9dk9EEU8BwDTmfwZV11qAtQiaVJC4g.JPEG/0A17621A-BDE1-4BF9-A877-F81064BD74C9.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "dud****"
+      },
+      {
+        "body": "빨강떡볶이 가는길에 너무 감성 넘치는 카페가 있어서 킵해놓고 다음날 가보았어요~\n음료도 맛있고 디저트도 너무 맛있어요~\n분위기도 좋고 친절하시고 자그마한데 아기자기해요^^\n또 가고 싶네요~ 해리단길에 다른 상호 카페 또 있다고 알려주셔서 거기도 다음 여행오면 가보려구요^^",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTRfMTEy/MDAxNzk0NjQwMjU4NTgz.mSkKsqfAbr24ARpGTfkztZ8pREK5Spwizt6GFWeUvK4g.fWEf2D4MrzBOKT7BcvaItDPKR7PNigFPzhZ_BpgGaKQg.JPEG/1000016803.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTRfMjgz/MDAxNzk0NjQwMjU4NTg5.AQ-4Ey8NQ6mmso_-qregc4njjTlvxbaXvzi4ylkiV-Eg.Sh75-cT5M4zBsnMniRQdoHXBOVruTvwt2oDYhrAwl6Yg.JPEG/1000016806.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTRfMzUg/MDAxNzk0NjQwMjU4NzA0.12sVvgTo5OxPp4ZSIWmxJnZSILv1-qmwZCKLRAZyIagg.HYRLFZ6etd8Y5qh7zA6-yprhO2B7lQdAXmvYx9xD9BEg.JPEG/1000016802.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "홍이486"
+      },
+      {
+        "body": "몇일전에 갔다가 좋아서 또 왔어욤 ! 모나카 먹고싶었능데 품절되서 주문취소대찌만 말차딸기 맛잇오요 디저트먹으러 또 가려구용 :) 🙂‍↔️",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTlfMjQ2/MDAxNzk1MDE4ODg0MTEy.7ETq7lSmaKRRRszxwK06ShzXU-xPS_zUIWbcUY4ndOgg.LZ_ySRjfoKCsH18VbSnXIySVeeOZKIFTXLl9w4EGsMQg.JPEG/IMG_8724.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTlfNjkg/MDAxNzk1MDE4ODg0MDk2.JPLVuTlTcw0cAmVnxgGzPfpYBPzM7uURi_XQUwv_xiUg.weSz8Vr1uZ11SFrLARZwwFeSnr6Vh4ZR7IDJlteEpgQg.JPEG/IMG_8726.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTlfMjI4/MDAxNzk1MDE4ODg0MDg3.7XWs_A4gDyYUnFx6lhNULRGF3D5FAl1wBmuQvEbm2vQg.FOB6Dcct8U5cbBWBRx81HfeJEwPfIy3nRfhinUTTvKgg.JPEG/IMG_8720.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "강아지조앙"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1512247886",
+    "name": "오얏꽃상점",
+    "address": "부산 연제구 거제대로108번길 29",
+    "roadAddress": "부산 연제구 거제대로108번길 29 1층",
+    "region": "부산",
+    "district": "연제구",
+    "subRegion": "연제구",
+    "lat": 35.17773,
+    "lng": 129.07012,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "0507-1431-0972",
+    "hours": "20:00에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20260902_140/1788314951172EMhxE_JPEG/IMG_2898.jpg",
+      "https://ldb-phinf.pstatic.net/20260925_256/1790302867744ueWNr_JPEG/IMG_4027.jpg",
+      "https://ldb-phinf.pstatic.net/20260925_175/1790302867563lH3YC_JPEG/IMG_3658.jpg",
+      "https://ldb-phinf.pstatic.net/20241107_114/1730970213045IE87u_JPEG/%BA%CE%BB%EA_%BE%E7%C1%A4_%C4%BF%C7%C7%B8%C0%C1%FD.jpg",
+      "https://ldb-phinf.pstatic.net/20241217_41/1734399494286wPGQt_JPEG/KakaoTalk_20241217_103424847_01.jpg",
+      "https://ldb-phinf.pstatic.net/20241217_145/1734399512325jqdlj_JPEG/%BA%CE%BB%EA_%BE%E7%C1%A4_%C4%BF%C7%C7%B8%C0%C1%FD.jpg",
+      "https://ldb-phinf.pstatic.net/20261207_103/1796615450222GRD9P_JPEG/IMG_4475.jpg",
+      "https://ldb-phinf.pstatic.net/20260902_119/1788315019508KSru1_JPEG/IMG_2837.jpg",
+      "https://ldb-phinf.pstatic.net/20251201_205/1764560864991SL1Yb_JPEG/IMG_1406.jpeg",
+      "https://ldb-phinf.pstatic.net/20260925_4/1790302592992V7h3C_JPEG/IMG_3308.jpg",
+      "https://ldb-phinf.pstatic.net/20241017_252/17290908884172M4HU_JPEG/IMG_2383.jpeg",
+      "https://ldb-phinf.pstatic.net/20251230_55/1767063904104hri3P_JPEG/IMG_1931.jpeg",
+      "https://ldb-phinf.pstatic.net/20250204_151/1738636014714VFsS8_JPEG/%BF%A1%B1%D7%BB%F7%B5%E5%C0%A7%C4%A1.jpg",
+      "https://ldb-phinf.pstatic.net/20251230_192/176706411099739SYK_PNG/12F51442-9F13-4B7E-B3A9-5C6BD421EC89.png",
+      "https://ldb-phinf.pstatic.net/20241016_126/1729089873990WOKeo_JPEG/IMG_2473.jpeg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20260902_140/1788314951172EMhxE_JPEG/IMG_2898.jpg",
+    "reviews": "방문자 리뷰 203",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1512247886",
+    "instagramUrl": "https://www.instagram.com/cafe_oyat",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "수제 밀크티가 선사하는 깊은 여운",
+    "conveniences": [
+      "포장",
+      "남/녀 화장실 구분",
+      "무선 인터넷",
+      "단체 이용 가능",
+      "간편결제"
+    ],
+    "roadGuide": "오얏꽃상점 주변의 지하철역은 양정역 9번출구, 버스정류장으로는 상수도사업본부, 하마정역이 있습니다. 양정청소년수련원 건물을 찾으신 후 동원맨션이 있는 길로 100m정도 직진해서 오시면 오얏꽃상점의 마당이 보입니다:)",
+    "nearestSubway": {
+      "name": "양정역",
+      "exit": "9",
+      "walkTime": 10
+    },
+    "seatInfo": [
+      {
+        "name": "바테이블",
+        "description": ""
+      },
+      {
+        "name": "룸",
+        "description": "최소 1명 ~ 최대 5명"
+      },
+      {
+        "name": "단체석",
+        "description": "10명 이하"
+      },
+      {
+        "name": "카운터석",
+        "description": ""
+      }
+    ],
+    "blogReviews": [
+      {
+        "title": "부산시청 양정 카페 오얏꽃상점 | 거제동 브런치 디저트",
+        "url": "https://m.blog.naver.com/mmm8489/224492002580",
+        "name": "we L♡VE [ ]"
+      },
+      {
+        "title": "부산 연제구 카페 오얏꽃상점｜노을 질 때 더 예쁜 아늑한 개인카페, 로얄밀크티 후기",
+        "url": "https://m.blog.naver.com/tngusdl3929/224497432872",
+        "name": "오랑이의 취향기록"
+      },
+      {
+        "title": "부산 거제동 부산시청 근처 분위기 좋은 감성 카페 디저트 맛집, 오얏꽃상점",
+        "url": "https://m.blog.naver.com/hykslover0328/224472304956",
+        "name": "Now or Never"
+      }
+    ],
+    "reviewTotal": 203,
+    "imageReviewCount": 183,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "서비스",
+      "분위기",
+      "메뉴"
+    ],
+    "visitorReviews": [
+      {
+        "body": "라떼 오트밀크 변경가능\n카푸치노도 디카페인 변경가능~\n\n라떼와 카푸치노의 확실한 폼 차이~\n커피도 맛잇엇고 분위기도 너무 좋았어요 ♡♡\n\n책 얘기와 수다로 시간가는줄 몰랐고,\n두번째 청귤차도 직접 담근 수제청이 진하고 성큼하니 너무 맛있었어요\n\n수다로 디저트가 당겨서 시킨 딸기피스타치오타르트도 직접 만드셧다는데 커피와 궁합이 더 좋앗을거 같아요 \n딸기도 신",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDVfMTgg/MDAxNzk2NDY1NTk1MDky.upwkh1Dn25887gH5gglgyYEtJaq6LVHWMAQak5T4Gtog.GuA4lJbIvtBr12P0vASATS1cnLvqi01zJwDgK8sE9hsg.JPEG/20261205_120323.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDVfMjA2/MDAxNzk2NDY1NTk1MDgx.IAujmLohBA5LsRYsKnEzwIE5HCQZslN__739rfkyAEQg.ZWfhenEZqJMTMtdHIHOaI32X3r1JjymGGNDnkrgF9DAg.JPEG/20261205_120604.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDVfMTY0/MDAxNzk2NDY1ODc2NzMw.28RYKXdkFuZ4vzn4euYev8exMnzvSWGlc36wS8bSuycg.pLCjNKzTIT_zoEF1ICXE4WnFwHrNmmSYxE7aRF7oUCEg.JPEG/20261205_145654.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "NaYol"
+      },
+      {
+        "body": "하얀 주택 외관과 따뜻한 우드톤의 내부가 어우러져 편안하게 머물기 좋은 공간이었어요.\n창가로 들어오는 자연광과 마당이 보이는 풍경도 좋았어요.\n사장님의 친절한 디저트 설명이 기억에 남고, 좋아하는 밤이  들어간 가을밤케이크도 만족스러워요.",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDNfMTQ1/MDAxNzkzNzA4MTk2NDUz.DP3R5nubiZH_LnMhb1cp_ZyPzHYMO-iAtL72WIJE9Dog.9AiUOQQuMgdW5kJ62Lkh8DOKRi-WbjrlHzlxnPMAOOwg.JPEG/311CFD03-AE35-4FCD-867F-ABC0C0A0234A.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDNfMjkg/MDAxNzkzNzA4MTk2Mzgw.TDxAECBmEXhXD2z8L1VCst_Uxkpr1x0poovAZf0TRcgg.fibYo9k7xzX7bmOOK9phO8Q5J3hU7mE4PynO-ROhyX8g.JPEG/394BD664-6D44-4E0A-9F54-D41DA45511B1.jpeg",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDNfMjg4/MDAxNzkzNzA4MTk3NjA3.wvCgbqbjq9qZBWFwSOz47retqu8ffSfVcg84_tn58hAg.vMIZV_lOZQXYKphyELXFMcVzDgpOqirFgvcaQOHcprEg.JPEG/A0A7DFF7-BF64-401F-9DC4-DC15EF5145E5.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "놀공먹공"
+      },
+      {
+        "body": "항상 생각나는 맛있는 디저트~~♡\n샌드위치는 넘 배가 고파서 먹다말고 찍음ㅎ\n새메뉴라 첨 먹어본 감자그릴샌드위치 진짜 짱 맛나요!!\n반만 먹어도 든든!!  샤워도우라 속도 편하고\n진짜 맛있네요^^\n가을주말 여행와서 맛있는 브런치 먹으니 정말 행복해요♡♡",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTRfMjE0/MDAxNzk0NjQyOTE0MTQ3.-2VN9glVMIVk5fUrhAsMLe25ynh2cBXcJydrFl3I5QMg.JtgO7ToL8m3BY33yN02cwE1ep332p_FFYsYpaUpJnBEg.JPEG/20261114_150623.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTRfNjMg/MDAxNzk0NjQyOTE0MjE2.EQZWQ0ECYNgchYJjU8-eoPNWH-spMVfba_5MLER0PbMg.TqQjVtQnhUQv8pUReCpFIdbtq0-SPMnPpd1NNfyEMQAg.JPEG/20261114_150612.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "신다원88"
+      },
+      {
+        "body": "감자,햄 그릴샌드위치와\n디카페인커피, 딸기피스타치오케잌까지\n제가 이걸 다 먹다니요...\n진짜 너무너무 맛있어서 개 눈 감추듯\n순삭으로 먹고 동생이 시킨 토마토소세지스프를\n또 떠먹고 있는 제가 놀라운 오늘입니다\n음식 하나하나 정성가득하고\n맛은 말모말모~~~ㅎ\n가까이 살면 참새방앗간 일텐데\n그게 젤루 아쉽네요\n언제와도 찐맛집 인정입니다^^",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTRfMTU1/MDAxNzk0NjM4NTI5ODMx.2Dj8Jsj50ID4gRf7AHBrt1WHof3YDRhy4wA6h-9g3X4g.hOS2k4ChxjJqcajE0FeZIHY0AXbkg6Wti05qblhxCv4g.JPEG/20261114_134219.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTRfMjE0/MDAxNzk0NjM4NTMwMjQx.1mYWq9JaGRUF28Ao-d5NHo9jp8TbF3A7P8GxTw5c71sg.Sc911muvGRf1y3KZdrOYP7t4KBexna6y04JeguHFQJwg.JPEG/20261114_134156.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTRfNDkg/MDAxNzk0NjM4NTI5OTkz.T5gr6ok90R1BJbDkOee97jahd2ftKIlXj27Tl-Mlpgcg.mV9vBl3poeZ__embA6CDc-89FTDH7UkeqE-8CmCXWqUg.JPEG/20261114_150549.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "lov****"
+      },
+      {
+        "body": "매장 너무 이쁘고 조용하거 차분한 분위기라 편안하게 있다가 왔습니다~ 디저트랑 커피도 너무 맛있고 사장님도 엄청 친절하세요^^",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTVfMTgg/MDAxNzkyMDM3MDQ5MDg3.HblIpBw8Lp49N_eF1CjLOjhGGWnFQ6YPZEheOhvKaFkg.Q34JWF44vLWxIsquWnITIEJz1NcwRCKERWp1aC-JDXEg.JPEG/1948EF87-B52D-412A-800B-C7E27475D5B2.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTVfMjA4/MDAxNzkyMDM3MDQ5MTM0.DA5jChGQ9OE5PI6PPyDnUG5Pq6f25I1KIYzJX7um0e0g.PRKNY18tIyNDzyxYTLHlW5pkBod4-kgYF6WpfLZBzqAg.JPEG/8B65EC63-66FA-4329-BA95-D2801BD3D14C.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTVfMTU2/MDAxNzkyMDM3MDUwMzA3.SUR6oo9otT1foAOHmv1xl09G4FTbcWrzkCr-MdS4_wkg.yTMDcaz-0aW4XzQ7UjsTg3ISRB9cbUJY88MVA1JKt80g.JPEG/691D82A6-1232-417F-AAD6-4D47F62D5E9C.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "ㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇ39"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1768473259",
+    "name": "금송 덕미 해운대 해리단길점",
+    "address": "부산 해운대구 우동1로38번가길 19",
+    "roadAddress": "부산 해운대구 우동1로38번가길 19 2층 금송덕미 해리단길점",
+    "region": "부산",
+    "district": "해운대구",
+    "subRegion": "해운대",
+    "lat": 35.16482,
+    "lng": 129.15848,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "0507-1315-5820",
+    "hours": "21:00에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20260320_190/1773960761498tN46R_PNG/1000092637.png",
+      "https://ldb-phinf.pstatic.net/20261123_134/1795435894413fzJu0_JPEG/3_%C7%D8%BF%EE%B4%EB_1.jpg",
+      "https://ldb-phinf.pstatic.net/20261123_272/1795435894420RxsQo_JPEG/3_%C7%D8%BF%EE%B4%EB_2.jpg",
+      "https://ldb-phinf.pstatic.net/20261123_6/1795435894415k1v3k_JPEG/3_%C7%D8%BF%EE%B4%EB_3.jpg",
+      "https://ldb-phinf.pstatic.net/20261129_209/1795926490185Y1ew7_JPEG/7480056740051678160.jpg",
+      "https://ldb-phinf.pstatic.net/20251113_202/1762989303593ompKx_JPEG/1000009825.jpg",
+      "https://ldb-phinf.pstatic.net/20251113_171/1762989303579be50e_JPEG/1000009827.jpg",
+      "https://ldb-phinf.pstatic.net/20261129_235/17959266017861Ql5m_JPEG/3544993804147919486.jpg",
+      "https://ldb-phinf.pstatic.net/20261119_124/1795050224420n8dDU_JPEG/KakaoTalk_20261103_095139994_06.jpg",
+      "https://ldb-phinf.pstatic.net/20251113_80/17629892750946X0NF_JPEG/1000009817.jpg",
+      "https://ldb-phinf.pstatic.net/20251113_273/1762989275022GpMA3_JPEG/1000009816.jpg",
+      "https://ldb-phinf.pstatic.net/20261129_287/1795946443639IWxmm_JPEG/stollen_menu.jpg",
+      "https://ldb-phinf.pstatic.net/20241106_191/1730875170993miuXC_JPEG/KakaoTalk_20241106_150829569.jpg",
+      "https://ldb-phinf.pstatic.net/20261129_83/1795928033067ViVmO_JPEG/5074555501946923078.jpg",
+      "https://ldb-phinf.pstatic.net/20261119_109/1795050252503kgk76_JPEG/KakaoTalk_20261024_124709895.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20260320_190/1773960761498tN46R_PNG/1000092637.png",
+    "reviews": "방문자 리뷰 6,873",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1768473259",
+    "instagramUrl": "https://www.instagram.com/deokmi_haeundae",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "해운대 해리단길의 감성 충전소",
+    "conveniences": [
+      "단체 이용 가능",
+      "포장",
+      "무선 인터넷",
+      "남/녀 화장실 구분",
+      "대기공간",
+      "예약",
+      "주차"
+    ],
+    "roadGuide": "해운대역에서 금송 덕미 해운대 해리단길점 까지는 도보 1~2분 거리입니다. 지하철 2호선 해운대역 4번 출구로 나오신 후, 해리단길 방향으로 직진하시면 부산카페 덕미 해운대 해리단길점이 있습니다.\n\n금송 덕미 해리단길점은 건물 2층에 위치해 있습니다. 빨간건물 2층에 있는 부산 카페 맛집 덕미입니다. 덕미에 오셔서 유럽의 모던한 호텔을 모티브하고 해석하여 만든 디저트 카페를 즐겨보세요!\n\n주차 : 전용 주차장이 없어 해리단길 공영주차장(우동 524-16, 도보 1~2분, 24시간)을 이용해 주세요.",
+    "nearestSubway": {
+      "name": "해운대역",
+      "exit": "4",
+      "walkTime": 3
+    },
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "부산 해운대 카페 금송덕미ㅣ케이크 맛있는 해운대 카페",
+        "url": "https://m.blog.naver.com/da_j78/224504969661",
+        "name": "다정 블로그"
+      },
+      {
+        "title": "해리단길카페 고급스러운 분위기의 디저트카페 금송 덕미 해운대 해리단길점",
+        "url": "https://m.blog.naver.com/you50266/224504913974",
+        "name": "꽁이의 일상"
+      },
+      {
+        "title": "해리단길 카페 추천｜딸기 티라미수 먹어본 금송덕미 후기",
+        "url": "https://m.blog.naver.com/fox200206/224504313080",
+        "name": "쪙이 보물상자.zip"
+      }
+    ],
+    "reviewTotal": 6873,
+    "imageReviewCount": 5362,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "분위기",
+      "서비스",
+      "메뉴"
+    ],
+    "visitorReviews": [
+      {
+        "body": "지난 가을, 방문하고 좋은 기억에 다시 찾은 금송덕미!  이번에는 크리스마스를 닮은 딸기 티라미수에 반했어요. 싱싱한 생딸기와 사르르 녹는 크림, 진한 딸기 콤포트까지 한입에 먹으니 달콤한 행복 그 자체! \n\n지난번에 맛있게 마셨던 오렌지카노도 다시 주문했답니다. 유럽 호텔 라운지 같은 고급스러운 공간과 조약돌 테라스의 여유까지! 계절마다 새로운 디저트를 ",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDZfNTAg/MDAxNzk2NTI4Mjc4ODM0.y2wVXLt_41KPpsVicLCebxlRSLvpSDR_ElxqSn1ywvEg.F28ADq9Jt3-HypSXXB_fDgBskf0aI38EFGje0UHxu14g.JPEG/20261202_164617.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDZfMTk0/MDAxNzk2NTI4Mjc4ODI2.qmGsbxerKX6QhOybtWhleqd-6D4Et2Sga332WUhSLRAg.jPV4cVWEj3CA5x0pqBiofSZFtwV4mbNRYE46oJmD3Swg.JPEG/20261202_162652.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDZfNzEg/MDAxNzk2NTI4Mjc4ODAz.2eA8uKXdxSFoQPnaykXt2I_MU_Gh2U91ZRVjUe1swhcg.WsayFe92sQDg01OYkMeZBC7Sva0hCm3aeOCDAiN_ir4g.JPEG/20261202_162622.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "미소CS"
+      },
+      {
+        "body": "해리단길 금송덕미 방문했어요! 아이스 아메리카노 2잔과 크림브륄레 프렌치토스트, 오레오 치즈케이크 주문했어요. 토스트와 아메리카노 세트로 2,000원 할인까지 받아 더 만족스러웠어요. 달콤한 디저트와 커피 조합이 좋아서 해리단길 카페로 추천해요 😊\n#해운대카페#해리단길카페#크림브릴레프렌치토스트#오레오치즈케이크",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDFfNzAg/MDAxNzk2MTAyMzA2MTEw.NhFqiomc-UdrV4iqlYFL_0jmou3nAM5m9WJoCqfa3wog.Mlxbl6yS-q-puXpTryPqxaesdOx-8bG80PZ6L_GrFQ0g.JPEG/20261201_141012.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDFfMjIg/MDAxNzk2MTAyMzE0NDEz.HdR3a--7pnyFANC0gN53Dkvbke4Tzf1bWYbrrmJ7fLUg.yPIE3qZtvfUwD_7heoq4NWiK10-tH6BmGXQL4i0Xzakg.JPEG/20261201_141045.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDFfMTYx/MDAxNzk2MTAyMzIxMzUw.9LuH4I6yTQHVPotXGC3MaJKNCiMTnAD6egbDd41axu8g.c3u6ZDvKVMp_2Z35_YAe0zdP4wGCgt8UtKQIb7bU7HUg.JPEG/20261201_141059.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "시오리오"
+      },
+      {
+        "body": "#해운대카페#해리단길카페#로즈떼누아#아메리카노#로얄바닐라#딸기티라미슈\n분위기 좋구 데이트 하기 딱이에요 치즈로 된 디저트가 많구 커피는 원두를 고를수있는데 너티가 고소하고 맛있어요! 커피가 전체적으로 맛있어서 로얄바닐라 추천!드려요!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDVfMjgw/MDAxNzk2NDYwMDEwODc3.4RtU3ei_nCI9SpwsIAvsDVqSFWHdtiZBoyFTs6dFFuMg.okHqQ59yu11WyCuHkbqtCbA3lXJDbh10gAanDFb9D8sg.JPEG/70711.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDVfMjcx/MDAxNzk2NDYwMDEwNjQw.zriop9-ZhYLOUl6DJI-lnD3yMEhNEhXa4Rlh5W7y6qwg.IwXun3jwKqBeenkZLEOPvFvM4OQJ7FCt4-6qkdP1qvAg.JPEG/video_thumbnail.jpg",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDVfMjg4/MDAxNzk2NDYwMDEwOTU3.AUYF6gKBygJ9iBFnd9sJ1_sczFTLyDFktGJTILWPylog.-NXvvChYBFkk1TgljXDCSfu0OUdqNMOLvqCT3akeG8Ag.JPEG/70710.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "dbs****"
+      },
+      {
+        "body": "두번째 방문했어요! \n친구 소개로 처음 왔다 디저트 맛이 너무 좋아서 남자친구랑 또 왔어요.\n이미 맛있는 케이크로 유명한 가게 인데 제가 너무 늦게 알았나 봐요🥲\n평일에 방문하면 대기도 없고 대화하기 딱 좋을 만큼 한적해요 👍",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDdfNzYg/MDAxNzk2NjMxMTYyNDY1.q-zO3EbEkUxM1EoCTwKKQgs9ZYY6t_HTqISsFZ71sfgg.f06vCdi_UMBni-z9Ng_ymPFvGCHLQkcm1c1idljqNeYg.JPEG/334B85C9-AD71-4862-862B-1C3EB329B35C.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDdfMTk5/MDAxNzk2NjMxMTYyOTM3.ycM5AIAf43MepRrExjdpCbcCC-m8W3yAuaUS3FGvEqog.8PWY1d1fRkm-UIuN75ZCFNTpGfO8oIdrQmqh-qfDEBEg.JPEG/7780267F-7477-4CE2-A5A4-948D95C51F49.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "인상깊을때리뷰"
+      },
+      {
+        "body": "일단 제일 중요한 커피가 너무너무 맛있고, 말차치즈케이크의 말차가 진짜 진하고 맛있습니다. 케이크 위에 설탕코팅? 진짜 바삭하고 맛있어요.\n그리고 제가 샷 연하게 먹는 거 좋아하는데, 혹시나 너무 연할까봐 샷 하나 따로 챙겨주시는 서비스가 정말 .... 감동이었습니다.\n카운터 디자인도 호텔 온 것 같이 너무 매력적이고, 매장 내부도 깔끔하고 예뻐서 좋았습니",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjJfMjUz/MDAxNzk1MzE4NDc0NDk1.jdcAB4liIg4E7CAIl-nrvQkqY5HZU8M3zA4D1YjL6Y0g.ZP-yTl7DhSE8na6Mo4gOJouIFXe9jqpGe83ceMXwgmcg.JPEG/IMG_0827.JPG.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjJfNzcg/MDAxNzk1MzE4NDc0NTU3.zOj6dBBgbMVI1QWjUYg-OvIj8tZrxggRqqfUOEU1s_8g.dFe9ik3ZLrS68K07eCacM7NZrnJBVzCb-LppxPE7qKEg.JPEG/IMG_0804.JPG.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjJfNTQg/MDAxNzk1MzE4NDc0NDkx.Wep4biOSH1HOh0Yj2AEH3igpqE1ZWNLN3oISntlawPkg.wjMetMWogZ584u8hz6Q4Kt31wjVysPj8VS31VC6Et10g.JPEG/IMG_0815.JPG.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "goal0118"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1777650825",
+    "name": "듀플릿 부산 해운대 해리단길점",
+    "address": "부산 해운대구 우동1로20번길 27-13",
+    "roadAddress": "부산 해운대구 우동1로20번길 27-13 1층",
+    "region": "부산",
+    "district": "해운대구",
+    "subRegion": "해운대",
+    "lat": 35.16431,
+    "lng": 129.15762,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "0507-1466-2878",
+    "hours": "22:00에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20240521_196/17162630598689eOiH_JPEG/IMG_3494.jpeg",
+      "https://ldb-phinf.pstatic.net/20250313_50/1741860483748GcXW9_JPEG/KakaoTalk_20250313_183852784_27.jpg",
+      "https://ldb-phinf.pstatic.net/20250304_174/17410698432317x1DH_JPEG/KakaoTalk_20240703_174940593_03.jpg",
+      "https://ldb-phinf.pstatic.net/20250304_210/1741069843298Czsnc_JPEG/KakaoTalk_20240703_174940593.jpg",
+      "https://ldb-phinf.pstatic.net/20260728_253/1785220093898y1fRW_JPEG/sadsadsad.jpg",
+      "https://ldb-phinf.pstatic.net/20261120_1/1795167280363oNnuH_JPEG/fd603535-8a6d-4c07-9177-fce9e13c8f27.jpg",
+      "https://ldb-phinf.pstatic.net/20261123_242/1795410435043OVWU3_JPEG/%BB%FE%C0%CE%B8%D3%BD%BA%C4%B9.jpg",
+      "https://ldb-phinf.pstatic.net/20260701_249/1782894538906PVLgs_JPEG/KakaoTalk_20260626_160140700.jpg",
+      "https://ldb-phinf.pstatic.net/20260411_101/1775882074983PCh6w_PNG/KakaoTalk_20260411_133002464_01.png",
+      "https://ldb-phinf.pstatic.net/20260417_98/1776419433003MrW0t_JPEG/KakaoTalk_20260417_184211978.jpg",
+      "https://ldb-phinf.pstatic.net/20260417_151/1776419452014At099_JPEG/KakaoTalk_20260417_184211978_01.jpg",
+      "https://ldb-phinf.pstatic.net/20250727_44/17536131734751n7Pe_JPEG/%B5%E0%C7%C3%B8%B4%BA%EA%B7%B9%B5%E5.jpg",
+      "https://ldb-phinf.pstatic.net/20250424_73/174546254964123wp5_JPEG/%B8%D4%BD%A6%C0%CC%C5%A9.jpg",
+      "https://ldb-phinf.pstatic.net/20250424_77/1745462523888J7BN2_JPEG/%C4%BF%C7%C7%B9%D0%C5%A9%BD%A6%C0%CC%C5%A9_%281%29.jpg",
+      "https://ldb-phinf.pstatic.net/20250319_86/1742347788404Kb0zY_PNG/KakaoTalk_20250318_180726337_06.png"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20240521_196/17162630598689eOiH_JPEG/IMG_3494.jpeg",
+    "reviews": "방문자 리뷰 7,099",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1777650825",
+    "instagramUrl": "https://www.instagram.com/duplitcompany",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "브런치와 커피가 어우러진 완벽한 휴식",
+    "conveniences": [
+      "단체 이용 가능",
+      "무선 인터넷",
+      "포장",
+      "배달",
+      "유아의자",
+      "간편결제",
+      "주차"
+    ],
+    "roadGuide": "해운대역 4번출구 에서 도보로 184m(약3분) 입니다!",
+    "nearestSubway": {
+      "name": "해운대역",
+      "exit": "4",
+      "walkTime": 3
+    },
+    "seatInfo": [
+      {
+        "name": "테라스",
+        "description": ""
+      },
+      {
+        "name": "좌식",
+        "description": ""
+      }
+    ],
+    "blogReviews": [
+      {
+        "title": "연말 분위기 제대로 나는 해리단길 카페, 해운대 듀플릿 방문기",
+        "url": "https://m.blog.naver.com/skralsehd97/224503917735",
+        "name": "소소로그"
+      },
+      {
+        "title": "해리단길 크리스마스 카페 듀플릿",
+        "url": "https://m.blog.naver.com/minhyun_kim/224500485721",
+        "name": "미뇰의 one fine day❤️"
+      },
+      {
+        "title": "부산 해리단길 카페 추천, 듀플릿",
+        "url": "https://m.blog.naver.com/wlsgid3935/224491504558",
+        "name": "오늘도 앙순"
+      }
+    ],
+    "reviewTotal": 7099,
+    "imageReviewCount": 5626,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "분위기",
+      "메뉴",
+      "서비스"
+    ],
+    "visitorReviews": [
+      {
+        "body": "해운대 빛축제를 보러 왔다가 해가 지기를 기다리며 잠시 들른 해리단길! 🎄\n\n아기자기한 소품샵도 구경하고, 분위기 좋은 카페에서 커피 한잔하려고 들렀어요.\n\n크리스마스 분위기가 물씬 풍겨서 구경하는 재미도 있고, 카페 안도 따뜻하고 감성적인 분위기라 머무는 내내 기분이 좋더라고요. ☕️\n\n커피도 맛있고 바삭하고 고소한 토스트까지 정말 맛있었던 곳!\n\n빛축",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDJfMjg0/MDAxNzk2MTk4NzUyNTY1.WOqKQ7ja_3qvcCvv_CLlNAnCSFt26V9uW9etJKSxUYog.2UsbXtP9AX6RSWUKkHt_hOnV2STYtpV-onK8txD1OZMg.JPEG/20261202_165846%281%29.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDJfODcg/MDAxNzk2MTk4NzUyODI4.DDXBzN4a8IPZtdSu5TuR3z5Z87YFjKwiwW9qdTEQdQMg.g5cnt8ugycOZvv3OmpcCpABMP7G2krEe3606XRfAgacg.JPEG/20261202_164942.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDJfMiAg/MDAxNzk2MTk4NzUyODAy.H7nk8q45p-ZzWio48jbLnGFyw5J-AeB83yHfQFruN3Eg.SYrBSt94CM94aTA_ffl5MZASZZBy7STp9FLgxYVShKcg.JPEG/20261202_164536%281%29.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "buy****"
+      },
+      {
+        "body": "해리단길 카페 듀플릿에 방문했어요! 블랙바닐라와 피치우롱샷을 주문했는데, 음료 비주얼도 예쁘고 메뉴 구성이 특색 있어서 좋네요. 따뜻하고 감성적인 분위기라 여유롭게 커피 한잔하기 좋은 곳이에요. 해리단길 데이트 코스로 추천합니다! ☕️",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDVfMjQ3/MDAxNzk2NDUxODQ0NjMx.gf3uTJN2srRg-dy6b66YoYGqY1OwDsPfofIyRvTfCCcg.FlH1Tis8JNYM9LTQvWezyFiGp6INVqAgf5WxdGZlazcg.JPEG/1000019196.heic.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDVfMTM4/MDAxNzk2NDUxODQ1MDg1.vvcKNMVngk2EioTBz2KHuwAvN1oFw4RLytpw-fxC7YQg.K4S3l_ze8gg-0FGdE9L16g2jhL9T8GBSGTWPU5PpFkgg.JPEG/1000019195.heic.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "Not banana"
+      },
+      {
+        "body": "해리단길 크리스마스 맛집 듀플릿💚\n크리스마스 분위기 미리 느끼려고 방문했어요~~\n빵과 에그인헬을 맛볼 수 있는 듀플릿 브런치는 항상 맛있어요😊\n분위기도 좋고 브런치도 맛있어서 넘좋아하는 공간이에요🥰\n담에 또 올께용🫶🏻",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMThfNDgg/MDAxNzk0OTcxNjY4NDAx.ZM1SlguZ_J92EgjSnlibH9VkSwsOQIR4Y7LK1J1v8pYg.6bU02haIg07UhLYYe6t1sZDKIvHQcLX9lAgH878Oc4gg.JPEG/EE0E26B5-C39A-4EEF-A36E-6EFFE06AE4E4.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMThfMTI2/MDAxNzk0OTcxNjY4MTY2.udPuPKxzxJEpcoeSBirR5ytTg_K_swKHG49X0VSCkTsg.JQZxMjvqDX-vO0g5YHe8w3NM7TCbYQ8ixc6tNnlBLuQg.JPEG/B9405697-F34F-4544-B2FA-A5010D118BAE.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMThfMjQw/MDAxNzk0OTcxNjY5NDk5.9qESOayvpWb5KCGlhVOw9h3VGlzLLJb3L0qa1eEsb5wg.Yb3w5I6eM39_P_1U8VEmlfDe9qIxPldsAFahdBZww6Ig.JPEG/EE7FF907-4948-4BA7-9C9C-AF175060E675.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "미뇰2"
+      },
+      {
+        "body": "브런치로 로제파스타와 블루레몬레이드 먹고 왔어요. 로제파스타도 맛있고 상큼한 블루레몬레이드와 조합도 좋았어요. 매장은 벌써 크리스마스 분위기로 꾸며져 있어서 연말 느낌도 나고 좋더라고요. 맛있는 브런치에 분위기까지 좋아서 기분 좋게 다녀왔어요!^^",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTVfNDkg/MDAxNzk0NzQzMjA5NTg3.2g0bXZqgJ0JpbyLikkNRhyqWqTp1WmP96_WCeDXtuakg.SlifppkRzz8nTXLfe5zQnfAPUcNx7HRAMseznVEI4Ekg.JPEG/video_thumbnail.jpg",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTVfMTUz/MDAxNzk0NzQzMjA5NjI1.AAIbgBMe5_9nivPjEW8YaRc3b9sUqM1cVta9xEpPra4g.JI18sf-WymFALFXuZRhRYPc3EWTRtIgNfZ7HbbgGKY4g.JPEG/20261115_102849.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTVfMTgx/MDAxNzk0NzQzMjA5NjE3.T2jnquascxoDxLtTbhwkoZeWPvan96KOn3Xn8vBs2J8g.UrZjAzRgICB2wrUzqEultTAAXycliJSmara8f1dEE-og.JPEG/20261115_102911.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "라뮤10"
+      },
+      {
+        "body": "카페 분위기가 아늑하고 예뻐서 들어가자마자 기분이 좋아졌어요! 커피와 디저트도 맛있고, 공간도 감성적이라 여유롭게 쉬어가기 좋았어요. 사진 찍기에도 좋고 편안한 분위기라 시간 가는 줄 몰랐네요. 부산에서 분위기 좋은 카페 찾으신다면 추천합니다! 다음에 또 방문하고 싶어요 ☕️",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTVfMjAw/MDAxNzk0NzE1MTI4Mzg0.pTt8AH_-FZcce7KqUlx5ygaYfZTD5OsdTxm68l6SCoQg.H02p2Enm3pblXHq6Wf34kwA1kO_u1fqO--MZByzU0ZUg.JPEG/IMG_1918.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTVfMTY3/MDAxNzk0NzE1MTI3NjU4.RtmMiZjUWHRkS9PLXeJQdl3FzBbmguWjm394cE_WhcEg.GjVQCXyS1JLXq4T47iePVs9_M8jrRw2ZZDxv018Nzvcg.JPEG/IMG_1921.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTVfMjQ3/MDAxNzk0NzE1MTI3Nzkw.n7MdNV69Pvt5poUtmKLUo5-KTStKK07Bjs9vq_3d3Xcg.CDhp9E65SEA14m_YU6q0kO9DLWLr1lJWLNtiuSljhuog.JPEG/IMG_1928.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "wow****"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1290369001",
+    "name": "모노스코프",
+    "address": "부산 연제구 명륜로2번길 27",
+    "roadAddress": "부산 연제구 명륜로2번길 27 모노스코프 빌딩",
+    "region": "부산",
+    "district": "연제구",
+    "subRegion": "연제구",
+    "lat": 35.1945295,
+    "lng": 129.0803029,
+    "category": "카페",
+    "mcid": "CAFE",
+    "naverCategory": "카페",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "19:45에 라스트오더",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20180117_161/1516200317772HDKPl_JPEG/6AATdIf5f1J3KV8gmnmikXSH.jpg",
+      "https://ldb-phinf.pstatic.net/20180419_59/1524112625944E7V84_JPEG/FFGwkgFpcB7-MyoIbSDroLku.jpg",
+      "https://ldb-phinf.pstatic.net/20180419_233/1524112631923KcKGp_JPEG/7HXcNKLnioy-ZlARDWGvSSw2.jpg",
+      "https://ldb-phinf.pstatic.net/20180419_180/1524112635534znd8O_JPEG/PgB1yLneDMht85vVIgw75CU7.jpg",
+      "https://ldb-phinf.pstatic.net/20240328_66/1711606677558cOIbo_PNG/%B8%DE%B4%BA.png",
+      "https://ldb-phinf.pstatic.net/20240406_12/1712381871398Ean9W_JPEG/DSCF8011.jpeg",
+      "https://ldb-phinf.pstatic.net/20240406_226/1712383038924jB9Ao_JPEG/DSCF3941.jpeg",
+      "https://ldb-phinf.pstatic.net/20240406_7/1712382042945TP6k4_JPEG/DSCF3921.jpeg",
+      "https://ldb-phinf.pstatic.net/20240406_212/1712382374645gfwzu_JPEG/DSCF8224.jpeg",
+      "https://ldb-phinf.pstatic.net/20240406_45/1712382832228z6V1C_JPEG/DSCF3762.jpeg",
+      "https://ldb-phinf.pstatic.net/20240425_289/17140115198428k1Of_JPEG/IMG_5364.jpeg",
+      "https://ldb-phinf.pstatic.net/20240406_206/171238341331031l7l_JPEG/DSCF9245.jpeg",
+      "https://ldb-phinf.pstatic.net/20240406_114/1712383264442TAi8p_JPEG/DSCF3734.jpeg",
+      "https://ldb-phinf.pstatic.net/20240406_26/1712383936085OeLta_JPEG/DSCF9235.jpeg",
+      "https://ldb-phinf.pstatic.net/20231014_148/1697263973100iDafC_JPEG/KakaoTalk_20231014_150216543.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20180117_161/1516200317772HDKPl_JPEG/6AATdIf5f1J3KV8gmnmikXSH.jpg",
+    "reviews": "방문자 리뷰 610",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1290369001",
+    "instagramUrl": "http://www.instagram.com/monoscope.co.kr",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "마들렌과 커피가 어우러진 완벽한 조화",
+    "conveniences": [
+      "무선 인터넷",
+      "단체 이용 가능",
+      "포장",
+      "배달",
+      "간편결제"
+    ],
+    "roadGuide": "부산 교대역 2번 출구, 동해남부선 교대역 10번 출구 광장 앞에 위치.\n주차는 교대역 제2 공영주차장 이용 (약500대 가능, 도보 30초 위치, 지원x)",
+    "nearestSubway": {
+      "name": "교대역",
+      "exit": "2",
+      "walkTime": 1
+    },
+    "seatInfo": [
+      {
+        "name": "단체석",
+        "description": "최소 8명 ~ 최대 25명"
+      },
+      {
+        "name": "룸",
+        "description": "최소 1명 ~ 최대 4명"
+      },
+      {
+        "name": "바테이블",
+        "description": ""
+      },
+      {
+        "name": "1인석",
+        "description": ""
+      },
+      {
+        "name": "카운터석",
+        "description": ""
+      },
+      {
+        "name": "연인석",
+        "description": ""
+      },
+      {
+        "name": "좌식",
+        "description": ""
+      }
+    ],
+    "blogReviews": [
+      {
+        "title": "부산 교대역 카페 모노스코프 | 추석 당일 영업, 원두 3종 구매 후기",
+        "url": "https://m.blog.naver.com/myoreut/224443957179",
+        "name": "묘릇日記"
+      },
+      {
+        "title": "부산교대역 카페 모노스코프｜비 오는 날 가면 더 좋은 커피 맛집",
+        "url": "https://m.blog.naver.com/kwr91126/224416532942",
+        "name": "소소하고 즐겁게"
+      },
+      {
+        "title": "부산 교대 카페 | 모노스코프(직접 수입, 로스팅까지 하는 로스터리 커피 맛집)",
+        "url": "https://m.blog.naver.com/fprlwk/224404799661",
+        "name": "HYONI"
+      }
+    ],
+    "reviewTotal": 611,
+    "imageReviewCount": 153,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "서비스",
+      "가격",
+      "분위기"
+    ],
+    "visitorReviews": [
+      {
+        "body": "지도에 저장해두고 있던 곳인데 근처에 올 일이 있어서 방문했어요. 원두 향을 못 밑고 노트만 보고 선택해야해서 조금 아쉬웠지만 설명듣고 선택했는데 커피 너무 맛있네요~~^^",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDdfMyAg/MDAxNzk2NjIwODI3NDc3.3v3RmQdp4rHk-G686tKaJaMvkcGgTyqzzR8O3hZ8sDgg.MdnlNcQpq6s4nQyfEieHEiHBweSqqadH8KMPdJS0S9Ug.JPEG/IMG_8257.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "반디9230"
+      },
+      {
+        "body": "같은 메뉴인데..다소 아쉬운 비주얼 \n바닐라라테 생각보다 너무 달았어요. 다음엔 우유를 더넣거나 시럽양을 적게..요구해야 될것같아요.",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDdfMjM4/MDAxNzk2NjQ5OTI1NDg2.7YcqkOoCP16RmTYziBd2RVtq0qRHj11kKNHXJ41-3jgg.XTy9pU5dERMJmdIsKJ5jCMWnhgMDbIQ0hbX4WW95o3gg.JPEG/1000133029.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDdfOTQg/MDAxNzk2NjQ5OTI1NDEw.bP07JPCstB3C18zpgi3D465iTNwFHGAsjgEIotl77K0g.J1fj12uew3tUfI30l60IKJUBj1m8yvDjNtxT_x6sn-gg.JPEG/1000133019.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "시드니10"
+      },
+      {
+        "body": "용챔으로 익숙한 정형용 바리스타의 매장. 가끔 커피 행사나 온라인으로 원두 구매해먹다가 기회가 되 방문. 1층 입구에 들어서면 빽빽히 들어선 각종 대회 상패들이 신뢰도가 가득.  큰 건물이지만 실제 매장은 1/3층만 카페공간이고 나머진 작업실과 교육장. 매장 자체가 주변 상권을 타겟을해 기본 카페메뉴들이 우선 있고, 필터 메뉴판은 특별히 없고 20g씩 소분",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MTVfMTg1/MDAxNzg2ODA1NjY5MzIy.nSC8lmJgt0v56IFE1tP0FupeHaPKH_hpPddr-5HHwWwg.Qns9NIHr3FLltN6V1R9tI7iTGneeazbKcFJ2eELoQksg.JPEG/1000013059.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MTVfMTUz/MDAxNzg2ODA1NjY5NDU3.qRmU-3Lkz5faNxjniXugrtrkkSQiRWKAq0EoijpVkvQg._o7Tl_ZAeCyv7hqMDckxljKJ09H7LwdFbLm53AVGWmYg.JPEG/1000013058.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MTVfMTc0/MDAxNzg2ODA1NjY5NDUw.qcoWI5TmVlGx4ap6BvZa7ho2iCypfjoCExUDKJzLUyEg.EYM_G1yHKVa6NWqqJcVBHO7CqKe82gtxnyWRToMa6f4g.JPEG/1000013057.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "맛있는건정말참을수없어누구라도맛을보면1"
+      },
+      {
+        "body": "원두 사러 자주 가는데 오랜만에 먹으니 맛있었어요!",
+        "images": [],
+        "author": "noc****"
+      },
+      {
+        "body": "늘 원두사러 가는 곳입니다\n싱글도 많고\n브랜딩 맛도 훌륭해요",
+        "images": [],
+        "author": "sum****"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1916123170",
+    "name": "칠드아웃커피",
+    "address": "부산 동래구 동래로 94-5",
+    "roadAddress": "부산 동래구 동래로 94-5 1층",
+    "region": "부산",
+    "district": "동래구",
+    "subRegion": "동래",
+    "lat": 35.2072753,
+    "lng": 129.0826716,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "24:00에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20241212_130/1733979686007wjuD3_JPEG/1000002767.jpg",
+      "https://ldb-phinf.pstatic.net/20241212_41/1733979686373IakQ6_JPEG/1000002238.jpg",
+      "https://ldb-phinf.pstatic.net/20241212_278/1733979686234T1Eww_JPEG/1000002358.jpg",
+      "https://ldb-phinf.pstatic.net/20241212_280/173397968612330FM5_JPEG/1000002368.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20241212_130/1733979686007wjuD3_JPEG/1000002767.jpg",
+    "reviews": "방문자 리뷰 568",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1916123170",
+    "instagramUrl": "https://www.instagram.com/chilledout.coffee",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "아늑한 힙스터 감성의 특별한 공간",
+    "conveniences": [
+      "포장",
+      "배달",
+      "무선 인터넷",
+      "간편결제",
+      "주차"
+    ],
+    "roadGuide": "김옥수 우리옷 이라는 한복집 안쪽 골목에 위치합니다.\n\n'coffee'라는 대형 돌출 간판이 있는 곳이\n저희 부산 동래카페 칠드아웃커피 입니다.\n\n(자차 이용시)\n카페가 위치한 골목에 2대 정도 주차 가능하지만, 동래향교 주차장에 무료 주차가능합니다.",
+    "nearestSubway": {
+      "name": "동래역",
+      "exit": "4",
+      "walkTime": 9
+    },
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "부산 동래 카페 늦게까지 영업하는 분위기 좋은 칠드아웃커피",
+        "url": "https://m.blog.naver.com/uboat180/224472087909",
+        "name": "가횽이월드"
+      },
+      {
+        "title": "[칠드아웃커피]",
+        "url": "https://m.blog.naver.com/talk3487/224450857318",
+        "name": "일상기록"
+      },
+      {
+        "title": "[내돈내산] 분위기 좋은 동래 카페 맛집 칠드아웃커피 - 그릭요거트 메뉴 추천",
+        "url": "https://m.blog.naver.com/jamjam0102/224426841164",
+        "name": "부산의 맛과 멋을 찾아"
+      }
+    ],
+    "reviewTotal": 568,
+    "imageReviewCount": 372,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "분위기",
+      "서비스",
+      "메뉴"
+    ],
+    "visitorReviews": [
+      {
+        "body": "작년에 크리스마스 트리 예쁘게 꾸며져 있었어서 올해도 방문했습니다ㅎㅎ 이번에도 역시 넘 이뻤어요! 친구들과 방문했는데 친구들도 이쁘다고 좋아해줬어요😆 커피도 맛있고 디저트 종류 다양하고 맛있었어요! 밤푸딩이랑 피넛스트로베리컵 추천드려용 피치아메리카노도 아샷추 좋아하시는분들은 꼭 드셔보세요😋",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDRfNjMg/MDAxNzk2Mzg5NjM5Njg3.R3HlGJ4RCDzdIGyblvMa7PVY7iumSXIkbpPGtqJNLD4g.1VLQNxQsBRjsUEDVCMZVUoeWctNGUq6smpFoBZhFLFUg.JPEG/748D57B4-B008-4D36-A970-0D9803CB60F2.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDRfMjM4/MDAxNzk2Mzg5NjM4MDY1.DodpCEEuu88DDtVNPZHJY_ycFXBz5BhgkKnNYUSHcSkg.Kxs5N70G6Vk6pwPM7La9ZiTj9Gp465C6QmIjR6bS0iMg.JPEG/96C977BB-5D65-45A5-BED4-3C76153009CD.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDRfMTcy/MDAxNzk2Mzg5NjQwMzY3.dHgxzDmemBtuleEX93sP5CytR-YvBBBkhZ_mbDvYjiMg.c2pZliHq3yibc8OELlQJE-yvP2ett4clzMabzE-7TYwg.JPEG/A8846DBE-7298-4FE5-84B8-650355FD41F5.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "행복햬"
+      },
+      {
+        "body": "동래역 인근 숨은 분위기좋은카페! 다양한 커피와 수제푸딩에 하이볼도 가능!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMThfMSAg/MDAxNzkyMzEzNjI2MTg1.ChZaM1bcGu1uWXaY7CKwNiFxxwSX5hZZ2TQVGzAder4g.fpACY2zooxtPqAYUOSFpTU5hwSJIH7x-dmwBC_8zERAg.JPEG/20260924_190623.heic.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMThfODMg/MDAxNzkyMzEzNjM3OTI2.fSuAuERQ6SJhF4uiwwA6CxdkJRhwOcERsJrb9aZIfZwg.YgXD14wTl_9PCCo0J2ZqylJpmcma2HoMHAdzFCkItxkg.JPEG/20260924_190136.heic.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMThfNiAg/MDAxNzkyMzEzNjQwODQ4.KF8KVQJyX9YfqkbTUWufyfS9GfvJ6IF7swPHY5QkHsog.sBBBb01y2ykRGL3BM1ZjhLqaDJBzrDyuzkB5OQlOa7Yg.JPEG/20260924_190304.heic.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "잘먹는인절미"
+      },
+      {
+        "body": "분위기가 너무 좋네요. 친구들보기도 좋고 소캐팅도 많이 하는 분위기 좋은 곳! 심지어 디저트도 만족스러워서 몇 개를 먹는지…",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA3MDVfOTUg/MDAxNzgzMjMzNzI4MTY2.Bvpwztu642TCMFWQICNC0gQ4sk8Y2wda_vPjr_CksUcg.E6VH6Ap-3-B4SqXMG5XLlf5XNheIPbIjagUMEsYi4v4g.JPEG/1C47F4A2-E2AB-4524-9225-3E5EA44DE22B.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "슷후나"
+      },
+      {
+        "body": "집 앞 골목 뜻하지  않는 곳에 위치한 카페\n밤에 와인과 하이볼 파는 것 같은데..\n아지트하기 좋은 곳 같아요.\n커피 테이크아웃 했는데 1000원 할인해주네요😃",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA0MDVfMTU0/MDAxNzc1MzcxNDg0Nzgw.YKQPn3n9UQcg8J8A4aO2BadiWxGKGLLm6QchF2xF7ugg.hp0oET9ba6oHis0Pxle9MCoevSeBUVjH7RNpLBFQL5sg.JPEG/1000014048.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA0MDVfMjM1/MDAxNzc1MzcxNDg0OTMx.QA8opIOwUKNHHC255jzr9Tk6maNfxNn_CPaHhtGLJwgg.uCXKlEzDHO4U-wGLW8FLzeEXy9xewe4tlSWDtu8oFMEg.JPEG/1000014047.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA0MDVfMjIg/MDAxNzc1MzcxNDg1MDYz.x3etSQsuJNaviSCbItTiMfbDtAgUNnHWmF6IkQisUrIg.Qojm4Ly73gOh1G_PjhO80uPbDvo1MdicIaG0cb4swnUg.JPEG/1000014045.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "팬헤르츠"
+      },
+      {
+        "body": "집 앞이라 자주 오는 카페인데 자주 컨셉도 바껴서 매번 신선하고 특히 디저트!! 바나나푸딩 존맛입니다. 올때마다 3개씩 시켜먹어요!! 여기보다 디저트 맛있는곳 없습니다~ 한번오면 계속 오게되는 마성의 장소 추천합니다!!",
+        "images": [],
+        "author": "JunNR"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "19915453",
+    "name": "홍석철베이커리",
+    "address": "전북 전주시 완산구 문학대4길 2",
+    "roadAddress": "전북 전주시 완산구 문학대4길 2",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.8267112,
+    "lng": 127.1020362,
+    "category": "베이커리",
+    "mcid": "CAFE",
+    "naverCategory": "베이커리",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "23:00에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20190118_278/1547803307841fMp4H_JPEG/282RsQ6TABcGJaJi9-M0g2nL.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20190118_278/1547803307841fMp4H_JPEG/282RsQ6TABcGJaJi9-M0g2nL.jpg",
+    "reviews": "방문자 리뷰 335",
+    "naverPlaceUrl": "https://m.place.naver.com/place/19915453",
+    "instagramUrl": "",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "친절함으로 완성되는 베이커리의 정석",
+    "conveniences": [],
+    "roadGuide": "",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "[전�� 디저트 맛집] 인스타 뜨자마자 점심시간에 다녀온 ‘홍석철베이커리’ 베이비슈! 30개 만원의 행복",
+        "url": "https://m.blog.naver.com/algmlei/224499861728",
+        "name": "힐링일상블로그 ♥"
+      },
+      {
+        "title": "즉석에서 채워주는 베이비슈 전주 베이커리 추천 홍석철베이커리",
+        "url": "https://m.blog.naver.com/nemnem22/224481027159",
+        "name": "동백꽃처럼"
+      },
+      {
+        "title": "[홍석철 베이커리] 전주 - 즉석에서 크림을 넣어주는 베이비슈 빵집",
+        "url": "https://m.blog.naver.com/whatmakesmehappyy/224489407733",
+        "name": "Vanilla Sky"
+      }
+    ],
+    "reviewTotal": 335,
+    "imageReviewCount": 36,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "서비스",
+      "음식량",
+      "가격"
+    ],
+    "visitorReviews": [
+      {
+        "body": "늦은시간에 빵 먹고싶어서 검색하다가 찾아왔는데 밤11시까지 하시고 늦게도 바로바로 만들어 주셔서 신선하고 너무 맛있어요! 시식도 해볼수 있어서 최고에요🩷 \n너무너무 친절하신 사장님 사모님! 다음에 또 올게요 감사합니다~~",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDZfMTQ0/MDAxNzkzOTcwNDMzNTk2.xGvmPPWhkRzlPW6qZFsgYxSUq7RV9XJxjjadW9nhdvUg.pGGi2rXzW-YUXt2jaJqimTc8y4XY7irXmYVWfzgR9Qcg.JPEG/IMG_6962.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDZfNjYg/MDAxNzkzOTcwNDMzMTI1._xXu_63qge9skyjKD5krSZH6oI7KiQYSUoFpaDPTRKcg.gDRKIwYHcCHqcSyY-TDHZV0VZ0Etbjlc2OxGArelGnEg.JPEG/IMG_6963.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDZfMjcw/MDAxNzkzOTcwNDM0MDE0.EvBBwgvvnYra5cELjbY0hIC-CfgXT7RFHDNRHw9eJB4g.H1GAB1VPkA0wCpw7Lkk6MJIqnR_O74Mq2Kn0-iPpSxMg.JPEG/IMG_6964.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "Yeonji0303"
+      },
+      {
+        "body": "지나가다 맛있어보여서 우연히 들어간 빵집인데 빵 종류도 엄청 많고 사장님도 너무 친절하세요!☺️\n사온 빵 다 먹어봤는데 다 맛있고 특히 베이비슈가 진짜 대박이에요!🙊 베이비슈가 바삭바삭하고 크림도 안 느끼하고 진짜 맛있어요!🫠 \n심지어 15개에 5000원이라니.. 진짜 최고예요!!🤍\n맛있는 동네 빵집을 알게 돼서 너무 좋아요!!ㅎㅎ✨✨",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjRfMjc2/MDAxNzkyODMzNTI3MzYz.VH7z3he5HIeczD8EdUpOje-GfflLhe5tBWdX6tyIKVog.5N-HeyCdd61sQZDa6-h8UgvoqM0kODoMgv1UcdXDb0sg.JPEG/0CF661EE-22CE-4120-8C42-890158230B25.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjRfNDAg/MDAxNzkyODMzNTI3MTgw.iHT8A-VbAZVmPwOIxu1FjL9tMrxE9h1hUZt7IcwdI5sg.Un_E8Obgs1bNmUC5ZNKFKXagGSpq9SIxqzLsJYjDS_4g.JPEG/3C367FB4-2556-4350-8722-191F0D367A72.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjRfMjcz/MDAxNzkyODMzNTI4Mzcy.Zg2ZTd8DvXEiKNLhPrFuQ_EzlMLhnqHEWuKK7l14-Iwg.hWKk0WGVAY-xpSHV7PiTRtS0Ao9Dcxe4kxFFJD1ypl8g.JPEG/0097678B-6BA6-4510-B030-5D048DA2A10A.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "나르841"
+      },
+      {
+        "body": "베이비슈 맛집! 오래된 빵집인데 진짜 빵 저렴하고 너무 맛있어요 사장님도 친절하셔서 올때마다 기분이 좋아요 오래오래 해주세요~",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMThfMTY0/MDAxNzkyMjkzMDYzOTUy.jO-i8FMVnq5LS_z8-0tpeASd5fJCngkI0_bT-v4bKNIg.X-aJiH-u3apYiTxVASjuwGxOBpo7p3VfSWdFpdgcGLEg.JPEG/84284266-39F9-4B58-9E4B-9D8B13B5E10C.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMThfMTA5/MDAxNzkyMjkzMDY0MDI2.SXdcN-he8_mtFA0TIxOLWhABjv_rIAtV95xXTyl_5eEg.d6iq5kA8YDETGRckeK2sagzN511nnX1TbqiHR0OK8zAg.JPEG/277407AC-3DAC-45D8-8556-F01362A64332.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMThfMjE0/MDAxNzkyMjkzMDY1NDk2.mXKKa4hPHYNH0BtPkMTS_Y8d9n7w8FkxlVZGPHDE8oIg.dHXAA_377IzTxHVsOyiRV5-xVUPk2Ju4qqhyNbgTiEUg.JPEG/FC7F9130-DE27-44BC-9218-288122347658.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "아름새벽"
+      },
+      {
+        "body": "슈 얼먹 추천",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjJfMjI0/MDAxNzk1MzI3MTQwOTY2.Sen8yEqtn8lKlgWZaiEbuj90OgiPP3TJGrAh0Ag8F_cg.oFnd2scJ_PAkrnktwikNnA6A7rOiT2hx3iEERPLo_5cg.JPEG/A66E9186-209C-4881-B6C3-65A8CF62E323.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjJfMjYy/MDAxNzk1MzI3MTQyMDgz.PEi7INf-_6vdtVxQf1jUauBVslzJFJ4wbf2TaENVIZog.Hov_sRmkpkeh0ueNoRmHnThfqG3yVTBHdfZRKjhhrFsg.JPEG/79B73096-99B6-48E6-9A1F-0CA52A74E3A7.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "piggysdiary"
+      },
+      {
+        "body": "베이비슈 맛집 발견~💕\n겉은 바삭바삭! 안은 달콤폭신😋\n주문할 때 안에 그림까지 넣어주셔서 또 맛있는것같아요💖\n우리 아들이 “이거 또 먹고 싶어~!” 해서 다음에 또 가야겠어요🎀🍀",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNTEwMjlfMTI5/MDAxNzYxNzM5NzExMTk5.0HecEnGUZ2ejbsohs4gHXTRpOvoRVGI6-EXalYc1WIIg.ZtrrEaT9kDyp5Vst4kGy3Ce17m1DSTgaAnkBbO1DNaQg.JPEG/20251029_154635.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNTEwMjlfMjcz/MDAxNzYxNzM5NzEwOTYz.iSGFkquubMPsYcq8jJ6iwvnfIweXwh5lG5V2rHbcqNgg.azXH48zgDjAJUXCECGH9pIcjZpoLz61s4iuQGSNPc5kg.JPEG/20251029_154653.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNTEwMjlfMTMw/MDAxNzYxNzM5NzExNTc0.Jd829HGh7FnpV6LLoohaerOweHfo1nhBLMAHpOemAawg.WgmG1AGL1NIWMGUTb1jUHF7Ou8WESCMLWVrEkSeCSg4g.JPEG/20251029_154707.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "totoropomi"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1338005267",
+    "name": "리프커피랩",
+    "address": "전북 전주시 완산구 홍산로 263",
+    "roadAddress": "전북 전주시 완산구 홍산로 263 1층",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.8173462,
+    "lng": 127.1053032,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "20:40에 라스트오더",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20220411_225/1649685367508iUQDI_PNG/6F5EBC8D-6728-4915-BAD7-23560C070B9D.png",
+      "https://ldb-phinf.pstatic.net/20210724_210/1627098840060f6mKF_JPEG/GLP7Kj59bonE1V8zwJ4jVxrs.jpeg.jpg",
+      "https://ldb-phinf.pstatic.net/20201228_128/1609123413036UaqI5_JPEG/0dbY3BxmsYsd190YxehUSqGs.jpeg.jpg",
+      "https://ldb-phinf.pstatic.net/20210724_25/1627098690766wHtfh_JPEG/EZDsLGSVM930TCdQtzwBDcFT.jpeg.jpg",
+      "https://ldb-phinf.pstatic.net/20261110_226/1794272382351cotdM_JPEG/image.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20220411_225/1649685367508iUQDI_PNG/6F5EBC8D-6728-4915-BAD7-23560C070B9D.png",
+    "reviews": "방문자 리뷰 580",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1338005267",
+    "instagramUrl": "http://instagram.com/lifcoffee",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "편안한 공간에서 즐기는 달콤한 휴식",
+    "conveniences": [
+      "단체 이용 가능",
+      "예약",
+      "남/녀 화장실 구분",
+      "포장",
+      "배달",
+      "무선 인터넷",
+      "간편결제",
+      "주차",
+      "반려동물 동반"
+    ],
+    "roadGuide": "",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "전주 신시가지 카페 리프커피랩 | 흑임자라떼 맛있는 분위기 좋은 카페",
+        "url": "https://m.blog.naver.com/lulluman/224490174583",
+        "name": "룰루맨 아카이브"
+      },
+      {
+        "title": "전주 신시가지 카페 리프 커피 랩",
+        "url": "https://m.blog.naver.com/wngus2773/224451319735",
+        "name": "j_log"
+      },
+      {
+        "title": "[전주 신시가지] 리프커피랩 | 흑심효자점 식사 후 영수증 할인받고 바스크치즈케이크까지",
+        "url": "https://m.blog.naver.com/sztown/224479694864",
+        "name": "365일24시간 즐기는 일상"
+      }
+    ],
+    "reviewTotal": 580,
+    "imageReviewCount": 132,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "분위기",
+      "가격",
+      "서비스"
+    ],
+    "visitorReviews": [
+      {
+        "body": "매장이 깔끔하고 생각보다 넓어 좌석이 많음.\n주문 하기도 쉽고 심지어 메뉴판 오른쪽은 사진 촬영도 되는거 같음ㅎㅎ\n아인슈페너 5,500 , 리프캬라멜 5,000\n다크초콜렛칩르뱅쿠키 4,800 , 에그타르트 3,600\n주문하면 직접 가져다주심☺️\n커피 맛있음! 크림 조화가 잘 어울려서 무너지지 않아 좋았음.\n에그타르트는 홍보를 많이 하길래 기대했는데 내 입맛",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA2MTVfMTgz/MDAxNzgxNDg5ODg4NTQ5.eIY13jvng6TrB71Y2-vDvCvJJIfVob5oTs4LMc6Dfcsg.TegIdCe2Q3GKt_x86xIJ68aIbyhqDI0xDyV547eh4QIg.JPEG/20260612_122526.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA2MTVfMjE2/MDAxNzgxNDg5ODg4Mzk3.u1LcivMVs8QVa5k95_sq4UM54Zbb-zOJR8ufnqdR0WMg.fNlcOR5Tm0l91HDhINpvdKLtjnrKIb7iVfmRdO_ZaU4g.JPEG/20260612_122007.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA2MTVfMTAz/MDAxNzgxNDg5ODg4NjE4.fplSgK_C8ybDHINnlYfh7ypEbgSITYJB1JxNy33E-KEg.GffqCmEG6aYLNNquP_P3XgYz8LX36eO_i8hg9rUCsi0g.JPEG/20260612_122114.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "hahahoho4670"
+      },
+      {
+        "body": "두쫀쿠 맛잇어용",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTNfMTgx/MDAxNzkxODYzNjk2NDYy.H0mC6PDuTKdK2hEy9KXM1Zsu33BnyfGsPZ_VKJGG4rUg.den_NcLxM7RcQ2rqOEoh5xL6amalDvneDnvjbWp0aSYg.JPEG/20261013_115926.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTNfODUg/MDAxNzkxODYzNjk3NDA0.2LiVtkkqZX02oW5sk-2NMZVAfhE-4EKCXDeY3spSflIg.NIJM3N0UoyKYwbF-ASsVaWLrbn7XZkDRVsvJcGdd-fEg.JPEG/20261013_120028.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTNfMTI5/MDAxNzkxODYzNjk2Nzkz.DB3am5_3wd6rNH-TyZ_QNHIS6aW_FCX_DtctmJOiKvQg.ffgpJkmPx4kVl8GAWZzHeA9GNWjOwP9a3N6F6Mesnrwg.JPEG/20261013_115743.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "버터곰이댜"
+      },
+      {
+        "body": "❌ 재방문 의사 절대 없습니다. ❌\n평소에 배달 주문 했을 때 , 커피가 맛있어서 근처에서 점심먹고 믿고먹는 카페이니까 옆 카페 지나치고 방문했습니다. \n방문을 위해 지나치면서 바깥 창문 청소중이시길래 , 지나치려다가 영업중이길래 들어갔고 사장님들도 들어오시라길래 갔습니다. \n외측창문만 물청소 하시는줄 알았더니 유리세정제로 매장 내 큰 창을 다 닦으시더라구",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjdfMjU3/MDAxNzkwNDg4NjEzOTA4.IvBuyyK6iTSbPQv3j8d0NQOwh6ZoP3YVVWHkaNFur-sg.PS0EQ7ws0Xiz7OEvK5LTpqukQQD4nWu88YWnyi44smog.JPEG/FCA09ADE-BCD8-4999-89E7-128D8CEB4C6C.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjdfMjIw/MDAxNzkwNDg4NjE0MjQ3.YIryTULXOYKEQW36ykf5icz4K-HESR-zuAhHdtYdyaog.nKB-CdlaKVyp07X7uKGF_KTjoA6xLb95E_vTZzRbj7Ag.JPEG/E025718A-F22A-4BD7-BEFC-53A05171F896.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "alilee"
+      },
+      {
+        "body": "매장 넘 예뻐용! 통창이라 해 질 때 분위기가 따숩나른해서 좋았어요 🌿\n좋은 원두 쓰시는 건지 커피도 넘 맛있어요 ㅎㅎ 🫶\n뒷북이지만 두쫀쿠 맛집이에요 !!!!!!!!\n전주 두쫀쿠 다 먹어봤는데 리프 두쫀쿠가 진짜애요\n기억하세요 리프두쫀쿠 !!!!!!!!!!!! \n다른 베이커리도 다 맛있더요 쿠키도 진짜 버터버터한 르뱅쿠키라 맛있었어요 🥹❤️🤌🏻\ud83e",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA1MThfMTk2/MDAxNzc5MDk3MzQxMzk2.DjtJFThLyS12cOESB1L0ik8WQzZOwslGmljQJWjb2ssg.5Lqwr9u-QgAjsyfZbBQ44shkOA96Y_dZ3-WwqSkNyuEg.JPEG/22135EF3-92D0-4613-8D65-A5F968E43D03.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA1MThfMjQy/MDAxNzc5MDk3MzQwNzY2.pMqssIH-IdcEmpw6Mu1XzfvH2DNcVPXN7be5yGz9_hQg.NJ1VDHu-534rDx7mGkf9HN5ygLQTJ5vyoefWnhKWnBEg.JPEG/CDD59193-893E-419B-965D-9BD9C427012F.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA1MThfMTYx/MDAxNzc5MDk3MzQwNjI3.qrSO-RIwgG0pYBGBs7AYi5nQpErgte3o1ooghyjDgN4g.TyFEgWpdbxe1-b6AJy2s2D3m4-irrwYHXCPCWK-q-WAg.JPEG/C4CF9D29-8B1B-464F-AEC0-BA9B3214991F.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "bkj****"
+      },
+      {
+        "body": "리프커피 다녀왔어요!\n오레오 쉐이크는 달달하고 진해서 디저트로 딱이었고, 두쫀쿠는 쫀득하고 고소해서 같이 먹기 잘 어울렸어요 🤍\n매장 분위기도 편안해서 기분 좋게 쉬다 왔어요. 또 방문하고 싶어요 😊",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjAyMjVfMjUy/MDAxNzcyMDAwNTcxMzQz.na53vuE3seAXqn9c8iIUqrhhvm6o8J-av_z3azUFh58g.qPsIRbO8WRCczg7LGIDySDDqRfMddRjIQJeeK2cHnXYg.JPEG/E761BE6A-194B-4754-A663-E298491CE62D.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjAyMjVfMjMw/MDAxNzcyMDAwNTcxNTA1.m5y12V7eYzHnqN3VYtlhxneC9ZIjjeMAj51lIFNuyDog.i3hZgUuogcKxGxQspxQNUzLxUNo3giud_VtoEuw-3Gcg.JPEG/9D87D7CF-259A-4EFF-A200-44B4A245E416.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "루리언니"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "3801085766",
+    "name": "카페인중독 부산양정점",
+    "address": "부산 부산진구 중앙대로909번길 8",
+    "roadAddress": "부산 부산진구 중앙대로909번길 8 1층",
+    "region": "부산",
+    "district": "부산진구",
+    "subRegion": "서면",
+    "lat": 35.171746,
+    "lng": 129.0695751,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "다음 날 04:00에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20260714_226/1784018932975RTqoF_JPEG/%B4%DC%C3%BC%BB%E7%C1%F8_260714.jpg",
+      "https://ldb-phinf.pstatic.net/20260422_244/177683158748487L5K_JPEG/KakaoTalk_20260420_134506232_05.jpg",
+      "https://ldb-phinf.pstatic.net/20260422_241/1776831587297DC9DL_JPEG/KakaoTalk_20260420_134506232_02.jpg",
+      "https://ldb-phinf.pstatic.net/20260422_125/1776831587549YRt8s_JPEG/KakaoTalk_20260420_134506232.jpg",
+      "https://ldb-phinf.pstatic.net/20261119_124/1795080587811B4uEM_JPEG/%B4%D9%BF%EE%B7%CE%B5%E5.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20260714_226/1784018932975RTqoF_JPEG/%B4%DC%C3%BC%BB%E7%C1%F8_260714.jpg",
+    "reviews": "방문자 리뷰 47",
+    "naverPlaceUrl": "https://m.place.naver.com/place/3801085766",
+    "instagramUrl": "",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "",
+    "conveniences": [],
+    "roadGuide": "",
+    "nearestSubway": {
+      "name": "양정역",
+      "exit": "1",
+      "walkTime": 3
+    },
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "카페인중독 매장에서만 먹을수 있는 신메뉴",
+        "url": "https://m.blog.naver.com/aszxcv00/224499730527",
+        "name": "핫주둥이"
+      },
+      {
+        "title": "부산카페창업, 프랜차이즈카페 운영해본 점주님이 오픈한 카페인중독 부산양정점!",
+        "url": "https://m.blog.naver.com/cafein5959/224503866621",
+        "name": "카페인중독 공식 블로그"
+      }
+    ],
+    "reviewTotal": 47,
+    "imageReviewCount": 1,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "목적"
+    ],
+    "visitorReviews": [
+      {
+        "body": "맛있을것 같아요!!!! ㅎㅎ 잘먹겠습니당",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDZfMjEw/MDAxNzk2NTQ4MjMxMzQ3.IOpQdhDhvjV0JutAzA3wb5yF_AcMDbeLbiQWNJ58kFwg.jylQ6LbVguwBDZtcQssKE2hVKP8IRZdZdQhSYWVvwe4g.JPEG/image.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "항상집가고싶다"
+      },
+      {
+        "body": "햅쌀와플은 처음 먹는 메뉴라 기대가 있었는데, 한입씩 먹을수록 고소한 풍미가 잘 느껴졌어요. 아메리카노랑 같이 먹으니 더 좋았습니다.",
+        "images": [],
+        "author": "jjo_****"
+      },
+      {
+        "body": "아니 햅쌀와플 왜 이렇게 고소해요!!! 초코만 찾던 제가 이 메뉴를 계속 생각하다니 신기하네요 ㅎㅎㅎㅎ",
+        "images": [],
+        "author": "gym****"
+      },
+      {
+        "body": "떡볶이 양념이 달콤하면서 매콤한 편이라 디저트 메뉴와는 또 다른 만족감이 있었어요.",
+        "images": [],
+        "author": "td****"
+      },
+      {
+        "body": "컵떡볶이 먹으면서 와플 메뉴 구경하다가 결국 하나 더 골랐네요!!! 이런 게 간식 쇼핑의 재미 아닌가요!?!?",
+        "images": [],
+        "author": "das****"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1648308545",
+    "name": "8월의크리스마스 태평점",
+    "address": "전북 전주시 완산구 대동로 7-42",
+    "roadAddress": "전북 전주시 완산구 대동로 7-42 1층 8월의크리스마스 태평점",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.82237,
+    "lng": 127.13585,
+    "category": "베이커리",
+    "mcid": "CAFE",
+    "naverCategory": "베이커리",
+    "phone": "",
+    "virtualPhone": "0507-1333-1363",
+    "hours": "매주 화요일 휴무",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20230716_163/1689471749623I1DdK_JPEG/40292239-D05E-4C05-960F-192760E85A11.jpeg",
+      "https://ldb-phinf.pstatic.net/20230304_52/1677927599171CoMcL_JPEG/AF8811A8-5D17-49AF-B162-E73E1156E32D.jpeg",
+      "https://ldb-phinf.pstatic.net/20230304_282/1677928780182BrIEx_JPEG/7610451D-0D6E-4AB5-B907-C8A5EB1DE04D.jpeg",
+      "https://ldb-phinf.pstatic.net/20230304_70/16779291213650jWOR_JPEG/0A888866-27A3-4EC9-AA1E-6A9270901516.jpeg",
+      "https://ldb-phinf.pstatic.net/20240317_55/1710637970275X1yTX_JPEG/4873414C-A4F8-40DA-9721-7E4318258566.jpeg",
+      "https://ldb-phinf.pstatic.net/20230304_191/16779302243343i4l5_JPEG/785D0912-2B78-47F2-AADA-9B267B6E94F0.jpeg",
+      "https://ldb-phinf.pstatic.net/20260922_274/1790045794887KQA1H_JPEG/IMG_4899.jpg",
+      "https://ldb-phinf.pstatic.net/20260922_264/1790045971785pexnc_JPEG/IMG_4820%281%29.jpg",
+      "https://ldb-phinf.pstatic.net/20230304_26/1677930538111oSKzV_JPEG/95AFA8B0-ED30-43D1-BF72-7A5D9B0AFA3E.jpeg",
+      "https://ldb-phinf.pstatic.net/20230304_24/16779308548342GSM2_JPEG/E8A4AD3F-FBBB-4CB9-89BF-AD10D34D848E.jpeg",
+      "https://ldb-phinf.pstatic.net/20240121_300/1705827338308G44qY_PNG/741D6152-63C6-4B02-94B5-661819DE2065.png",
+      "https://ldb-phinf.pstatic.net/20240121_193/1705839820449wcBOn_PNG/5F69BDC2-D40F-4148-8322-EBD98CB1E02D.png",
+      "https://ldb-phinf.pstatic.net/20230315_74/1678875257457GdFnx_JPEG/84D319B2-AF88-4A31-909D-D1814291A0D7.jpeg",
+      "https://ldb-phinf.pstatic.net/20230326_102/16798360451898eIkU_JPEG/7DD4AC90-C42D-410B-B99E-8AEFBA452122.jpeg",
+      "https://ldb-phinf.pstatic.net/20230514_281/16840251062874h9Br_JPEG/ED62C5E8-4210-402A-8B4C-10E61CD58341.jpeg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20230716_163/1689471749623I1DdK_JPEG/40292239-D05E-4C05-960F-192760E85A11.jpeg",
+    "reviews": "방문자 리뷰 92",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1648308545",
+    "instagramUrl": "https://www.instagram.com/jeong_nini",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "팥 앙버터로 입안 가득 행복 충전",
+    "conveniences": [
+      "포장",
+      "예약",
+      "무선 인터넷"
+    ],
+    "roadGuide": "태평아이파크 정문 맞은편 골목에 위치합니다.\n(어린이집 뒤쪽, 아이스크림할인매장 뒤쪽골목)",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "8월의 크리스마스 피스타치오크림바게트도 맛있지만 식사빵 천국! 전주 태평동 빵집",
+        "url": "https://m.blog.naver.com/banzzack-/224467170717",
+        "name": "banzzack's daily life✨️"
+      },
+      {
+        "title": "8월의크리스마스 전주 빵맛집 8크 빵지순례 예약 픽업하기",
+        "url": "https://m.blog.naver.com/inhyun123/224488040480",
+        "name": "#일상새김"
+      },
+      {
+        "title": "전주 태평동 빵집 8월의 크리스마스 내돈내산 후기",
+        "url": "https://m.blog.naver.com/020721back/224475972461",
+        "name": "무지갱의 취향기록 | 전주맛집•카페•뷰티"
+      }
+    ],
+    "reviewTotal": 92,
+    "imageReviewCount": 52,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "예약",
+      "서비스",
+      "위치"
+    ],
+    "visitorReviews": [
+      {
+        "body": "피스타치오 크림 바게트 사서 먹었고 크림이 크게 달지 않고 산뜻한게 맛있어요!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjZfMjQ1/MDAxNzkwMzU2NTE4NDE2.rOEG28cNHKcxSNefw7chSW1Q-O0BgdLWCbUDvT6hpiAg.FM_SsIDQYwNoTH_VsA6ucB67PgtQafw220mT7Dk8nxcg.JPEG/1789895743362.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjZfMzgg/MDAxNzkwMzU2NTE4NDQy.ix0YqdhlKEUpbSootY5-59McIHPdEsmXAQVFIjRNSlEg.g0GhRYWZsZ-vSg4EyXPpHxUxt9QKObVsCAy9WqvpG6Ug.JPEG/20260919_121135.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjZfNzIg/MDAxNzkwMzU2NTE4NTA2.ALyjN6UoRX3PuBRj5Rx915fIhLQECaFlpBenMv62D7Mg.VoRol1lM0SxHnEXZbS5LIVuGAPGPrUNzwpN24dbR9Xkg.JPEG/1789895739087.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "KDR"
+      },
+      {
+        "body": "건강빵! 사워도우가 쫄깃하고 맛있어요!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA1MTRfMjMy/MDAxNzc4NzI5MDQ4Njk0.3e1qiHj4iOBdRWH8xxeYJwL2n8nrH7agf8Ss3jd28d0g.k36r-hOSRMe_xkCtRhJHA3B8Qhrd0J1_EwlSoDLTbW8g.JPEG/20260513_171138.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA1MTRfMjE2/MDAxNzc4NzI5MDQ4OTg4.WtR9OgOgt4aAgmf3lS4lrIenFmOM_y5rxj7JVdp6oA4g.URvp0A_OBijEzpWxmFr2rgnhdRrFTmeyivFSB2L7JIQg.JPEG/20260513_170807.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "도파민추구형"
+      },
+      {
+        "body": "먹어도 먹어도 먹고싶은 빵🫶\n천연발효종으로 만든거라 속도 불편하지않았고\n맛도 진짜 설탕 잔뜩 든 다른 빵들보다 맛있어서 좋았어요!\n다만 너무 골목에 있어서 주차가 빡센게 단점 ㅠ",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA1MDJfMjk1/MDAxNzc3NzE4ODIzNDc1.vN6iXYUWNzQ0DxNHwARzXcxRysVu6ZvFxbcns-j19_sg.FciapXptRStl7PKTwzoiSh8RLnyhaJwEDyajTuhT8Fgg.JPEG/18124.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "20150620"
+      },
+      {
+        "body": "전주 여행왔다가 빵집 검색중 피스타치오 바게트 비주얼보고 \n이건 꼭 먹어야해!!를 외치며 낮3시에 가서 딱 하나 남은걸 겟했습니다 👏 👏 \n품절이면 눈물흘렸을거 같아요 ㅎㅎ\n내부 감성도 좋고 음악 맛집이기도하고용 :)\n포장해왔는데 열자마자 피스타치오 크림 듬뿍으로 비주얼부터 맛있어 보였고 사워도우바게트는 먹지도 않았는데 비주얼부터 세상 바삭함이 보였습니",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNTEyMjVfMTM5/MDAxNzY2NjYwMzU1MjA2.T33DxtfxfEhEX0J8WdWjsxSbXDpCLxfBi5RkEDce1okg.uedI-cCnAN1pscZgGP6NarCVsiQmRB1Hruc84Q8lJzog.JPEG/video_thumbnail.jpg",
+          "https://pup-review-phinf.pstatic.net/MjAyNTEyMjVfMTk4/MDAxNzY2NjYwMzU1MjU3.6jzVOMy0GcS84xJkK5P4EP7uAm1XpcQDQkKkPawjFXgg.7jpv1C1OkswHuv58lmVQ8YvNNf3qcCk-EfwVh3OXSGgg.JPEG/video_thumbnail.jpg",
+          "https://pup-review-phinf.pstatic.net/MjAyNTEyMjVfMTI4/MDAxNzY2NjYwMzU1NDAx.szXkRyDCEDu_f9xut-_XtlHh-4pK8TH9oslShaMjNj8g.XDaWGrN4-eluRYVv2GPL8DhNMk4v-4Mo6aomkLOvjqIg.JPEG/video_thumbnail.jpg"
+        ],
+        "author": "연뽀뽀"
+      },
+      {
+        "body": "전주에 온 김에 빵집 검색하다가 왔어요. 토요일 오후 2시쯤엔 남은 빵이 많이 있진 않았지만 운좋게 피스타치오 바게뜨와 무화과 깜빠뉴를 살 수 있었어요\n너무너무 맛있어서 빵집에서 순삭했어요. 깜빠뉴는 발효가 잘 된 빵에서만 나는 향긋한 냄새가 나고 피스타치오 크림 바게뜨는 더 할 나위없이 맛있어요. 그리고 너무너무 친절해서 전주 인상이 더 좋아졌어요.",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjAyMjhfMTcy/MDAxNzcyMjU1OTM3OTgz.NqJ93As779bkas4D31yIxHXKXKbkWG6SrAny_htaq7cg.6HWHV5Ljr3xXWZRmjxmOu30KXuGF3_Ik79OjmWfLEk8g.JPEG/20260228_135929.heic.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjAyMjhfMjA3/MDAxNzcyMjU1OTM4MzE5.Xt-TNHVoGmbHJIzjz7Cy-yKjyIVUxE7QKSbGVA0JTh8g.x-XNyYO9LWDeGEi_WhOIOswPWNWXtAyntUW0RFOYpS4g.JPEG/20260228_140748.heic.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "아퐁뛰"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1762730414",
+    "name": "히포파운드",
+    "address": "전북 전주시 완산구 기린대로 130",
+    "roadAddress": "전북 전주시 완산구 기린대로 130 1층 , 히포파운드",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.82056,
+    "lng": 127.15343,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "0507-1458-6290",
+    "hours": "매주 화요일 휴무",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20250702_49/1751430288790mFakK_JPEG/PSX_20250701_222614.jpg",
+      "https://ldb-phinf.pstatic.net/20250702_263/1751430392984GuYYs_JPEG/20250509_121347.jpg",
+      "https://ldb-phinf.pstatic.net/20250702_75/1751430393179BDOMs_JPEG/20230627_082859.jpg",
+      "https://ldb-phinf.pstatic.net/20241105_162/1730796859977sGhwI_JPEG/20241105_130332.jpg",
+      "https://ldb-phinf.pstatic.net/20231108_50/1699451375043vw1Ye_JPEG/1000001747.jpg",
+      "https://ldb-phinf.pstatic.net/20220125_88/16430834739832FlIP_JPEG/37015532-92D7-4ECC-B45B-2D449B5E156A.jpeg",
+      "https://ldb-phinf.pstatic.net/20220125_146/1643083474205X6vxC_JPEG/6F6EEA26-28CF-4F10-80A1-86CEBBA614A6.jpeg",
+      "https://ldb-phinf.pstatic.net/20240622_195/1719028526254mox6v_JPEG/1000004051.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20250702_49/1751430288790mFakK_JPEG/PSX_20250701_222614.jpg",
+    "reviews": "방문자 리뷰 425",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1762730414",
+    "instagramUrl": "https://www.instagram.com/hippo_pound",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "버터롤의 고소함이 가득한 베이글 명소",
+    "conveniences": [
+      "포장",
+      "간편결제"
+    ],
+    "roadGuide": "전주한옥마을 제1주차장 맞은편에 위치하고 있습니다.\n주차는 주변 공영주차장에 부탁드립니다.",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "전주 베이글샌드 히포파운드 비주얼만큼 맛도있을까",
+        "url": "https://m.blog.naver.com/leeyoungohhh/224506838044",
+        "name": "투머치토커의 리뷰일기"
+      },
+      {
+        "title": "[전주 베이글 맛집] 제주도에서 전주로 이전한 &#39;히포파운드(Hippo Pound)&#39;  우유크림믹스후르츠·대파크림 잠봉뵈르 샌드부터 야끼소바버터롤·카이막까지",
+        "url": "https://m.blog.naver.com/jabdahan_maltese/224496187663",
+        "name": "잡다한말티즈"
+      },
+      {
+        "title": "전주 웨이팅 필수 빵집! <히포파운드> 내돈내산 / 주말 / 웨이팅 / 솔직 후기",
+        "url": "https://m.blog.naver.com/aaak_77/224504648830",
+        "name": "aaak_77님의 블로그"
+      }
+    ],
+    "reviewTotal": 425,
+    "imageReviewCount": 217,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "서비스",
+      "메뉴",
+      "대기시간"
+    ],
+    "visitorReviews": [
+      {
+        "body": "골드키위요거트크림치즈샌드 먹었는데 너무 맛있어요!! 제주에서 전주로 이사가셔서 아쉬웠는데,, 한옥마을에서 만나서 너무 반가웠어요☺️☺️\n단 걸 잘 못먹는데 크림이 어떻게 이렇게 맛있을 수 있죠? ㅠㅠ 키위도 통으로 가득 들어있구 넘넘 추천드려요!! 🩵🩵 사장님도 친절하시고 디저트 메뉴도 너무 맛있어서 방문하시기를 추천드립니다. 한옥마을 메인스트리트에서 ",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMzBfMjQ1/MDAxNzk2MDAwOTc1NTU5.Xl_D0mbR4W-jKbcyPhFDku2-UDdqpwFCEW_TSJrTy3sg._rBb7LwvIzMpxO2Sx-21YVjtZz8RT-cAlLrWWcqgzSMg.JPEG/7A95DEFF-2954-4AEC-A8B6-F1015684C112.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "강혜진7548"
+      },
+      {
+        "body": "제가 정말 조아하는 곳이예요... 몇번 사먹었는지 기억도 안 나요 제주도 계실 때부터 사먹었는데 변함없는 맛.. 망고 후숙 잘됐다고 하셔서 망고 담아갔는데 진짜 맛있었어요ㅠㅠ\n여기 야끼소바롤도 맛있는데 사먹기 쉽지 않음..\n사장님 건강하게 오래오래 장사해주세요🫪",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTNfMTAy/MDAxNzk0NTY4NTkxMTYz.MjBK2pgl-KL8ZyrLiT_8ef9nkoWmeqKuBnEvDVOWYQQg.r8UGKPCixBOl4eBMQidzl1ozio0013tBta_DYdVt2NUg.JPEG/588C5B20-D2BF-4900-90B8-EA6A8ACBD20E.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTNfMTcg/MDAxNzk0NTY4NTkwNjAy.1wAVAGOslE4Y5bcqSv8ccwhkBxeRvJAcGOtlLZdl-ZEg.m2yV4hPWorqM-DwLnJ5sAsSXkkzrEg-ZjhkJyCt_BNUg.JPEG/3DBE1842-2921-4567-A1E9-757044C81E77.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "난너무귀여오"
+      },
+      {
+        "body": "전주 도착하자마자 하나 사먹고 너무 맛있어서 집 돌아가기 전에 또 들러서 샀어요🤤 냉장보관하고 먹었는데도 맛있더라고요! 제가 이제까지 먹은 베이글샌드랑 비교도 안돼요ㅜㅜ 크림이 하나도 안 느끼해서 부담없이 먹게 되더라고요 정말 추천합니다…🤍 그리구 사장님께서 친절하게 응대해주셔서 감동했어요 ㅜㅜ",
+        "images": [],
+        "author": "혜연00"
+      },
+      {
+        "body": "❤️ 통귤크림샌드 : 재구매한 통귤크림♥︎ 통귤 팍팍 들어있어서 개운하고 상큼하고 진짜 베스트!!\n❤️ 그릭 생망고 : 작아서 먹기 좋고 그릭요거트도 망고도 엄청 부드러워용! 망고가 놀랍게도 길쭉한 스틱 형태라 끝까지 망고가 가득:)\n❤️ 황도 복숭아 요거트 샌드 +히비스커스크림\n엄청 큰 복숭아 2개가 대놓고 들어있어용!! 커서 먹긴 힘들지만 과일 꽉 차서",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MDNfMjkg/MDAxNzg1NzE1MzI2Mzk4.jYM_dxs-18rL_E2FUk5DXuciRvzEESzKx4xvjFzOdv8g.8lnjW2qQMo7fGDIf4mCcO9evvALtIugoU4W3RJW4FAog.JPEG/80557.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MDNfNjAg/MDAxNzg1NzE1MzI2Mzg1.dlHXK69Pn3NUJN2btml_mZHToPARriItNCIwURBBm1sg.n9SqIHKdQN4S_2INGJQlcdZhIXdY5DTkzq-oatgmqhkg.JPEG/80539.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MDNfNjgg/MDAxNzg1NzE1MzI2NTU4.rJfX5Mq1ymjch8ekxrx4Bs-efsLMCTn7PehiBKDbjbQg.7aG1_8eIDtrFgBdwT4eDWaryhOFg281slXGDoFdhX6gg.JPEG/80540.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "예두부"
+      },
+      {
+        "body": "친구들 선물사서 귀가!\n귤은 사장님추천이였는데...제입맛엔 사실 별루엿고ㅎㅎ\n무화과 맛있게.잘먹었습니다",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjFfMzgg/MDAxNzk1MTkwMjA1MjIy.2BCwb3OElPPm8wcD7yzwdNQGStdWnTvQ2LhpOSXp9tAg.FeXr6g78zE5FCj2kFBAy5qX9FubuDOfdCnsJh3o6aGYg.JPEG/6697.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "하이4233"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "33277058",
+    "name": "풍년제과 본점",
+    "address": "전북 전주시 완산구 팔달로 141",
+    "roadAddress": "전북 전주시 완산구 팔달로 141 풍년제과 본점",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.81511,
+    "lng": 127.14795,
+    "category": "베이커리",
+    "mcid": "CAFE",
+    "naverCategory": "베이커리",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "21:00에 라스트오더",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20261127_258/17957704940444k9PR_JPEG/KakaoTalk_20261127_180004880_01.jpg",
+      "https://ldb-phinf.pstatic.net/20261113_48/1794571159233ipBPy_JPEG/KakaoTalk_20261113_163034872.jpg",
+      "https://ldb-phinf.pstatic.net/20261113_154/1794571149261vB2iS_JPEG/KakaoTalk_20261113_143702874.jpg",
+      "https://ldb-phinf.pstatic.net/20261113_123/17945711438282Kw6W_JPEG/KakaoTalk_20261113_143702874_02.jpg",
+      "https://ldb-phinf.pstatic.net/20220106_205/1641453377560ob3JX_JPEG/1-3.jpg",
+      "https://ldb-phinf.pstatic.net/20220106_47/1641453393781PaE3y_JPEG/4-3.jpg",
+      "https://ldb-phinf.pstatic.net/20220106_264/1641453431208D4YP9_JPEG/2-4.jpg",
+      "https://ldb-phinf.pstatic.net/20220106_152/1641453407082SYavV_JPEG/5-3.jpg",
+      "https://ldb-phinf.pstatic.net/20220106_11/1641453830429nbAXw_JPEG/%C1%A4%BB%E7%B0%A2_%BC%DB%BD%C7%C0%FC%BA%B4.jpg",
+      "https://ldb-phinf.pstatic.net/20220106_261/1641453813602tvEqV_JPEG/%C1%A4%BB%E7%B0%A2_%B6%A5%C4%E1%C0%FC%BA%B4.jpg",
+      "https://ldb-phinf.pstatic.net/20220106_183/1641453802112cPBro_JPEG/%C1%A4%BB%E7%B0%A2_%BB%FD%B0%AD%C0%FC%BA%B4.jpg",
+      "https://ldb-phinf.pstatic.net/20220106_99/1641453844134tEOc2_JPEG/%C1%A4%BB%E7%B0%A2_%B1%E8%C0%FC%BA%B4.jpg",
+      "https://ldb-phinf.pstatic.net/20250731_101/1753923774416AJvxf_JPEG/%BA%BB%C1%A1_%B8%DE%B4%BA%C6%C7_%BC%F6%C1%A42_%B8%DE%B4%BA%BB%E8%C1%A6.jpg",
+      "https://ldb-phinf.pstatic.net/20250731_131/17539237695332djs7_JPEG/%BA%BB%C1%A1_%B8%DE%B4%BA%C6%C7_%BC%F6%C1%A41__%B8%DE%B4%BA_%BB%E8%C1%A6.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20261127_258/17957704940444k9PR_JPEG/KakaoTalk_20261127_180004880_01.jpg",
+    "reviews": "방문자 리뷰 15,650",
+    "naverPlaceUrl": "https://m.place.naver.com/place/33277058",
+    "instagramUrl": "https://www.instagram.com/poongnyeon.bakery",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "",
+    "conveniences": [
+      "포장",
+      "배달",
+      "단체 이용 가능",
+      "무선 인터넷",
+      "남/녀 화장실 구분",
+      "주차"
+    ],
+    "roadGuide": "※ 풍년제과 본점 1주차장 : 전주시 완산구 팔달로 137(본점 옆건물)\n※ 풍년제과 본점 2주차장 : 전주시 완산구 전동 109\n※ 풍년제과 본점 전용주차장 이외의 주차장은 지원해드리지 않습니다.\n※ 전용주차장 공통 사항\n - 최초 15분 무료 회차\n - 20,000원 이상 구매시 주차비 1시간 무료\n - 체험 고객 90분 무료(추가 20,000원 이상 구매시 무료 1시간 추가)\n - 최초 30분 1,500원\n - 추가 10분당 500원\n - 일일주차요금 50,000원",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "카카오 함량을 높여 진해진, 전주 풍년제과 본점 &#39; 더 리얼 초코파이 &#39; 솔직 후기",
+        "url": "https://m.blog.naver.com/ateasenote/224507633736",
+        "name": "Atease_노트 ☕️"
+      },
+      {
+        "title": "전주 PNB풍년제과 본점 초코파이",
+        "url": "https://m.blog.naver.com/morningbbang__/224505164403",
+        "name": "#"
+      },
+      {
+        "title": "전주 베이커리카페 전주 베이커리 전주 빵 맛집 풍년제과 가루쌀빵 이벤트 풍년제과본점",
+        "url": "https://m.blog.naver.com/dodobaby22/224505710258",
+        "name": "엄마의행복기록"
+      }
+    ],
+    "reviewTotal": 15650,
+    "imageReviewCount": 9344,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "목적",
+      "서비스",
+      "메뉴"
+    ],
+    "visitorReviews": [
+      {
+        "body": "전주에 들렀다가 선물용으로 딱 좋은 수능초코파이세트(18,000원)를 구매했습니다. 11월 19일까지만 판매하는 시즌 한정 상품인데, '당신을 응원합니다!'라는 문구가 적힌 박스에 '합격' 글씨가 새겨진 초코파이 10개가 알차게 들어있어 선물하기 정말 좋네요.  \n​수능 세트 외에도 종류가 워낙 다양해서 구경하는 재미도 쏠쏠했습니다. 가성비도 좋고 포장도 ",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTZfNDYg/MDAxNzk0Nzk4OTQyNzYz.Fo-Y17Eht73ldvmIk1W1E9l72lrFya0sATheG-_oEJYg.r6j0xjbYkuMNrTqH4GJoTb0hi1_Blo8KouLDMqUpd2Eg.JPEG/video_thumbnail.jpg",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTZfMjUg/MDAxNzk0Nzk4OTQzMjc4.LePJGadKwTGwf2hAsEDeXVFJSz4ehbaj5ie7hjd4L5cg.Q9T_vFYVZPUK22OX7k87vKfy7i5ZSF4cz6BlGPyEaJMg.JPEG/1000097176.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTZfMTQ0/MDAxNzk0Nzk4OTQzMjUw.t7zfILxpYQV21HspLDr56pS2vFPXMkFyXRLk7QNQNtgg.VXJWAo-8ICTqVLQnUEcYjHYHodM0RPBHXscgNsojtgAg.JPEG/1000097175.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "5u****"
+      },
+      {
+        "body": "전주에 오면 꼭 놓치지않고 들러야하는 곳이에요\n풍년제과와서 빵만사서 바로 나가서 위에 2층은\n어떤지 궁금했는데 어제는 시간여유가 있어서 잠시\n둘러보고왔어요~😆😆\n이렇게 공간을 쾌적하고 멋지게 꾸며놓은줄 몰랐네요\n다음엔 커피도 같이 주문해서 위에서 시간 보내다가\n와야겠어요~~ 항상 맛있게 먹고있어요~~👍👏",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjhfMjMx/MDAxNzkzMTY2MzQwMTk2.94YUq1xpXFv-58vpsc8xvoI3Cg8Pyo9JSp0c6Qvxx9gg.LKHF3kowQSi-yRdncx-xCzyPPwPC_7gnYzwReuK59bgg.JPEG/FB744492-8E3E-4E7E-B828-B2D7C82497C5.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjhfODgg/MDAxNzkzMTY2MzQ3MDE3.eoQDuPCvtwKi_AuQzx5RmThE7UbJ1l-aKiYmyi2zKr8g.ZbkMfJNdiQ_xphUcItfmDLF7deYeaA5ou7L_PPXDDLQg.JPEG/B6DBEDBC-6301-45F2-B946-80ABDDB0886E.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjhfMjcy/MDAxNzkzMTY2MzUxNzMw.dbSLaK8nTu8fc10CbQqrTpllKNddon_Fjy9d041OEdwg.nJMGUAVC-qSBNjEUXe1pPRLbsJ-Lqrhw8u_-8Pz2RXUg.JPEG/0D4FF914-7EB5-4E33-979E-F4A668DCE0DC.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "BBangjuu"
+      },
+      {
+        "body": "전주 여행에서 꼭 들리고 싶던 풍년제과 본점에 들려서 초코파이랑 모주 구매했습니다 🥰\n여행 기념품으로 나눠주기 편하게 포장되어 있고 미니 사이즈 초코파이가 귀여워요. 가성비도 좋은 빵집인거 같아요💖",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjVfMTQ4/MDAxNzk1NTg1NTcxNDkw.KAuACkBkd-kr7EIklhIwKyj_m9MGFR6z0SwQo9wOWt0g.s-Ob2miuCZoBpRY0NbK4YdpNiZj9hFapP9I_QGMNJGIg.JPEG/1B498FF9-EBA4-408F-82DF-C0D514A6C53A.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjVfMTgy/MDAxNzk1NTg1NTcxMjc3.FSehx2CUoqi207Ik1I0N2omTGrWi5swqE9uO2FrkdbEg.bt-fOa72l6ayHRFYdVJ_eoHbhFWWKZUsVawsXB12YVcg.JPEG/C20325CD-4E69-44D1-9F0E-CD4A07B9F3A5.jpeg",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjVfMTI1/MDAxNzk1NTg1NTczNjA3.8meRIlba89fLzFRMAgidbg7hb1UeJW_WiB_9SWTIGagg.zJWRfuft9Ghxjg7LDyoGIZ8Q2GRsw7sSk3owFBdmdZAg.JPEG/147D7D34-5343-42EA-A4A8-7F26F38F3585.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "중부동 불닭발"
+      },
+      {
+        "body": "완두크림빵이랑, 두바이소라빵, 초코파이를 샀는데\n진짜 빵이 다 맛있었음.\n\n그런데 초코파이는 살때부터 너무 공장에서 나온 재료라서 고민하다가 샀음..\n여기까지와서 사는건 방부제가 덜들어가고 팜유를 피하려고인데 너무 몽셸이어서 두번먹진 않을것같음..\n하지만 다른빵은 다 맛있었음. 종류도 진짜 많고\n\n그리고 직원이 핵 지쳐보였..",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTdfMTg4/MDAxNzk0OTI0MjQ3Njk2.o04AhK-fSV7rCULSXKG06rnwfmOI89FBUH68caWt1Hwg.1tpILhE4i7Rhp7IjE2WrVdlryn70fs7UOzj5_3zt7KMg.JPEG/20E038E7-E657-44DA-B4BD-26A44B608046.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTdfNjYg/MDAxNzk0OTI0MjQ3MjUx.py_MVnHPMvuFakVxVwwfUr-nx5Rn7r4DVwluV53BFigg.77pd5mutNTnWJUGL4_DJMWwlfyfEkpH7-KpagznQl9Ug.JPEG/B0A0CB7C-8A34-4DCB-8AD2-80FFAFA2EDE3.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTdfMTcy/MDAxNzk0OTI0MjQ4ODk0.mJ_xe57DOL2c8M3Pa33qjT0n6REI4aXRbCTOBqqL0qsg.X0cQtCXHAiBSiDq_KYLQqzlYKPsHD0qlcKb10fgDwTAg.JPEG/2FAB9059-89A3-4A24-80FD-B28AF2E98405.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "오늘도럭키"
+      },
+      {
+        "body": "오랜만에 전주에 와서 풍년제과에 방문했는데 초코파이 종류가 너무 많아서 고르기 힘들정도로 행복했어요!!\n너무ㅜ맛있는 맛들이 많아서 하나씩 다 먹어보고 싶네요!\n다음에 전주에 오면 또 방문할거 같아요!\n초코파이 말고도 다양한 빵들이 많아서 좋아요!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMzBfOTUg/MDAxNzk2MDI4MDY5NDQ0.EUB-r2-07zX2y-NSckLIy-qwybei4pi5aoQUjbRckWEg.VjGf1fHeSibffIPKBqvd9yh0SVouu7-sotfZR4vHmtkg.JPEG/B15AEFE5-9E20-4C39-9C73-951E0B776354.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMzBfMjYg/MDAxNzk2MDI4MDY5NjQ3.gn4Ba2BSklt1lGcfqLlblqJ9tKM1XJzsFe-BhkZTLSQg.X7noOcH7qSXyqH_GSNfjpW96JqCu6jq4fHKLKfNRawgg.JPEG/B01AC2FB-2DAA-41A9-AEAE-25B890DA724C.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "Banana우유"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "13522867",
+    "name": "길거리야",
+    "address": "전북 전주시 완산구 백마산길 28",
+    "roadAddress": "전북 전주시 완산구 백마산길 28",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.81738,
+    "lng": 127.09018,
+    "category": "베이커리",
+    "mcid": "CAFE",
+    "naverCategory": "베이커리",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "20:30에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20210402_139/1617324025387jOkYp_JPEG/YGky-VFbvixLPfnRbowehP6U.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20210402_139/1617324025387jOkYp_JPEG/YGky-VFbvixLPfnRbowehP6U.jpg",
+    "reviews": "방문자 리뷰 1,279",
+    "naverPlaceUrl": "https://m.place.naver.com/place/13522867",
+    "instagramUrl": "",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "전주 대표 바게트버거의 바삭한 매력",
+    "conveniences": [],
+    "roadGuide": "",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "전주 간식 추천 한옥마을 주변 음식부터 먹거리 선물까지",
+        "url": "https://m.blog.naver.com/vitaho/224501876596",
+        "name": "비타호의 취향지도"
+      },
+      {
+        "title": "[전주 한옥마을 맛집] 전주 놀러 갈 때마다 빼놓지 않고 꼭 사 먹는 바게트 버거 원조!! &#39;길거리야&#39; 솔직 방문 후기",
+        "url": "https://m.blog.naver.com/van9306/224483920513",
+        "name": "두부로그"
+      },
+      {
+        "title": "전주 명물 바게트버거 첫도전해본 전주 맛집 추천 길거리야",
+        "url": "https://m.blog.naver.com/nemnem22/224482575301",
+        "name": "동백꽃처럼"
+      }
+    ],
+    "reviewTotal": 1279,
+    "imageReviewCount": 163,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "서비스",
+      "가격",
+      "음식량"
+    ],
+    "visitorReviews": [
+      {
+        "body": "예전보다 크기가 작아지고, 가격은 훨씬 올랐지만 그래도 맛있는..\n✔️바게트버거(6천원) 우리 가족들이 정말 맛있게 먹는 바게트버거예요. 청양고추가 들어있어 느끼하지 않고 매콤하게, 끝까지 맛있게 즐길 수 있어요. 양배추와 다진 고기가 꽉 차 있습니다. 소스는 특���소스인지 감칠맛이 있고 매력적인 맛이에요. 살짝 크리미하면서도 타코 소스같은 느낌. 맛있지",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjhfMTUy/MDAxNzkwNTUxNzA4OTY1.0nzxY4PMY8x20Uu4Abbm1XgNv6Q8lsQ7OnIxBHMzVu8g.ceHrf_zRSZ_COdHd8lPHvHiKpd4xerfXJY62pUJZDb0g.JPEG/D4E05424-348B-4057-ACE1-51DDD3B79C7E.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjhfMjY1/MDAxNzkwNTUxNzA4ODg0.nrhxrdEIRMDRadJ3zvAWYzNNMpydFMQsb-r2z0AOTHog.EKydUA9koddYkWNwrmqHbGsH48qKU45HEbNekJEqvQ8g.JPEG/7D9E98B4-883E-4B17-84F0-8AC9F698EBDB.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "나의교관님"
+      },
+      {
+        "body": "🤗 바게트버거 잘 먹었어요~\n\n🅿️ 길 건너편 무료 주차장\n💸 바게트버거: 6,000원",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTRfNTUg/MDAxNzkxOTQ5MDI4ODE2.zrdVQCKNihLaBTJ73OTskvwxJJpGJQwxGzaMqZgLePkg.df2xSA0nzxNUnnc3TIXGlv-VdF3OgsnwKMvFqbKh_L0g.JPEG/20261013_121708.heic.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTRfMTk3/MDAxNzkxOTQ5MDI3Nzc2.Tr-RfdWHZ9CiYr5OuZ6TJWcJAQbCKvODG7qtRtmnxzMg.k-JRlDVW1EznKFDWbrktb9hbC_PT9ZBaXF1KKJcdd2cg.JPEG/20261013_104609.heic.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTRfMzMg/MDAxNzkxOTQ5MDI3NzE0.Os91_e9Ih3vw5uPz8jTQ6FNm-OQtC4w5HsMp3IG5G_sg.gPzE6z6aX_TAC7vtf9pvBI74aDj6nbMteCImahRtZGkg.JPEG/20261013_104628.heic.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "달보드레42"
+      },
+      {
+        "body": "남자 사장, 여자 사장 모두 불친절.\n가게에서 먹으면 최소한 바게트를 잘라 먹을 나이프는 있어야 되지 않나? 잘라주지도 않고 나이프도 없고. 더구나 물어보니 남자 사장은 잘라주지 않는다고 하고, 여자 사장은 자르는 칼이 없다고 하고,  부창부수. 보다 보다 이런 집은 처음.",
+        "images": [],
+        "author": "데돈데"
+      },
+      {
+        "body": "ღ 바게트버거 6,000\n\n추억의 맛,,✨",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDVfMjY4/MDAxNzkxMjAwNDY0NzI3.VkDljI4xRZzMpC7qnTh4GZOZNotYrSB715vNRJHp1Cwg.m5_TcBnBQ9UmTjZ8DEA3mCZDVvvuVV0jM3OKa19h3Psg.JPEG/84D35D70-520F-4939-9D25-B28D1106C240.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDVfMTkw/MDAxNzkxMjAwNDY0Njc5.TysRFwvLKbANeQXOMxxl33jlhp36j0fj7mewJi6zIrYg.Fjixl9krdwK_ehckH7PvH-oFRZAwz7GOlpfDAVUQMUog.JPEG/779CBC2C-2FF1-462D-9172-7D6504788064.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "구스링"
+      },
+      {
+        "body": "매력 있어요! 전주 가면 먹어볼 만합니다😀",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MDVfMTc4/MDAxNzg1OTQwNzc5ODU5.3KVGEqEephznYeIDLcFCqAYGh3YH60VQe4XHX0If6Rsg.pTmoXf1l1Yo3O6cCkFv5uVV6pR3Vh8hQ3XU3SVARTSkg.JPEG/20260802_170928.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MDVfMjMx/MDAxNzg1OTQwNzc5ODM2.kqweRKCeRKy0OXpqCp4YWsgvhBCEI8rHEPtf8VdXR3Mg.zswZb9hfhAG35KqULiJj72XG37bxcCv-ewlbINv-YQMg.JPEG/20260802_170949.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MDVfMTAz/MDAxNzg1OTQwNzc5ODc0.07v2D_tqieK_AKTjgUn1_mbfdqCmsxG-A4ufvhq-I1wg.jCJVWZ--JyJdGn9-dgi_-TN8JHCF-RAvXwuATCg7WZ8g.JPEG/20260802_170906.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "호잇HOIT"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "35074724",
+    "name": "교동고로케",
+    "address": "전북 전주시 완산구 경기전길 126",
+    "roadAddress": "전북 전주시 완산구 경기전길 126",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.81386,
+    "lng": 127.15112,
+    "category": "베이커리",
+    "mcid": "CAFE",
+    "naverCategory": "베이커리",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "20:30에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20200121_245/1579615201411TI7wH_JPEG/4XzgWM7OelQccPAXDAtT8Kxv.jpg",
+      "https://ldb-phinf.pstatic.net/20200507_201/1588779820579o40Qv_JPEG/OnQfMMsE5XUjQ42Dn4gZL9_n.jpg",
+      "https://ldb-phinf.pstatic.net/20250207_113/1738895960774CoJx4_JPEG/1738895906643-5.jpg",
+      "https://ldb-phinf.pstatic.net/20250207_246/1738895694507t4Qjq_JPEG/PA295066.JPG",
+      "https://ldb-phinf.pstatic.net/20250207_215/1738895919454wlGiA_JPEG/1738895906643-8.jpg",
+      "https://ldb-phinf.pstatic.net/20250207_291/1738895994819iYh2S_JPEG/1738895906643-6.jpg",
+      "https://ldb-phinf.pstatic.net/20250207_147/1738896015227R1i0j_JPEG/1738895906643-2.jpg",
+      "https://ldb-phinf.pstatic.net/20250207_123/1738896033736XWoqm_JPEG/1738895906643-3.jpg",
+      "https://ldb-phinf.pstatic.net/20250207_177/1738896047037xOAul_JPEG/1738895906643-7.jpg",
+      "https://ldb-phinf.pstatic.net/20250207_37/1738897961513PTQC2_PNG/1738897935226-1.png",
+      "https://ldb-phinf.pstatic.net/20250207_201/1738897949381x7wVq_JPEG/Screenshot_20250207_121205_KakaoTalk.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20200121_245/1579615201411TI7wH_JPEG/4XzgWM7OelQccPAXDAtT8Kxv.jpg",
+    "reviews": "방문자 리뷰 3,019",
+    "naverPlaceUrl": "https://m.place.naver.com/place/35074724",
+    "instagramUrl": "",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "매콤함이 매력적인 전주비빔밥 고로케",
+    "conveniences": [],
+    "roadGuide": "",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "전주 한옥마을 먹거리 추천 전주비빔밥 고로케를 맛볼 수 있는 교동고로케",
+        "url": "https://m.blog.naver.com/jylimm1121/224441988269",
+        "name": "Hi My Life"
+      },
+      {
+        "title": "전주한옥마을 먹거리 전주비빔밥 고로케 교동고로케",
+        "url": "https://m.blog.naver.com/card2811/224433661447",
+        "name": "행복 가족 일상 이야기"
+      },
+      {
+        "title": "전주한옥마을 길거리간식 비빔밥고로케 추천 교동고로케",
+        "url": "https://m.blog.naver.com/shungvely-o-/224485323489",
+        "name": "젤리구름님의 블로그"
+      }
+    ],
+    "reviewTotal": 3019,
+    "imageReviewCount": 508,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "서비스",
+      "위치",
+      "목적"
+    ],
+    "visitorReviews": [
+      {
+        "body": "전주 사람으로서 한옥마을 길거리 간식으로 추천해요!! 특히 오늘처럼 이른 오전에 오면 갓 나온 고로케들 먹을수 있어서 좋네요~크림치즈고로케 간식으로 잘먹었어요! ㅎㅎ",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDdfNTQg/MDAxNzk0MDE2NjA5MDI4.-7SGVzE70wKNzFJYrCOiQj5HvxLbuz1l2MXToNP4I0Ug.1OmS_7r1nNAgdAowCJ01XqJ04AZT9t9bKy8IBKpmfbkg.JPEG/7A549BC6-AB8C-49D8-AA79-2DE0845950A4.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDdfMTg1/MDAxNzk0MDE2NjA5MjMw.eIwlM8W4UwWznOOAefTg3KD3SV_M7tTNJp0E4lscwFkg.ldVcA2hByMYV1DYScixrIsbVM0u_KjV09r5p2cYbdcEg.JPEG/F704C4B3-73A0-42DE-AA6E-556D2B7F6D08.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDdfMjUy/MDAxNzk0MDE2NjA5MDgz.zxAYqqNn1EH1gvXuWciE-pQrtHzBzwieVPMolVd1L7og.BazmFjvWNdLv7rl_haE9f-24qwtqGltODG_wAdviAUQg.JPEG/A6530C36-72E8-4444-A7BD-D61A262E841F.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "럭키야33"
+      },
+      {
+        "body": "인스타 추천으로 먹어본 간식\n\n전주한옥마을에서 식사, 간식 \n통틀어 제일 만족합니다 👍 \n\n감자, 통판, 전주비빔밥 고로케 먹었는데\n세가지 모두 앙금속이 가득가득 \n\n진짜 추천합니다 ❤️",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTdfMjA0/MDAxNzk0OTIxMTQyMzY1.9YCqKIRyy5R2WMDbGNB4aBdOVAE5EinwZxkDlJca-qMg.v3E-KX9Cexl1yM8S-EOJNiK79Vz1D9vGjWSlGXEuO6gg.JPEG/20261115_161519.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "바나나우유유유유"
+      },
+      {
+        "body": "궁금해서 맛만 보려고  다른 데는 없을 것 같은 비빔밥 고르케만 2개 7,000원 구입\n배부르고 식은 상태여서 맛보아서 잘 모르겠는데 따뜻하고 배고픈 상태라면 맛이 없을 수 없는 맛",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMzBfMjEy/MDAxNzk1OTkwODQ1MzQy.P5YhcHpzcAo2F_pRj0D6V78Bx1htLorbAGqGHJuIepIg.WNDM7TwltGcpmUCiza-eRZYomXFJ7V6LtTSePsfMRJcg.JPEG/20261129_161957.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMzBfNTgg/MDAxNzk1OTkwODQ1MzE3.Puhf57rYt7XGto5WIf80CJ-5X4Z-FpDxVyFWtI1C_f0g.OCwdeC59eAHnCmWc0kqpsaFodc1lPJkhU7d7ci47Q3Ag.JPEG/20261129_174823.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "wootta"
+      },
+      {
+        "body": "비빔밥 고로케 먹었는데 바삭매콤해서 맛있었어요!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTJfMjEz/MDAxNzkxNzk4NDYzNDE3.7sn9ZU_SSImuTIc5-DIqItVuXdnI8ANWjRLUEjSW5d4g.Yf5zeX6gb6t8SlVbV0v1QQ9PA5v2ECNX-ZV6wC1Qvlsg.JPEG/20261010_153701.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTJfMjY4/MDAxNzkxNzk4NDYzNDIy.9p3iMQco3MRFR8CIF1cRUKawTAxElVrN4oq_U3mROY0g.r1okl-OEI_TN175YqRFLFb_F9iRcxmZaP4mmU66VrwUg.JPEG/20261010_153706.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTJfMjkw/MDAxNzkxNzk4NDYzMzU1.pAjDHV1foX5uxRopyyW99Ehe-eFI1MPuLopUS0eIvm0g.Ht2uVFBoS14XkNJTkCZ_j9_45z8vyV3BGoNVXdUfOMwg.JPEG/20261010_153731.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "긍정왕피카츄"
+      },
+      {
+        "body": "비빔밥 고로케가 있어서 먹어봤는데 속도 실하고 맛있어요\n겨울에 먹던 야채 호빵맛인데 업그레이드 된 맛이에요!!\n지나가다가 1개 먹기 딱이네요!!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDNfMjQ5/MDAxNzkxMDA0ODg3Mzc0.YiJgkStlKf4R_XDSZlspDL9YP5Lx0TkkZIBSixSWO0cg.VXoOFg_X-GCJnhMXY0Rz9AjlS-kbWO_6XP8bVJB8soIg.JPEG/D1E8E161-D854-4D28-B95E-AF12241A3642.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDNfMTYz/MDAxNzkxMDA0ODg3MTc0.I7OLpJKaxBDnf2NJ0-C5VgKstOAOG_wrCBwMyueUR1Ag.rlkoD4-619gcWFh-FbXGGZiDI2Sc5xBSyBzW3qjk35sg.JPEG/A192B5E4-156B-4D2A-A242-BB46EBA67D12.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDNfNTcg/MDAxNzkxMDA0ODg4NTk3.p_nXRg7-zZXI3iJ8XCULjHWndnK4127mcKfCLZ51tPcg.UMbgf5LFHthNPQFagBgZZ1U-fQ_3peVHghXMd8M6R9sg.JPEG/4AD8DFC2-0388-4DA8-9EC0-E2BEA2B37EBD.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "팬더가 좋아"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1045748391",
+    "name": "쇼드",
+    "address": "전북 전주시 완산구 은석길 10-23",
+    "roadAddress": "전북 전주시 완산구 은석길 10-23 노키즈존 (중학생부터 이용 가능) / 노펫존",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.79244,
+    "lng": 127.19536,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "0507-1304-5729",
+    "hours": "매주 화요일 휴무",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20251121_149/1763705069293VTISU_JPEG/DSCF0247.jpeg",
+      "https://ldb-phinf.pstatic.net/20251121_90/1763705068771HiKwU_JPEG/DSCF0258.jpeg",
+      "https://ldb-phinf.pstatic.net/20251121_211/1763705069253izOhT_JPEG/DSCF0266.jpeg",
+      "https://ldb-phinf.pstatic.net/20251121_117/1763705069302PdudL_JPEG/DSCF0216.jpeg",
+      "https://ldb-phinf.pstatic.net/20260107_143/1767763948143hvI90_JPEG/6A1CB367-9433-41F4-8FAF-8D1DE8034603.jpeg",
+      "https://ldb-phinf.pstatic.net/20260516_210/1778911837221fwfsn_JPEG/IMG_3887.jpg",
+      "https://ldb-phinf.pstatic.net/20260103_112/1767423718073wuuqo_JPEG/IMG_1134.jpeg",
+      "https://ldb-phinf.pstatic.net/20261019_175/1792370544710Y49DO_JPEG/IMG_2499.jpg",
+      "https://ldb-phinf.pstatic.net/20260930_169/17907366213733YMeu_JPEG/output_1467007827.jpg",
+      "https://ldb-phinf.pstatic.net/20260629_247/1782713444109wCHs8_JPEG/6158D772-CED8-49FE-8305-F0506ED6254E.jpg",
+      "https://ldb-phinf.pstatic.net/20260307_243/17728872426743O5OG_JPEG/IMG_2471.jpeg",
+      "https://ldb-phinf.pstatic.net/20260516_226/1778911865205pFDoU_JPEG/E60833D0-D2DC-4426-87BE-43BACFC5D766.jpg",
+      "https://ldb-phinf.pstatic.net/20260107_291/17677640309636wQ2w_JPEG/578410CE-E859-45D9-9F92-46742F88DA2E.jpeg",
+      "https://ldb-phinf.pstatic.net/20250928_12/1759036731903VFYz5_JPEG/IMG_9258.jpeg",
+      "https://ldb-phinf.pstatic.net/20250928_44/1759036711437jeLII_JPEG/IMG_9287.jpeg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20251121_149/1763705069293VTISU_JPEG/DSCF0247.jpeg",
+    "reviews": "방문자 리뷰 242",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1045748391",
+    "instagramUrl": "https://www.instagram.com/chaud_coffee_house",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "라떼아트로 완성된 한 잔의 예술",
+    "conveniences": [
+      "노키즈존",
+      "남/녀 화장실 구분",
+      "주차"
+    ],
+    "roadGuide": "저희 카페 쇼드는 은석교를 지나서, 바로 좌회전 후 150m 전방에 위치하고 있습니다.\n버스를 이용하시는 경우 752번 버스를 타고 은석동입구 정류장에서 하차 후, 도보로 5분거리에 위치하고 있습니다.\n차량을 이용하시는 분들께서는 도로 폭이 좁고 자전거 및 산책하시는 분들이 계시니 서행운전 해주시기를 부탁드립니다.",
+    "nearestSubway": null,
+    "seatInfo": [
+      {
+        "name": "단체석",
+        "description": "최소 4명 ~ 최대 6명"
+      }
+    ],
+    "blogReviews": [
+      {
+        "title": "전주 근교 드라이브 카페 추천 유럽풍 디저트 카페 쇼드",
+        "url": "https://m.blog.naver.com/jsk5329/224498910067",
+        "name": "베이비치즈네 레벨업 육아일기"
+      },
+      {
+        "title": "전주 카페 추천 | 쇼드(CHAUD) 햇살이 예쁜 감성 카페 ☕",
+        "url": "https://m.blog.naver.com/nununana_day/224486299816",
+        "name": "눈누난나 블로그"
+      },
+      {
+        "title": "전주 카페 쇼드 | 유럽 감성 가득한 색장동 카페",
+        "url": "https://m.blog.naver.com/1231231929/224487228807",
+        "name": "애지중지한_하루"
+      }
+    ],
+    "reviewTotal": 242,
+    "imageReviewCount": 183,
+    "reviewThemes": [
+      "만족도",
+      "맛",
+      "분위기",
+      "서비스",
+      "주차"
+    ],
+    "visitorReviews": [
+      {
+        "body": "일단 인테리어가 너무 예쁘구요 인테리어가 예쁘구요 건물이 예쁨니다 ㅎㅎㅎㅎ 창문이 다 통창으로 크게 나있어서 개방감이 좋았어요!!! 날씨도 좋으니까 더 아늑하고 평화로운 분위기가 너어ㅓ무 좋더라구용 화장실도 깨끗하고 넓어서 좋았고 이곳저곳 신경쓴 티가 많이 나는 카페였습니다!!!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDZfMjg2/MDAxNzkxMjEzMTYwNTY5.OuUNvObBbjGhUUA5ma0J5rHDq7tj1kLrG5kec64fnqEg.1DBqsSmtgGiJEpKro73q5RovP0hAU96kVIlvB4Rc3I8g.JPEG/1000177182.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDZfMTI1/MDAxNzkxMjEzMTYwNTQy.SVSzXaaQ3C2ATLnLQ8qAEM1L4KYuh8Jb87G-jxGH06Ig.AIHfyl1_NkicPgnun4dpMQoUhg0oPMRUPc6VCXO0YA0g.JPEG/1000177176.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDZfMjkw/MDAxNzkxMjEzMTYwNjgx.sl3gYL2KiPyQ5nkN74O6OhbJPMrQyB4fZ8gxMvhhd2gg.0RZ6c84mHm6zuQHESVaW5xQdPs9GngDgniQPiSBNMfwg.JPEG/1000177175.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "헤헤헤79"
+      },
+      {
+        "body": "푸릇한 초록이들을 통창으로 볼 수 있는 뷰 맛집이에요. 🌿🌿\n사장님 너무 친절하시고 다 직접 가져다주십니다\n귀여운 곰돌이 티라미수도, 무화과 케이크도, 블루베리 크럼블도 다 너무 맛있어요 \n특히 무화과는 바닐라 버터 크림 같은 풍부한 맛이 좋았고 계절마다 나오는 에이드는 특별해서 꼭 시켜먹게 돼요\n\n이번에 소금빵이랑 바닐라빈 에그타르트도 먹어봤는데 따뜻",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MjdfMTIg/MDAxNzg3ODA1NzQ2MzY3.OItqIk_qhf99I3vG5G4ADUABg3oFAyCibrAFR9MJsvMg.qMeg4Sbj5to6PqO_aZPT7ck_k28hGuGv3R7U7b3p98gg.JPEG/0DFB2527-6531-4720-82E2-2F2B8C3F78D1.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MjdfMTY1/MDAxNzg3ODA1NzQ2NTY0.JVN0-MXVwXWD3lLBPaKp7rdEwaKJIECeAdVvQG7qTNcg.eAerJYDeSIupIBcstYyzQse4pprpQDtnQ5L15vjIt3gg.JPEG/B70F70F3-BB1F-4CB5-BF8F-A649ECD28B90.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MjdfMjI3/MDAxNzg3ODA1NzQ3NjAz.ZAeSkzBZsKI7aWFKwt6LhkCG2YSyyNN5RL7yDJZn9kog.WQy5WVMV1Fe_WC2SMRc6-llumDG6oibfqJyWIXwKrBEg.JPEG/0A165DBB-87CF-41DB-A61C-CDBF1684E1F7.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "리뷰만 보고 다니는 사람"
+      },
+      {
+        "body": "아메리카노 카페라떼  맛있어요 저번에 왔다가 사람이 많아서 못먹고 갔어요 오늘은 꼭 놓치지 않을 것에요 먹고 싶어서 왔습니다 사장님 잘먹었습니다 감사합니다 편안한 하루되세요",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTBfNzgg/MDAxNzg5MDE0MzYxOTYz.v8drUWXJiQ--3OseBQd9rlWCB5oozVMmib8qfjPNS4og.V0J-jy3tY2b6-_JhNB29MlzxV7b2lqjA5u5AmjR8xEMg.JPEG/20260910_125417.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTBfMTk0/MDAxNzg5MDE0MzYxODc1.LxnHtqog53CzSoOlNKJQSjWs9nH3TUz5XL5frAgso6Ug.PjbGh7l6bO5d0rERklz9fSO_SYBfjhbpJvFDKeublg0g.JPEG/20260910_125424.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTBfMjgg/MDAxNzg5MDE0MzYxOTQz.3Caxrqklv1KU2S7fXL9jWzDrabFYA5yLmiM4goNrhhUg.z23obKKSyns9mYyYNhchnVHEnnN2Dc-poKyUdnVygDUg.JPEG/20260910_125436.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "전주인싸곱창"
+      },
+      {
+        "body": "아메리카노, 계절한모금, 무화과케이크 주문했어요.\n카페 분위기와 잘 어울리는 메뉴들이였어요^^\n전주 외곽에 위치한 감성 카페인데 창밖으로 보이는 산과 하늘이 예쁜 곳이예요~",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTRfMTQ2/MDAxNzg5MzE5NDAwNzQx.Evvij6I5PnvXZMSYBP7NfSsW9HaJw5GCWYBgdyncbv4g.bMf3Lb5L-_7hRb4Uee6k6i2CjPj8NDEguJqwg059Y4wg.JPEG/20260913_154053.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTRfMTQy/MDAxNzg5MzE5NDAwNTc3.XTSv1ZEJmCQILI20bGINHQ8r4uPIVSWBkZb-GnxG2A4g.ryYo-2Zw9fQafPCIqfHvjpRUvdC75XUE9ywIjCmR6Ycg.JPEG/20260913_154158.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTRfMTQ2/MDAxNzg5MzE5NDAwNTcx.ms4xaWBoEqwTOTjXaIFtWVfW8quICgd6GIL3U3Ix7U8g.x9Xusf3ScDZxD3YH-Jyh-q_WL40sZlWQnP0ZfzxhJ20g.JPEG/20260913_154214.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "hr****"
+      },
+      {
+        "body": "여행 갔다가 전주 들어가는 길에 네이버에서 주변 카페를 검색해서 급하게 찾아간 곳이에요. 어느 방문객이 작성한 리뷰 속 음료가 너무 예쁘길래 '피로 회복 겸 예쁜 거 먹자!' 하고 갔더니 카페 외관부터 맛집!  차분한 브라운 우드톤과 생생한 초록빛의 조화로 눈이 편안하고, 주문받는 곳마저 아기자기하면서 귀여웠어요. 디저트도 맛있고 커피도 맛있었는데 여름을 ",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA3MDdfMTk5/MDAxNzgzNDMzODY0NzE0.SMjKXA8aOC6J-oe2FR0A_yGJqiDHy5SG3EsuaT6MCK4g.jei7CPkH9uPRMxw198bA3dADkBNwPFiblj_rgwPhh54g.JPEG/20260706_063817.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA3MDdfMjIg/MDAxNzgzNDMzODY0NTg5.Kkxs9HNflZHe4prWI7yWS-uobHj0gjzOgmiMVKfVExIg.fjvGviAMpXTmOxcIb-rV2CxmcbzweCf5xI03LklUsqcg.JPEG/20260705_163218.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA3MDdfMTQ0/MDAxNzgzNDMzODY0ODc0.QVFe3LH5G2lmaaxzvoCuP49_QpEIyZAMs_v4OUcMoVsg.QKAy36ubQC2ugk4V2bOKvNwJ6pN3rmPkgJCVaVwJDugg.JPEG/20260705_171301%280%29.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "솔Pick"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1911444489",
+    "name": "차경",
+    "address": "전북 전주시 완산구 경기전길 61",
+    "roadAddress": "전북 전주시 완산구 경기전길 61 차경",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.81674,
+    "lng": 127.15073,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "0507-1328-4820",
+    "hours": "19:30에 라스트오더",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20190925_216/1569400447921HjfmB_JPEG/mS7zZ23fOqhb3k62ppipPe7X.jpg",
+      "https://ldb-phinf.pstatic.net/20200325_14/1585127455376knlvS_JPEG/GibV2pKtD3SVot-H9ICsnsqn.jpeg.jpg",
+      "https://ldb-phinf.pstatic.net/20200325_56/1585137740949vrW4c_JPEG/iowjWb261W4qAOMjB3jyzJ51.jpg",
+      "https://ldb-phinf.pstatic.net/20220424_97/1650726232598ipFdX_JPEG/8DDE1227-18D5-4804-A383-C444B9E6380F.jpeg",
+      "https://ldb-phinf.pstatic.net/20250117_9/1737121000835X0afN_JPEG/1E59AEBF-A768-4258-83FE-B1AFA6DFE1B2.jpeg",
+      "https://ldb-phinf.pstatic.net/20250307_246/1741354102649XtuzE_JPEG/IMG_7718.jpeg",
+      "https://ldb-phinf.pstatic.net/20191115_74/1573788297025u5Y9Q_JPEG/JKwXNqhR41SuYKwK5-z2cj6f.jpeg.jpg",
+      "https://ldb-phinf.pstatic.net/20250307_179/1741331557092sEVij_JPEG/IMG_4921.jpeg",
+      "https://ldb-phinf.pstatic.net/20250209_287/1739083433589mnA3b_JPEG/IMG_4445.jpeg",
+      "https://ldb-phinf.pstatic.net/20260307_91/1772893466886iz73g_JPEG/IMG_1306.jpeg",
+      "https://ldb-phinf.pstatic.net/20260307_299/1772893438943YXvRV_JPEG/IMG_1536.jpeg",
+      "https://ldb-phinf.pstatic.net/20250710_46/1752128749036k7t8X_JPEG/IMG_9201.jpeg",
+      "https://ldb-phinf.pstatic.net/20250211_38/1739248078299wS8TP_JPEG/760939989.129814.jpeg",
+      "https://ldb-phinf.pstatic.net/20260307_125/17728932782743Iiny_JPEG/IMG_6253.jpeg",
+      "https://ldb-phinf.pstatic.net/20261026_139/1793022607799yO29w_JPEG/IMG_9134.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20190925_216/1569400447921HjfmB_JPEG/mS7zZ23fOqhb3k62ppipPe7X.jpg",
+    "reviews": "방문자 리뷰 1,112",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1911444489",
+    "instagramUrl": "http://www.instagram.com/cafechakyung",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "시그니처 커피로 전하는 전주의 맛",
+    "conveniences": [
+      "남/녀 화장실 구분",
+      "무선 인터넷",
+      "포장",
+      "간편결제"
+    ],
+    "roadGuide": "전주 경기전 동문 돌담길에 위치해 있습니다.\n매장 전용 주차장 x",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "[카페]전주 한옥마을 카페 / 차경 / 넓고 조용한 한옥카페 내돈내산 후기",
+        "url": "https://m.blog.naver.com/tobuki_1012/224503831486",
+        "name": "눈누낭이"
+      },
+      {
+        "title": "[전주 한옥마을 카페/ 차경] 한옥마을 감성 카페☕️, 양갱, 모나카, 한옥 카페, 내돈내산 후기",
+        "url": "https://m.blog.naver.com/babmukjja82/224485382482",
+        "name": "babmukjja82님의 블로그"
+      },
+      {
+        "title": "전주 한옥마을 카페 차경｜고즈넉한 한옥에서 차경커피와 고구마양갱",
+        "url": "https://m.blog.naver.com/soohyyyy/224503390546",
+        "name": "semi_ning"
+      }
+    ],
+    "reviewTotal": 1112,
+    "imageReviewCount": 503,
+    "reviewThemes": [
+      "만족도",
+      "맛",
+      "분위기",
+      "서비스",
+      "위치"
+    ],
+    "visitorReviews": [
+      {
+        "body": "차경커피는 섞지 않고 마시면 맛있고 오미자차도 시원하니 좋았습니다. 말차 모나카도 겉면이 바삭하고 아이스크림과 팥의 조화도 괜찮았어요. 가게 내부의 작품들도 멋스럽고 외관이나 내부 정원도 예뻤네요.\n전주 여행오면 다시 방문하고 싶습니다.",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTFfNjQg/MDAxNzkxNzE4NjgwNjA4.hhXZfbZ3lbNIqjCTyBX55kH-JvxyKs2Sn2JN3H8StHMg.U678hKGyP0oU6HfLHvBQe30mq72u7hZBYOlCgVwAz5kg.JPEG/20261008_135447.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTFfNzEg/MDAxNzkxNzE4NjgwNTg5.H1YWYX_qmzzUMkrV5GyTaqPKT2RgOvkbv-4ytbqRtfsg.o4NMk_SXexgFJBCck2_SaKONqvAaEkNvIPJ6p5Wv7hEg.JPEG/20261008_134731.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTFfMjk1/MDAxNzkxNzE4NjgwNTM4.bcBlEIymmAsBcux4-Zf02-XXGDgJbc9wWoS3D68b27kg.MOce5PFUCTjWYUSNjsuGoS5CdTJd6VGlbgpG66FRkiIg.JPEG/20261008_135006.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "케이론33"
+      },
+      {
+        "body": "차경 다녀왔습니다. 오랜만에 왔더니 별관이 개방됐네요. 날씨 좋은 시월의 주말이라 사람이 꽉꽉 찼지만 여전히 공간도 꽃도 멋져서 맘이 평화로워지네요☺️ 커피도 맛있고 양갱과 파운드케이크도 맛있어요. 주말엔 사람이 많지만 두세명 정도 앉을 자리는 금방 나니까 꼭 방문해보시길 추천합니다. 여기저기 숨은 자리도 많아요!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDRfMjgx/MDAxNzkxMDk1MDExNTU0.a2l79jTxQnajnkCLuFCYvZYZnHs_WLiTVKp-yzPHMmAg.ttXU-vDxAbfgKxhKq45FOxBcUu4VfFId6P_Js23iEnUg.JPEG/5117.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDRfMTA4/MDAxNzkxMDk1MDEwOTk0.741pN3Xsjt34YgF0OdqE3vGDY08QQMWpjbmNy96JVIsg.JnCo2imvlMaeXvAj8ugqFNeyxcl78PnzZEmCtSJVIIMg.JPEG/5113.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDRfMTgw/MDAxNzkxMDk1MDExMTc4.XbDYmEzJJ8ZUuIBBNI539g78kljsxrng_phkydG_-VYg.aZXzuR2kqejk44yTPjxi0gwF5n7vg2gH43U6-CKCdQQg.JPEG/5120.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "더운나라펭귄"
+      },
+      {
+        "body": "막내 남동생과 방문했는데 손님이 많았습니다.\n다행히 안쪽에 자리가 마련되어 있었습니다.\n저는 모나카 녹차 아이스크림을 먹었는데, 쌉싸름한 녹차와 달콤한 팥의 조화가 아주 훌륭했습니다.\n막내 남동생은 모나카 바닐라 아이스크림을 먹었는데 맛있었다고 했습니다.\n직원분들께서도 매우 친절하셨습니다.",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjZfMjAw/MDAxNzk1NjkwNTgzODQ3.lNDtCsTF9bmi_DbGV4VLaQOWqmUyKwI67d9TA799rF8g.-pOxhDj837KVHuFburtsENB7H2qqyuTFCldgz85E8bwg.JPEG/1000025844.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "YoungEun03"
+      },
+      {
+        "body": "사진 찍기 넘 좋아용\n루이보스바닐라차 향기가 좋고 부드럽고\n맛있어용~~커피도 고소하고 맛나용^^",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTNfOTAg/MDAxNzk0NTQ2MTg2NzY3.qeJMd_jk5O1ABS_KLbgzf2yO-dh-FJsowLlW44BZwjog.vqG8xrq7viRu3cXRF5Ascps7Tcu9x6diFR_DzUh0734g.JPEG/20261113_140001.heic.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTNfOTgg/MDAxNzk0NTQ2MTg2OTEx.HUZUzNOpa3-ibneocIyBj7ix1AcYtYmX6SMWvd2nGTkg.E4kFgwt9RRlt5XK7E1Lwwv-KKk7fD3KaSWXU3H-NmTsg.JPEG/20261113_135559.heic.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTNfOTkg/MDAxNzk0NTQ2MTg3MDYy.9L212dJWNh9gZIDMeu9hsmKV9-Gq1OUYT4hgSualEHog.8ghJ6F-dQ6UCehYBvc6VOYP_sFLhlIZTyP9zXgJM3Ugg.JPEG/20261113_135553.heic.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "오드리엥"
+      },
+      {
+        "body": "전주하면 한옥카페지 ! 🥺\n모든 음료 맛있음\n고구마양갱을 고르다니 잘한듯 !!! 양갱은 맛있는 음식이구나 !",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDRfMjE0/MDAxNzk2MzQxNzE5ODUz.5JF3DTVrBaHx5ZnPuRyhSGC-oEMV8yzusYOmOl8QT-wg.W9ro0fQlZ_peMlypvMltt6-RFPNaR4uWIz4QU9Uycqsg.JPEG/20261110_134036.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDRfMTcz/MDAxNzk2MzQxNzE3ODg2.2tM35ywPdhEGIDSb71VbqitJzqmqPMnbNDCAS2ZFFg8g.b9GAm-4pmxgWf2ny2vMICvJ58ypyUKrYtruWakOpJaQg.JPEG/20261110_133744.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDRfMjkx/MDAxNzk2MzQxNzI1MzYz.3RDY4slLvbbIlfIh8BRC-a78B51C50zaNtnEKbzt7ZEg.CnlhoI89hhD1rDAvRkqb9Yo2aJk5bXB56JRiXSwJIC0g.JPEG/20261110_133831.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "김도토링"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1889729599",
+    "name": "샘샘커피",
+    "address": "전북 전주시 완산구 풍남문4길 26-6",
+    "roadAddress": "전북 전주시 완산구 풍남문4길 26-6 1층 샘샘커피",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.81472,
+    "lng": 127.14576,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "0507-1359-1399",
+    "hours": "20:30에 라스트오더",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20260424_126/1777003664610lnkXX_JPEG/DO01041834.jpeg",
+      "https://ldb-phinf.pstatic.net/20261118_187/1794989918432XcLCg_JPEG/IMG_0628.jpg",
+      "https://ldb-phinf.pstatic.net/20261125_69/1795584499185dxeVn_JPEG/IMG_0686.jpg",
+      "https://ldb-phinf.pstatic.net/20261125_216/1795584499317T7bj5_JPEG/IMG_0660.jpg",
+      "https://ldb-phinf.pstatic.net/20261121_262/1795228657467vVqss_JPEG/IMG_0628.jpg",
+      "https://ldb-phinf.pstatic.net/20261125_143/1795584385740rSFyd_JPEG/IMG_0686.jpg",
+      "https://ldb-phinf.pstatic.net/20221228_79/1672206175893qs2U6_JPEG/B4E2D6F1-34C7-441E-A5D0-6C7EE6D018A2.jpeg",
+      "https://ldb-phinf.pstatic.net/20250811_240/1754899046520Y95w7_JPEG/DO1090369.jpeg",
+      "https://ldb-phinf.pstatic.net/20241031_244/1730302608805IBGEX_JPEG/DO01036022.jpeg",
+      "https://ldb-phinf.pstatic.net/20260905_203/17885956935137HQ5q_JPEG/IMG_2469.jpg",
+      "https://ldb-phinf.pstatic.net/20251004_133/1759580099370QOqog_JPEG/DO01040028.jpeg",
+      "https://ldb-phinf.pstatic.net/20251004_209/1759580086747OH9rr_JPEG/DO01040011.jpeg",
+      "https://ldb-phinf.pstatic.net/20251004_53/1759580154432NQYBV_JPEG/DO01039804.jpeg",
+      "https://ldb-phinf.pstatic.net/20231031_190/1698727814112JPMC6_JPEG/79D8EC9B-655B-4B2E-A424-7191F29C98B6.jpeg",
+      "https://ldb-phinf.pstatic.net/20250921_245/17584277975577H12f_JPEG/DO01039810.jpeg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20260424_126/1777003664610lnkXX_JPEG/DO01041834.jpeg",
+    "reviews": "방문자 리뷰 832",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1889729599",
+    "instagramUrl": "http://instagram.com/samsamcoffee.official",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "커피와 디저트의 완벽한 밸런스",
+    "conveniences": [
+      "포장",
+      "무선 인터넷",
+      "유아의자",
+      "간편결제",
+      "주차"
+    ],
+    "roadGuide": "<샘샘커피 주차 안내>\n매장 이용 고객분들께 인근 주차장 1시간주차권을 제공해드리고 있습니다.\n1.풍남문 상점가 고객주차장 (도보 3분)\n주소 : 풍남문2길 60\n\n2. 풍남문 상인회 주차장 (도보 2분)\n주소 : 풍남문 3길 19\n\n3. 남부시장 주차장 (도보 6분)\n주소 : 풍남문 1길 19-3\n\n이용 후 편하게 말씀해주시면 주차권 도와드릴게요.\n만차 시 이용이 어려울 수 있는 점 양해 부탁드립니다.\n주차 후 네이버 지도에서 전주 샘샘커피 검색 후 도보 길찾기를 이용하시면 편리합니다.",
+    "nearestSubway": null,
+    "seatInfo": [
+      {
+        "name": "단체석",
+        "description": "최소 4명 ~ 최대 6명"
+      }
+    ],
+    "blogReviews": [
+      {
+        "title": "전주한옥마을 근처 카페 추천｜현지인이 추천한 샘샘커피, 크림커피 맛집",
+        "url": "https://m.blog.naver.com/vivajin21/224506956765",
+        "name": "다람쥐왕 맛집과 일상"
+      },
+      {
+        "title": "전주 한옥마을 근처 라떼가 맛있는 카페 추천 샘샘",
+        "url": "https://m.blog.naver.com/simjaetaro7/224449589129",
+        "name": "귤옹이의 ㅇ 아루"
+      },
+      {
+        "title": "[전주 웨리단길 카페] 샘샘커피 브라운치즈 프렌치토스트ㅣ3아몬드 내돈내산 후기",
+        "url": "https://m.blog.naver.com/nomnombunny/224435147077",
+        "name": "٩(๑❛ᴗ❛๑)۶일상 먹일기"
+      }
+    ],
+    "reviewTotal": 832,
+    "imageReviewCount": 489,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "분위기",
+      "서비스",
+      "위치"
+    ],
+    "visitorReviews": [
+      {
+        "body": "음료가 다른곳과 다른 특별한 종류가 많아요! 설명도 친절하게 해주시고,  공간이 감성적이에요🧚‍♂️ 마신 커피 세 종류랑 과일 프렌치토스트 모든메뉴가 너무 맛있었어요!💞 솔티카라멜커피가 완전 취저! 여행와서 들린곳인데 다음에 여행오면 또 오고싶네요🍀",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjhfMjE3/MDAxNzk1ODM1MTg3MzM5.pLNHoyUvhl5JZSzO64PNx27O2xeZWQtEMufMziyqntMg.0DdbIscQu9wIigyYLKBM-b_KcnynWq8783IOwoKHFdkg.JPEG/20261128_114926.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjhfMTMg/MDAxNzk1ODM1MTg3MjQ2.QfwGDOi8PSH_N_SjGc8oBWzivgIREhwhynDm1fmYHQ0g.uhWrfDhXiKALPSnprVltRcH1H-TuScU9YUxN9v-3gUsg.JPEG/20261128_114457.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjhfMjk3/MDAxNzk1ODM1MTg3NDMx.3nlIJHmPdzeAj8_Sk6PsLQDZ8HUoSLS_WB4hY9gZvLQg.M6ph9YVkMtRbxYVWz-bc2e2ydSOfImwjyUDU9x0M8WQg.JPEG/20261128_114301.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "빠밤10"
+      },
+      {
+        "body": "샘샘커피 5500원 / 키위셔벗 6800원 / 아아 4500원 / 솔티 초코 휘낭시에 3300원\n\n카페 분위기가 너무 고즈넉하니 좋고 대화하기 좋아요!!! 커피 말고도 디저트도 판매하니까 달달하게 같이 먹으면 좋을 거 같습니당 >< 키위셔벗도 상큼하니 양도 꽤 돼서 계절음료니까 꼭 시켜드세요 ~",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTlfMjY0/MDAxNzg5Nzk5NzMyNzEx._He7OKAGYRCIOjTfJVw8sAO8D8kazWRnWPXV6KObdgQg.Hj_fEbhCby49ZF_hAJwe2rwEoZMIvePHfq4cKeO8Qh4g.JPEG/174AE8C4-55C3-486D-94F6-D902C76FD410.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTlfNDkg/MDAxNzg5Nzk5Njc5MDI3.VH7IYRuVl1HxLLxGKKFfjnIzbOwBE21A1Z4jcTZW0p8g.0RS_C9ChXdF8HmpyRjWuqYFIMwtHz3-MJAB6VIVhscAg.JPEG/B99DA91B-2DFE-47A3-8630-0D32403FDDC2.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTlfOTkg/MDAxNzg5Nzk5Njc5Njg0.wR9A7nFPfMO0D6eFkd1eYp7xsRlme0M3x6YF9uNZLpcg.ZjgUahWMZWmYShOI7-vl3kOYlOinSEv2jZsAFN06XEMg.JPEG/BC3F180D-1BF0-4E7A-9C14-C09B65E35F33.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "소소식탁"
+      },
+      {
+        "body": "일단 외관부터 맘애 들었그요 ... 들어오니까 향긋한 향기와 함께 분위기도 저녁에 와서 더 좋았구욯 ㅎㅎ 여기 그냥 분좋카 입니다 •• 전주에서 가장 마음에 들었던 카페 같아요 흑흑 🩵🩵🩵 \n보이는 게 예쁜 만큼 맛도 좋습니다 ,,, 하아 최고 😻",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDRfMjc3/MDAxNzkzNzg0NDI4NTEz.AEKMJE3Rd8kUrWemW6lYXndSRAnw49eWg9vfigRIvVkg.QBhyve4bZ2vP8fXrx10Zf811Z0FyoUpxPtiaCkAzFkwg.JPEG/19F4F14A-F3A5-41E7-BBC6-23B3D80E4A3E.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "콩55"
+      },
+      {
+        "body": "객사 근처에 꽤 오래된 샘샘커피 오랜��에 와봤는데 여전히 맛있습니다. 매장 분위기도 좋으니 근처 데이트오면 방문추천합니다|!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjFfMTAw/MDAxNzkyNTU5MjcyMTk5.bJxQJh0SIpGOP9o6rmHTTfqJWLS7xZzT4lUvWLgfA3gg.gKUhHxWiCgwv8CeOLqrfPaTTnxJmsSIWK1D9t4qJyE8g.JPEG/307545E0-2AC3-49DC-8B29-F25E73693683.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjFfMjgw/MDAxNzkyNTU5MjcxNDQ5.rEwcfvFwwkzZwePuWG1HcVKDnS-jE-Yg0ew5n6Vf20Ag.ziEq4-v-rzdDgk_jJvd_xmzgiOioPxQyRhsNewUmeBcg.JPEG/C14C075F-51CF-4244-A937-06B814CA367B.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjFfMTY4/MDAxNzkyNTU5MjczMTM0.jsdKMA5uc2gV_f9x4nyQkqCWFCoOJ7VrjnUJ4hewDp8g.TEjwt4x198S-mv1Y2JK__lHrqYg9aq4SfO2brUzB8dwg.JPEG/ACA91B19-3657-4522-8637-043EBA03A1D9.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "mew****"
+      },
+      {
+        "body": "프토 비주얼 대박 ,,, 예쁜데 맛도 최고입니다 👍🏻\n커피 맛도 너무 좋아요 \n아아+프토 조합 강추입니다..",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDFfMTUx/MDAxNzkzNTA0Mzc1OTEz.xPZYBblXrYBS-qkhVLuo2BrjmPvMN4lBud6ZOTmuclkg.8GYKa1Ex9eej3jG8rGAEG3UZpK7b6QKLgFFtHyFveb0g.JPEG/4720AA89-62AA-42EB-B7D6-078B6992F23A.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDFfMjEw/MDAxNzkzNTA0Mzc2MTcz.9JQidOXUq0cy4jk3tpu2kvpC8npvdk4utRffKuII6n4g._vzto7DVjlpaIhAZPbZ1LAwZLnF2S0YyuZ-fL8FKhnYg.JPEG/71DC62B0-2EFC-481C-B008-150FAEA1F917.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "seo****"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "16809530",
+    "name": "외할머니솜씨",
+    "address": "전북 전주시 완산구 오목대길 81-8",
+    "roadAddress": "전북 전주시 완산구 오목대길 81-8",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.81268,
+    "lng": 127.15203,
+    "category": "카페",
+    "mcid": "CAFE",
+    "naverCategory": "차",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "18:00에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20181016_30/1539674375169hoQIA_JPEG/RHjINkoa1n5GSrzMc2ImXcx4.jpg",
+      "https://ldb-phinf.pstatic.net/20200511_77/1589207730159rtwlo_JPEG/CubzwrF8pchnVgh4tn7v3zM3.jpg",
+      "https://ldb-phinf.pstatic.net/20200511_36/1589207719911E511X_JPEG/nTI5LH2dDPvfDp14X1yluvvC.jpg",
+      "https://ldb-phinf.pstatic.net/20220103_241/1641199071812RIxGO_JPEG/203CF16E-7BCD-4C22-BC50-9208F236A5A9.jpeg",
+      "https://ldb-phinf.pstatic.net/20220104_92/1641275782111hnhLR_JPEG/0AE3CADA-AC3A-4806-9A40-925B91DF860B.jpeg",
+      "https://ldb-phinf.pstatic.net/20220103_225/1641199092055S9EAl_JPEG/2E38B953-E3FD-48C5-9BF0-288B44FD69F5.jpeg",
+      "https://ldb-phinf.pstatic.net/20220104_253/1641275801671BIOKF_JPEG/797A9487-9029-49F8-B668-4B78691F1E1F.jpeg",
+      "https://ldb-phinf.pstatic.net/20220103_123/1641199113998npvqX_JPEG/0783DC0F-4ECB-48B6-A618-B7BFA7DA24B1.jpeg",
+      "https://ldb-phinf.pstatic.net/20220104_112/16412758168667U2I7_JPEG/E7AD2E0A-A7E9-4B72-A6A6-D0F5CC33EB51.jpeg",
+      "https://ldb-phinf.pstatic.net/20250630_133/1751284469173w22Ie_JPEG/IMG_3626.jpeg",
+      "https://ldb-phinf.pstatic.net/20220104_293/1641275861168MqEHF_JPEG/F7E4A9EC-9F8C-4EFC-B5C5-61CFFC56E9F0.jpeg",
+      "https://ldb-phinf.pstatic.net/20221001_293/1664606263738b5CPL_JPEG/699FE710-5749-453C-8490-73C2B57D613A.jpeg",
+      "https://ldb-phinf.pstatic.net/20221001_143/1664606256165tatY5_JPEG/7CDEFAEB-E196-4E8B-8B8C-9544AF4DD8EF.jpeg",
+      "https://ldb-phinf.pstatic.net/20211015_267/1634254094453SNke0_JPEG/bwnpC50R_mITBBy87r-ZtNH9.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20181016_30/1539674375169hoQIA_JPEG/RHjINkoa1n5GSrzMc2ImXcx4.jpg",
+    "reviews": "방문자 리뷰 5,416",
+    "naverPlaceUrl": "https://m.place.naver.com/place/16809530",
+    "instagramUrl": "",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "한옥마을에서 즐기는 전통 디저트",
+    "conveniences": [
+      "단체 이용 가능",
+      "포장",
+      "남/녀 화장실 구분",
+      "무선 인터넷",
+      "장애인 편의시설"
+    ],
+    "roadGuide": "성심여고 정문에서 현대옥방향으로 100미터.",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "전주 현지인 맛집 전주 한옥마을 디저트 카페 전주 외할머니솜씨 흑임자 빙수",
+        "url": "https://m.blog.naver.com/mynna_/224493098243",
+        "name": "노는게 제일 좋아"
+      },
+      {
+        "title": "전주 한옥마을 흑임자 빙수 맛집 외할머니솜씨",
+        "url": "https://m.blog.naver.com/sb7056/224505271533",
+        "name": "윤이의 블로그"
+      },
+      {
+        "title": "전주 맛집 | 전주 한옥마을 필수 맛집 외할머니솜씨 평일 방문 내돈내산 찐후기",
+        "url": "https://m.blog.naver.com/auttolab/224494386959",
+        "name": "오또랩"
+      }
+    ],
+    "reviewTotal": 5416,
+    "imageReviewCount": 1751,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "서비스",
+      "분위기",
+      "위치"
+    ],
+    "visitorReviews": [
+      {
+        "body": "검색으로 찾아뒀다가 방문했어요~\n대표메뉴를 주문해봤어야했는데ㅋ\n왠지 라떼가 너무 생각나 <아이스라떼>로 주문^^;;\n맛은 일반적인 맛이었는데,\n사장님 친절하시고~\n한옥느낌 찻집에서,\n비오는날 클래식음악 들으며 커피한잔 하고 있자니 \n여유가 생기는 휴식같은 시간 보낼 수 있어 좋았습니다~",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDdfOTIg/MDAxNzk2NjE1MTA1Nzc5.mVRRPt3xd-ntWM3TOwAr3pJxbU5cUVuPI9WQdsWP4eog.l8bxJefwfD8Zl7vTkmd2HFXG79HGrrxqpQwLOXtd3e4g.JPEG/1000043029.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "영월촌년"
+      },
+      {
+        "body": "드라마틱맛좋음에 감.동\n베테랑에서 분명 칼국수 먹고왔는데\n역시 후식배는 따로있는듯\n왜이렇게맛좋아용!!!\n첨이자 마지막 먹어 볼텐대 배속에1인분 가득 넣고 나왔어요.전주에 맛집이 참으로 많지만 다 맛있다는게 함정이네요!!!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDRfMjQ2/MDAxNzkxMDkzMjY1MDkx.AjcGw49ZEfqZhb505cxM5bsSlVEVOB8-aJle2GruZiQg.hGUleMk4phb-2LU--QOKdzXZP1pdkW86HsAH-mJy9b4g.JPEG/20261004_122753.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDRfMzQg/MDAxNzkxMDkzMjY1MDY0.AWhUD18dPnUBcQB3P_M2v01m1RbiAFcxi6-MhX_JsJIg.aQaV2kfKIhraaEGvJeNYExZc10Uc2-g1SkjvL2mLZoQg.JPEG/20261004_122742.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDRfMTA3/MDAxNzkxMDkzMjY1MTAw.jwHFbwmuKOhpBWLOu3bePGmc-TdeTwGVInjt7FuNCWYg.VAUeOM6HrIREVIl56qrnQzOkbfSQ7PRKhRigNpff7vkg.JPEG/20261004_122739.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "I내돈내살I"
+      },
+      {
+        "body": "팥빙수 정말로 맛있어요 잘먹었습니다 아기데리고 방문했어요 ^^\n아기 앉을수 있는 좌식 있지만  누가 앉아있어서..그래도 일반 자리 있어서 다행 이였죠 바로 웨이팅 생김...타이밍 잘 맞줘서 가야해여~~아주 예전부터 소문은 많이 들었는데 첨 가본곳 진짜 맛있어요 👍 잘먹었습니다",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjVfMTMx/MDAxNzkwMzI2MDY3MDcx.Ez4GpWLQu9oBJvfEc5GxLdQcnC_sdpCWQsxlV9netd8g.xNBUQyI_DfcjdMvtHOQ5Gto1CgQ4-Cze_JVn1mg80jIg.JPEG/video_thumbnail.jpg",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjVfMjU3/MDAxNzkwMzI2MDY3MDI0.LpOiDXcDDEMA6_luSqt2ToAcFdKclkgAw94RDeCZuUAg.HzyP30947N-V3xyZlqTRVplMoOkoewLoLctB7j1rFakg.JPEG/20260921_142050.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjVfMjUg/MDAxNzkwMzI2MDY2OTg2.kBebRw4cHV6cOmmz41fwbb_Xc6sxFIGEwq2K8pRRim0g.3cUskv9nYVOvBWf_M9wQ564DML4Uv4fWMa66bDrx-GAg.JPEG/video_thumbnail.jpg"
+        ],
+        "author": "민geeeee"
+      },
+      {
+        "body": "전주한옥마을와서 들렸는데 마을과 참 어울리는  멋진곳이네요~\n비오는날 팥죽도 맛있고 쌍화탕 따뜻하고 좋았어요^^",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTRfMjkw/MDAxNzk0NjM2ODAzODQ3.tbFmRHpomjHira4lgghlPs2s4j9JsZnfXmR4JbWGcgQg.UUsW82AEhRp8r56d_G0JJV07DzfzRMHE__pSN8dXizAg.JPEG/1000178548.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTRfMjEg/MDAxNzk0NjM2ODAzNjg1.HFoZ4I4EEA-DhgHkpF1GepFfFpCgGC-qg0MXBRn5xkEg.XYxKA0Wsxo26J0aNC6pHwfLYz4CXgidr1ydx5bzeI2Qg.JPEG/1000178546.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "JJoresama"
+      },
+      {
+        "body": "거의 10년만에 왔는데 가게가 이전했어도\n맛은 비슷한 것 같아요오👵🏻💕🍧🍡\n\n그때는 정말 작은 가게였는데 \n지금은 명성만큼 커진것 같아요☺️\n\n꼬숩하니 담백한 흑임자 빙수\n짱입니다아아🐷💕💕💕\n\n#망미미 #외할머니솜씨 #흑임자빙수\n#전주맛집 #전주한옥마을 #전주카페",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDFfNTIg/MDAxNzkwODU3MTg3Nzg2.-B0CMLz_ZAZlNl1-5P09GmlMa1-y2FS5ai-M4l-GV0Ig.NJwfqCISrQ-2AT_ciOO3LHO_ey5O7djtlUIA317mA4Yg.JPEG/984BE10B-BCEB-4E76-9F91-7480125ACDCF.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDFfMjYw/MDAxNzkwODU3MTM0MzY3.TEOUH4RWM2GCjj3jeGI-bA1LZvYP2d0z1ETWczVV0wUg.1D7tYlhNBR_Xbi28z2BB4RC0Q_KY7nGDnORhXQzfCK0g.JPEG/75B70D0C-8255-4096-9DED-F5D0E14C7A93.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDFfNzUg/MDAxNzkwODU3MTM1Njkw.vhfz96UEPBMltZFNJaQV89T7_k8ISYuQYgGU2L4IE1Ig.oNfaHv8zVj1ZhuqR5lyVKxZWqooz65KYlZoyz3DrStgg.JPEG/0C936DFE-2A1C-4069-9CD7-99F3D7F4672E.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "망미미"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1671001820",
+    "name": "여덟개의달",
+    "address": "전북 전주시 완산구 팔달로 202-8",
+    "roadAddress": "전북 전주시 완산구 팔달로 202-8 여덟개의달",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.82041,
+    "lng": 127.14665,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "0507-1419-7151",
+    "hours": "19:00에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20261020_33/1792446119687Gs6uE_JPEG/IMG_9453.jpg",
+      "https://ldb-phinf.pstatic.net/20261020_96/1792446119731ioLlA_JPEG/IMG_9357.jpg",
+      "https://ldb-phinf.pstatic.net/20250215_183/1739589470225heAIH_JPEG/IMG_0170.jpeg",
+      "https://ldb-phinf.pstatic.net/20250215_127/1739589470284Jguk5_JPEG/IMG_0166.jpeg",
+      "https://ldb-phinf.pstatic.net/20240210_213/170754359535432xB0_JPEG/IMG_7249.jpeg",
+      "https://ldb-phinf.pstatic.net/20240210_137/1707543588100568b5_JPEG/IMG_7248.jpeg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20261020_33/1792446119687Gs6uE_JPEG/IMG_9453.jpg",
+    "reviews": "방문자 리뷰 381",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1671001820",
+    "instagramUrl": "http://instagram.com/eightmoons_crepe",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "크레페 한 조각이 전하는 작은 행복",
+    "conveniences": [
+      "포장",
+      "남/녀 화장실 구분",
+      "배달",
+      "간편결제"
+    ],
+    "roadGuide": "팔달로202-8 뱅뱅사거리에서 횡단보도 건너시면 신한은행 골목에 위치했습니다.",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "전주 객리단길 카페 여덟개의 달 크레페 커피 맛있는 곳",
+        "url": "https://m.blog.naver.com/waytothe-mxxn/224498824352",
+        "name": "˚₊‧꒰ა 달토끼.zip ໒꒱ ‧₊˚"
+      },
+      {
+        "title": "전주 객리단길 카페 여덟개의달, 창가에 다시 앉아 먹은 딸기 생크림 크레페",
+        "url": "https://m.blog.naver.com/midas6209/224506420400",
+        "name": "오토이슈 | 운전자를 위한 자동차 정보"
+      },
+      {
+        "title": "전주 객사 카페 | 크레페 맛집, 여덟개의 달",
+        "url": "https://m.blog.naver.com/wjdehdzldud/224499865048",
+        "name": "Hyeppy"
+      }
+    ],
+    "reviewTotal": 381,
+    "imageReviewCount": 203,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "서비스",
+      "분위기",
+      "음식량"
+    ],
+    "visitorReviews": [
+      {
+        "body": "조용히 커피 마시기 좋아요.",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDZfMjY4/MDAxNzkzOTQ3NTk0Njkz.lHw7ZeZ6vRuVGyS5bVS6sfZbeTdI8whHqugHEZGXlM8g.31QhcR1x7ME6lf_SGLddTY2YufhjoqMw-mwIBwBfNSAg.JPEG/1793942383754.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDZfMjI3/MDAxNzkzOTQ3NTk0NTAy.G2Ifqxq4f7tf6njBo783eBWVf7GQHJ_QcDP7-LvGRLcg.KIZ3LPSqOLjHQplbRmCnwPRyFxdfLSHQTq3nW0q7QhMg.JPEG/20261104_144843.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDZfMjU0/MDAxNzkzOTQ3NTk0NzA3.zQHdR2YHB4slwX2VZ96GEEKsqkGajiddwB2QnDl2VOQg.rLY0IKUxv9QQ6WPuw0RINLazyZaj465zzK95vI03eawg.JPEG/1793942383934.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "lee****"
+      },
+      {
+        "body": "1. 매장은 작고 자리가 많은 편은 아니지만 웨이팅 걱정은 없는 곳입니다.\n2. 크레페를 직접 만들고 계셔서 신뢰가 가고 토핑도 많이 넣어주셔서 맛있었고 청귤 에이드 추천받아서 먹어 봤는데 청량해서 맛있었습니다.\n3. 남자 직원분들이 친절하게 응대해 주셔서 좋았습니다.",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTBfNTEg/MDAxNzg5MDM3NDg0NDUx.cVJxAmKc7Qc7VFgf2rCBsayzY4HcrRLWSip0g36jl70g.YMG1Vd_9RReiPeTlok0rDNWQlMmJ1lCTpxkaK5kQkacg.JPEG/20260908_133349.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "수다스런미식가"
+      },
+      {
+        "body": "크레이프 먹고 싶어서 군산에서 갔는데 사장님도 친절하고 매장분위기도 좋은데 커피도 크레이프도 너무 맛있네요 후기 잘 안쓰는데 사장님이 세심하시고 친절하셔서 남겨요 다음에 또 가겠습니다",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDNfMTcg/MDAxNzkzNjgxOTA5NzIw.HqMyRxH9zAg1RAWt5mhjSwZqmKtH1tJBRjegsnlPCV4g.yY-dO5iXAhFsI_8q547h3y8gB8tt-VyKA7mC5r9d3A4g.JPEG/54D7AE6E-D8A9-4E7F-878A-BF467746DA45.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "ByeOa"
+      },
+      {
+        "body": "너무너무 좋아요!! 디저트도 너무 맛있고 분위기도 좋아서 데이트하기 좋을 거 같아요!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTFfMjQx/MDAxNzg5MTE5NTc1MDU1._7Ktv8fCpBRZuupxMMu9dhnYJnAopF1b7KTuOO79s2Yg.57hKx59zLTXTT76Wv5Puo0VpoQberLzecv9a5WP7VAgg.JPEG/78B12ECC-44DF-4794-AD33-2F08ADEB2D8D.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTFfNDMg/MDAxNzg5MTE5NTc1MDA4.sHmHcL-KOjPlbi9qbazM017tgAU22HUQPtEsA5sjym0g.sSfpxfCQIIZLClCNio9haUoPb1qotn9LcE11xw-MUsAg.JPEG/2A5FFA49-7735-4036-8C03-152B419A5277.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTFfMjk1/MDAxNzg5MTE5NTc2NDU0.oFj9BXvEwEeoFfbL43vk0sgRmIHJhREkW0CMHaUSiW0g.6kVlWg-MdmMJZkVBrsjAfoIxeyevzqGmFIB_5yd6WE4g.JPEG/347812EA-6764-4CC5-8E93-63B212BA8BEA.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "Shdeonh"
+      },
+      {
+        "body": "커피, 음료 맛있고 인테리어도 예뻐요.",
+        "images": [],
+        "author": "희윤사랑"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1944190795",
+    "name": "카페한채",
+    "address": "전북 전주시 완산구 전주객사5길 43-10",
+    "roadAddress": "전북 전주시 완산구 전주객사5길 43-10",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.82035,
+    "lng": 127.14467,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "매주 화요일 휴무",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20251217_190/1765977028025e5e7W_JPEG/IMG_5616.jpeg",
+      "https://ldb-phinf.pstatic.net/20261202_120/17962144676443RzG5_JPEG/%BF%C2%BD%CC%C0%CC%B4%DC%C6%CF%BB%A7.jpg",
+      "https://ldb-phinf.pstatic.net/20261208_50/1796664381104zCCvB_JPEG/%BF%C2%BD%CC%C0%CC_%B8%F0%C4%AB%B9%D9%B3%AA%B3%AA%B7%D1.jpg",
+      "https://ldb-phinf.pstatic.net/20261202_230/1796214487106DJ1sY_JPEG/%B8%D3%B7%A9%B7%D12.jpg",
+      "https://ldb-phinf.pstatic.net/20261202_197/1796213809575hT1ot_JPEG/%B8%D3%B7%A9%B7%D1.jpg",
+      "https://ldb-phinf.pstatic.net/20261208_2/1796664627483WdMnY_JPEG/%BF%C2%BD%CC%C0%CC_%B8%F0%C4%AB%B9%D9%B3%AA%B3%AA%B7%D1.jpg",
+      "https://ldb-phinf.pstatic.net/20261202_158/17962143297915SBOu_JPEG/%BF%C2%BD%CC%C0%CC%B4%DC%C6%CF%BB%A7.jpg",
+      "https://ldb-phinf.pstatic.net/20261112_125/1794431439688l0nDD_JPEG/IMG_2578.jpg",
+      "https://ldb-phinf.pstatic.net/20261202_288/1796214419433ohrJp_JPEG/%B4%AB%BB%E7%B6%F7%BA%EA%B6%F3%BF%EC%B4%CF300x.jpg",
+      "https://ldb-phinf.pstatic.net/20240209_217/17074772917484wySF_PNG/IMG_2010.png",
+      "https://ldb-phinf.pstatic.net/20260425_145/1777094657591tvVIi_JPEG/IMG_1245.jpeg",
+      "https://ldb-phinf.pstatic.net/20260918_79/1789663324275rc6Yq_JPEG/%BC%FE%C0%CC%C7%D6%B5%B5%B1%D7.jpg",
+      "https://ldb-phinf.pstatic.net/20260217_239/1771263206525PRUrN_PNG/%C3%CA%C4%DA%C7%AA%B5%F9%C6%C4%B8%A3%C6%E4300x.png",
+      "https://ldb-phinf.pstatic.net/20261126_165/1795696849557ePT25_JPEG/%BA%FC%B3%AA%B3%AA%BF%F8%BC%FE%C0%CC%C6%C4%B8%A3%C6%E4300x.jpg",
+      "https://ldb-phinf.pstatic.net/20240721_205/17215733851055UuhM_PNG/%C5%E4%B8%B6%C5%E4%BC%D2%B8%A3%BA%A3.png"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20251217_190/1765977028025e5e7W_JPEG/IMG_5616.jpeg",
+    "reviews": "방문자 리뷰 708",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1944190795",
+    "instagramUrl": "http://www.instagram.com/cafe.hanchae",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "귀여운 오므라이스 푸딩의 달콤한 유혹",
+    "conveniences": [
+      "무선 인터넷",
+      "간편결제"
+    ],
+    "roadGuide": "베스킨라빈스 맞은편, 렌즈미와 라와마라탕 사이 골목 입구에 (피자브릭,태봉집) 간판이 걸려있어요.\n그 골목으로 쭉 들어오시면 보라색 대문이 있는 한채가 보입니다.",
+    "nearestSubway": null,
+    "seatInfo": [
+      {
+        "name": "입식",
+        "description": ""
+      },
+      {
+        "name": "좌식",
+        "description": ""
+      },
+      {
+        "name": "1인석",
+        "description": ""
+      }
+    ],
+    "blogReviews": [
+      {
+        "title": "전주한옥마을 근처 카페 한채 후기｜귀여운 디저트 3개 뿌신 내돈내산 후기",
+        "url": "https://m.blog.naver.com/qkralswl0316/224503608911",
+        "name": "별다리의 공간"
+      },
+      {
+        "title": "전주 객사 디저트 카페 맛집 ‘카페한채’ (+오므라이스 푸딩, 토마토소르베)",
+        "url": "https://m.blog.naver.com/dearyou422/224494946332",
+        "name": "행복을 기록해요"
+      },
+      {
+        "title": "전주 숨은 카페 카페한채",
+        "url": "https://m.blog.naver.com/acorn5140/224478703132",
+        "name": "토리의일상"
+      }
+    ],
+    "reviewTotal": 708,
+    "imageReviewCount": 515,
+    "reviewThemes": [
+      "만족도",
+      "맛",
+      "분위기",
+      "서비스",
+      "메뉴"
+    ],
+    "visitorReviews": [
+      {
+        "body": "사장님이 너무 친절하시고 디저트도 맛있어요!!\n고양이들이 너무 귀여워요ㅜㅜ\n카페 인테리어도 예뻐용",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDdfMTg5/MDAxNzk2NjEzMjU3MTY4.fm1Z0Biy_ZfyRBI42Bpe161Rv8AXQLdNtY0pARxIWgMg.BbZIf2Ou0T6qa-W8MP_ysyCl60Ef01B165RzBtGOWm8g.JPEG/DBA7C13B-6F70-4864-8140-8D796B3F5659.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDdfMTY3/MDAxNzk2NjEzMjU3MTg1.12fCbOjMqeHWGqvFz4Dtv-r-ShzwWpnIqfU1s85lEtsg.cEtw9NnLXnR6d_tUTlbx0OqJ0eMdZGxv7CLAT7wzGvwg.JPEG/EE8799F4-63EC-4C93-861B-CD4F1487AEA2.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDdfMTI2/MDAxNzk2NjEzMjU4MjQz.aLUy3KQ6g5OoUH_zhmwEl51r866sOJyDifkGW4bPWNAg.O9aWv1pogJW2KDTd9Hu2J3SzX0BtkcvBwN94xTU9fyog.JPEG/80FB9401-F486-426A-BBF3-9B3C9BF234FD.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "ye****"
+      },
+      {
+        "body": "전주에서 ���페 한채 꼭 방문해보고 싶었는데ㅠ\n오므라이스푸딩 너무너무 귀여워요ㅠㅠ❣️❣️\n완전 만족합니당🥹",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTlfOTQg/MDAxNzk1MDY1MzkxOTA2.lSSvPjJKoDZZqG2UWliROcbEanB2ICNzUHoDKCiwVGIg._kP-i5FB4nRzVgYPp6XExxK7pcgkKC824BWPwGD05d4g.JPEG/20261119_141420.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTlfMjcz/MDAxNzk1MDY1Mzk0NzQ1.8W4J9vhR5LGN6OQjVylNoZGPNuxPJDSrczLUfyOlDC8g.MJQusDNCkY33vKpYd93du-V6Es3kJf6S69304yYpySog.JPEG/20261119_141404.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTlfMTcg/MDAxNzk1MDY1Mzg5MTQ0.SFFuuYqyJNei5k1SYaT5g9leAyB_QRjzE-Cjn-Cf5Xgg.g-y2ITR5BbTLpVnzXDRadAj8_ehbrV80QJRF77MrcQEg.JPEG/20261119_141002.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "와글다글한일상"
+      },
+      {
+        "body": "디저트가 너무 맛있고 사장님이 친절하세요☺️\n다음에 또 올게요오오",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDZfMTEw/MDAxNzk2NTQ1MTk3NTk0.pupYvMZyzRqJ-Y5q1JvH9-E9fP-W0NJGuyWWqd7pD00g.nYxaA0EnJNKVhcbxE9XDpx1vLT_-Upnr_7hnrWsD-0Qg.JPEG/E6ED4FE8-B2E9-47E3-B822-FACE876015BF.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDZfMTE1/MDAxNzk2NTQ1MTk5NTA0.IjC-p7yrqk_2cUV08hzo1HrTt_qgmry1F2dk7idvFfUg.gBA6sYNNvmxt7kJV2h3JkzeQhDcjm4OoIM7ndUFvArIg.JPEG/E6EEFA5A-4EEB-4DC3-8AD3-B0F8054B75DC.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "tna****"
+      },
+      {
+        "body": "딸들과 전주여행한다면 무조건 추천!!!! 초딩 딸들 너무 좋아합니다 ㅋㅋㅋㅋㅋ 사진을 얼마나 찍어대는지😂 인당 음료 필수고 디저트 푸딩은 제외라서 푸딩까지 3명이서 5개 시켰어요...ㅋㅋㅋ가격이 비싼편은 아니라 그래도 출혈이 덜...합네다😂",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA3MzBfMTYx/MDAxNzg1Mzg0ODIzNjc1.8D_y7fW7uramfmOUjBcAANdw1J_cQtoi8pyWhIS1rHwg.A1td59S3wPlgZMLmN1fLMj3ba1wKK41a0DlsQKQIv5Qg.JPEG/1000083758.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA3MzBfMjQ2/MDAxNzg1Mzg0ODI0MTMy.oxpAs5pd3xLME3_DXSsZZufwsD8MYrTzTJfQlu7fIXog.fzDDghXIKw8mg5lNJ60wc30lXh3QHWkDh7B5tNGMkPog.JPEG/1000083757.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA3MzBfODgg/MDAxNzg1Mzg0ODIzODYx.YlCPTPpZ17eR-IiAeIO9SJcOqzm-zv9nwXaPGKc8IIMg.K6l3Oi7NJEQQZvMemi91zPSllydXfEuLUdM5Wk-q-bYg.JPEG/1000083756.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "황쏘"
+      },
+      {
+        "body": "푸딩 맛집이고, 어린 친구들이 많았어요. 토마토 샤베트도 정말 맛있었어요",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTBfMTI3/MDAxNzkxNjM0ODM4NjUy.vrv-TeLkdPsjB7Kj7LNkLbAgy6GR8KtOlCQNdBa9zusg.iLffWDBl7N0Ug2TIE3ato6sj_s4P7SX4aG-llF2iIeYg.JPEG/378D7F8F-28C0-41DD-99DF-07637F000240.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTBfMTg5/MDAxNzkxNjM0ODM4ODM0.LN_8dyWmtPSzam9MyTQIWJq8AD6XMmkrmJZq-qjv_3sg.Mg8HO0-Q0l4ZtwcJjoM_3FHAILAC-pRAE1KoA6Dow5Ig.JPEG/8BDDCD64-3811-485F-9E2D-32C449E7C447.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "푸하하13"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1283632391",
+    "name": "채식주의자의무화과",
+    "address": "전북 전주시 완산구 선너머로 36",
+    "roadAddress": "전북 전주시 완산구 선너머로 36 맥디자인 빌딩 1층 채식주의자의 무화과",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.8158,
+    "lng": 127.12854,
+    "category": "베이커리",
+    "mcid": "CAFE",
+    "naverCategory": "베이커리",
+    "phone": "",
+    "virtualPhone": "0507-1423-8258",
+    "hours": "12/08 휴무",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20250703_266/1751535314168JYJd2_JPEG/IMG_2128.jpeg",
+      "https://ldb-phinf.pstatic.net/20260204_52/17701927723669yksE_JPEG/IMG_2819.jpeg",
+      "https://ldb-phinf.pstatic.net/20240221_176/1708504711544S0gEU_JPEG/IMG_4387.jpeg",
+      "https://ldb-phinf.pstatic.net/20240221_217/1708504703922aKVgO_JPEG/AED7282E-9183-429B-88A0-5E3CD323F385.JPG",
+      "https://ldb-phinf.pstatic.net/20260823_141/1787477157932yYI5d_JPEG/%B8%DE%B4%BA%C6%C726%B3%E26%BF%F9%BC%F6%C1%A4_%BA%B9%BB%E7.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20250703_266/1751535314168JYJd2_JPEG/IMG_2128.jpeg",
+    "reviews": "방문자 리뷰 699",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1283632391",
+    "instagramUrl": "http://instagram.com/figfromvegan",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "조용한 공간에서 즐기는 특별한 시간",
+    "conveniences": [
+      "포장",
+      "무선 인터넷",
+      "남/녀 화장실 구분",
+      "단체 이용 가능",
+      "주차"
+    ],
+    "roadGuide": "주차는 전주시 완산구 중화산동 1가 225 무료주차장을 이용해주세요.",
+    "nearestSubway": null,
+    "seatInfo": [
+      {
+        "name": "단체석",
+        "description": "최소 1명 ~ 최대 10명"
+      },
+      {
+        "name": "입식",
+        "description": ""
+      },
+      {
+        "name": "테라스",
+        "description": ""
+      },
+      {
+        "name": "1인석",
+        "description": ""
+      },
+      {
+        "name": "연인석",
+        "description": ""
+      }
+    ],
+    "blogReviews": [
+      {
+        "title": "채식주의자의 무화과 내돈내산 후기, 다시 오픈했으면 좋겠는 감성카페",
+        "url": "https://m.blog.naver.com/yoonah-0-/224479494904",
+        "name": "⋆⁺₊⋆ ♡ ⋆⁺₊⋆⋆⁺₊⋆ ♡"
+      },
+      {
+        "title": "[전주 중화산동]최애 카페 마지막 날  안녕, 1월 서곡에서 만나요 ‘채식주의자의 무화과’",
+        "url": "https://m.blog.naver.com/ekfa2848/224453265347",
+        "name": "행복의 빈도를 채우며"
+      },
+      {
+        "title": "전주 카페 채식주의자의 무화과 비건 디저트 맛집",
+        "url": "https://m.blog.naver.com/rlajho/224455565419",
+        "name": "ᴊᴏᴏ’s ʏᴏʟᴏɢ"
+      }
+    ],
+    "reviewTotal": 699,
+    "imageReviewCount": 269,
+    "reviewThemes": [
+      "만족도",
+      "맛",
+      "서비스",
+      "분위기",
+      "메뉴"
+    ],
+    "visitorReviews": [
+      {
+        "body": "거북이쿠키 너무 귀여워용.\n통밀초코쿠키 샤부작샤뷰작 커피랑 먹기 딱 좋아요\n누룽지볼도 진짜 누룽지 먹는 거 마냥 바삭고소🤭\n잘쉬다갑니당!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDJfMjgz/MDAxNzkwOTI5OTkwNDgz.-XHECUUhltXQojR4mlgL9c0_iRcGkdp9w3ftY1N3yZUg.kDbZ_VxVp7p3zmu9WK9jduIldda-i9A7IiCdZ6KQd4Ag.JPEG/5D9E389A-2A81-4D74-B03B-DC72422C4BD9.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDJfMTI2/MDAxNzkwOTI5OTkwMzUx.6eKxLE3giDcZR_oedTYDDF2oFjMwfgXSSljaH7nBLKAg.QGTUYfIPjkbrNlSdNJnM9qFmTNPZoDTGrcBRG8E6-HQg.JPEG/D43CF21E-E0D4-4AB9-8FDA-D73B75386196.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDJfMTEx/MDAxNzkwOTI5OTkyNjU0.IZhvQzndvm76tR6dkAUNV1H9pO6kS0wYvS-hloKCgdEg.upQZLrBkXGCqcUbugBGgMKWFJPNtF_CcEknKLJ3iVUUg.JPEG/3A04827F-5C32-451E-B4FB-61D411E3DD1D.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "효자동먹보"
+      },
+      {
+        "body": "에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에에에에에에에에에엥에에에에엥에에에에에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에에엥에에에",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTdfMjI2/MDAxNzkyMjE3NjE4NTg1.tNeUlGj2Kb8qYRuneQOwavj8HIbbz3uK6LMMvIV6mF8g.geS9e4rNWx10tHNz9KMIKb49zOdUhL9YF2DmW_uuBokg.JPEG/397EDD67-A444-41E2-9734-71DE71F443BD.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "맛있으면 미친듯이 울리는 사이렌"
+      },
+      {
+        "body": "틈틈이 들르는 곳이었는데 다른 곳으로 이전하신다니 너무 아쉬워요ㅠㅠ 앞으로는 방문하기 어려워질까봐 걱정입니다 여기 가나슈 쿠키에 중독되어 버렸는데... 떠나기 전에 좀 더 쟁이러 가야겠어요 새로운 곳에서도 번창하시길 바랍니다",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMThfMjg3/MDAxNzkyMzI3NDEyMjMy.cQGGrr3a-st-bb5OxrkKRrcTOz4LV24w3ch5Sf0UZkEg.OUWNvZfZT3CApI_9fe62ljmdVOrHjz87898BoK1ae5cg.JPEG/1000066337.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "1l1l1l1"
+      },
+      {
+        "body": "간만에 방문했는데 피스타치오맛이 있길래 무화과스콘이랑 사봤어요~\n살짝 냉동해서 먹으니 더 맛잇네요\n안에 가나슈가 넘 맛잇어요!\n원래 최애가 무화과 피칸스콘인데 오늘은 쿠키가 더 맛잇엇네유 메뉴가 다 맛잇어용😋\n가격은 좀 있는거같지만 휘낭시에나 이런거 생각하면 글케비싼것도 아니고 우선 여긴 성분이 다 좋으니깐~\n캐릭터도 넘 귀여워요ㅠ\n스티커붙여주신거랑 넘 ",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA3MTBfMjc0/MDAxNzgzNjY4NzgzNTY4.FrNSy1BdlG51SpKN-n3jkRQVBWfAyLF1fD77bX2lAmYg.ip_msr-wP0DERyPjLfHsu2Q-NJ_XaS5DsxXIhdph4Mcg.JPEG/62EB6EA2-A0B6-49C0-90B7-5724194E7009.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA3MTBfNzgg/MDAxNzgzNjY4Nzg0ODg1.0ghjfeNaIThmNEZ4N6gNaMjNvka06sB50p6F4mxIlpcg.5sBy1MGbSU89khUfHs1M19lrYCdvD8kxlIzI3IvIBDwg.JPEG/F5132D48-193E-46FB-AAFF-D7EFA12B9CC2.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA3MTBfMTI4/MDAxNzgzNjY4NzgzOTY5.bgVu7euSZ1zB_BfVMmZHaUrr1BVcErHCqNKAwhz_0egg.PzdF2PIn4jDlse5ivMZT4Vi39pBAkZM05dFcvapT9msg.JPEG/65BCE6A9-6E91-4DA7-88A1-B2B561FC9200.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "김핏"
+      },
+      {
+        "body": "쌀가루로 만든 글루텐프리 쿠키가 많아요♡",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTdfMjE5/MDAxNzg5NjMzMTk3MDIz.0TNuHJiK9IO92Iw5hgkp6a3ssvs6nbbMURzgHqPD-Ccg.iMhw9LECgDWrnzaRrQwpB2-xT2nd9UkyFIgnq6oKXWkg.JPEG/20260917_140852.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTdfMTA3/MDAxNzg5NjMzMTk5NzM1.QLNEZmuV_lXrp1s2A-E6jOdMOP-JFGTg63aAr9O5cr0g.t21d1g2BK0MRI35zINsokTx5wDXYG5WlyJFjpyD3l6Ag.JPEG/20260917_140958.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTdfMTE3/MDAxNzg5NjMzMTk5MTQ2.K1mCMB28UaYAbexs0yprkEiVykJvYdwPhjcAW174UCcg.hOoQWgZkl5A6VHHleAfaL6bZiBZ48wxg-AW18eqevcEg.JPEG/20260917_141003.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "도파민추구형"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1983574095",
+    "name": "홍시궁 객리단길 본점",
+    "address": "전북 전주시 완산구 전주객사1길 94",
+    "roadAddress": "전북 전주시 완산구 전주객사1길 94",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.82042,
+    "lng": 127.13827,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "0507-1308-2018",
+    "hours": "22:00에 라스트오더",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20240820_65/1724138339642LcDFT_JPEG/%C8%AB%BD%C3%B5%F0%C0%FA%C6%AE%C0%BD%B7%E1%B8%DE%B4%BA_%C0%FC%C3%BC_1.JPG",
+      "https://ldb-phinf.pstatic.net/20221017_249/1665966195617EWt5w_PNG/%B7%CE%B0%ED%B4%A9%B3%A2_color.png",
+      "https://ldb-phinf.pstatic.net/20220708_17/1657260748584V1TR9_PNG/%C8%AB%BD%C3%B1%C3_%C0%FC%B0%E6_%C1%A4%BB%E7%B0%A2_2_%C5%A9%B1%E2%BA%AF%C8%AF.png",
+      "https://ldb-phinf.pstatic.net/20240820_25/1724138283116qC0YK_JPEG/KakaoTalk_20240820_161724943_02.jpg",
+      "https://ldb-phinf.pstatic.net/20260501_230/1777594780096LioAR_PNG/%C8%AB%BD%C3%B1%C3_%C6%C4%B8%A3%C6%E4_%C0%CF%B7%AF%BD%BA%C6%AE_%B9%F6%C0%FC-removebg-preview.png",
+      "https://ldb-phinf.pstatic.net/20260501_236/1777594732863SwYaT_PNG/%C8%AB%B6%A5%B9%E3_%C0%CF%B7%AF%BD%BA%C6%AE_%B9%F6%C0%FC-removebg-preview.png",
+      "https://ldb-phinf.pstatic.net/20250707_120/175186908764142yRR_JPEG/004.jpg",
+      "https://ldb-phinf.pstatic.net/20250707_160/1751869059461mpoeC_JPEG/004.jpg",
+      "https://ldb-phinf.pstatic.net/20230517_273/1684285153505Y5Ome_JPEG/%C8%AB%BD%C3%BA%F9%BC%F6_2.JPG",
+      "https://ldb-phinf.pstatic.net/20221103_77/1667441540494IgCoK_JPEG/%C8%AB%BD%C3%B1%C3_%C8%AB%BD%C3%B4%AB%B2%C9%BA%F9%BC%F6.jpg",
+      "https://ldb-phinf.pstatic.net/20220722_228/1658449397738ybskx_JPEG/%C8%AB%BD%C3%B4%AB%B2%C9%BA%F9%BC%F6_1.jpg",
+      "https://ldb-phinf.pstatic.net/20260501_164/1777594328364apHuN_PNG/%C8%AB%BD%C3%C1%EA%BD%BA%28%C0%CF%B7%AF%BD%BA%C6%AE%B9%F6%C0%FC%29.png",
+      "https://ldb-phinf.pstatic.net/20220722_155/1658452510358UXfML_PNG/%C8%AB%B9%E9-removebg-preview.png",
+      "https://ldb-phinf.pstatic.net/20260501_143/1777594365767gmDd9_PNG/%C8%AB%BD%C3_%B6%F3%B6%BC%28%C0%CF%B7%AF%BD%BA%C6%AE_%B9%F6%C0%FC%29.png",
+      "https://ldb-phinf.pstatic.net/20221103_200/1667441510330747i4_JPEG/%C8%AB%BD%C3%B1%C3_%C8%AB%BD%C3%B6%F3%B6%BC.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20240820_65/1724138339642LcDFT_JPEG/%C8%AB%BD%C3%B5%F0%C0%FA%C6%AE%C0%BD%B7%E1%B8%DE%B4%BA_%C0%FC%C3%BC_1.JPG",
+    "reviews": "방문자 리뷰 1,639",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1983574095",
+    "instagramUrl": "https://www.instagram.com/hongsigoong_main_store",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "홍시 한 상으로 즐기는 달콤한 행복",
+    "conveniences": [
+      "무선 인터넷",
+      "예약",
+      "단체 이용 가능",
+      "남/녀 화장실 구분",
+      "포장",
+      "배달",
+      "간편결제",
+      "주차",
+      "반려동물 동반"
+    ],
+    "roadGuide": "홍시궁 전용주차장\n: 전주시 완산구 다가동 4가 30\n근처 무료주차장\n: 전주 다가서당 (전북 전주시 완산구 전주객사1길 96-40)",
+    "nearestSubway": null,
+    "seatInfo": [
+      {
+        "name": "좌식",
+        "description": ""
+      },
+      {
+        "name": "테라스",
+        "description": ""
+      },
+      {
+        "name": "단체석",
+        "description": "최소 6명 ~ 최대 14명"
+      },
+      {
+        "name": "입식",
+        "description": ""
+      },
+      {
+        "name": "연인석",
+        "description": ""
+      },
+      {
+        "name": "룸",
+        "description": "최소 12명 ~ 최대 20명"
+      }
+    ],
+    "blogReviews": [
+      {
+        "title": "전주 객리단길 카페 홍시궁 내돈내산 후기, 달달한 홍시눈꽃빙수 맛집",
+        "url": "https://m.blog.naver.com/5uniya/224494020332",
+        "name": "우유니의 행복한 라이프"
+      },
+      {
+        "title": "[전주/다가동] 홍시궁 :: 전주객리단길 이색 한옥카페 홍시디저트",
+        "url": "https://m.blog.naver.com/bbyebbye6/224482751506",
+        "name": "하루의 바깥"
+      },
+      {
+        "title": "전주 객리단길 홍시 디저트카페 홍시궁 본점 솔직후기 | 메뉴 웨이팅",
+        "url": "https://m.blog.naver.com/aja4567/224470874815",
+        "name": "해!보자"
+      }
+    ],
+    "reviewTotal": 1639,
+    "imageReviewCount": 1041,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "분위기",
+      "서비스",
+      "주차"
+    ],
+    "visitorReviews": [
+      {
+        "body": "전주에 홍시카페가 있다고 해서 부러 찾아간 곳입니다~\n홍시로 이렇게 다양한 디저트를 만들 수 있다니 좀 놀랐어요 특히 떢볶이는 단맛을 홍시로 대체해서 사용하셨다고 하시더라고요 다이어트나 당뇨 때문에 걱정이신 분들께 좋을듯해요~\n어렸을적에 긴긴 겨울밤에 따뜻한 구들방에서 놀다가눈속에 얼려둔 홍시를 아버지가 가져다 주셔서 먹었던 기억이 납니다…..",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjlfMTU3/MDAxNzkzMjUxMDA2MzYy.b196Ui-ngcTL-Smmbqic8wAykTlRgY7GAGI8VjmttN0g.QSm6bm2eQq4raKlGukKdUMOcrBHgs67mR0C53lhtljwg.JPEG/FCA4EACD-E50E-4AE7-AB6F-9B1012C57A7A.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjlfMjIw/MDAxNzkzMjUxMDA2MjM1.uEqa-6Ir4UNfoBhBwy16c9mLbIsDOAXwyRcM_6FG0eMg.aoep4MzZRoImw3u4JFLSOrHheX429LVkkgutOr2bkNog.JPEG/602FEFC0-E352-4092-81EB-26717A1ADF9C.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjlfMjU0/MDAxNzkzMjUxMDA3ODU3.X9kLzlrLvXfTdF4FDdHkOebGFDc90kx0ZAaS5Vh8-5og.qwkOQrMjwJiakVSyZ0t2jqTtd2S5ECt_kfBTf8e_ysIg.JPEG/BD2267B7-9458-4130-8234-7025BBB1BE3B.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "여행하고 있는데"
+      },
+      {
+        "body": "저랑 남자친구가 좋아하는 홍시빙수 맛집\n전주 객리단길 홍시궁~~\n홍시빙수 먹으러 왔습니다 ㅎㅎㅎ\n맛있어요 ^^\n오래오래 장사해주시면 기쁠 것 같아요\n몇십년뒤에 할머니 되었을때도 먹고 싶어요\n\n주차장이 따로 있어서 주차하기 편하고\n홍시궁 내부는 한옥에 조명도 제가 좋아하는 은은한 조명이라 홍시궁에 있으면 마음도 따수워지는 것 같아요\n\n이제 추워지는 날씨에 차",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTBfMTc1/MDAxNzg5MDM0Nzc3Njcx.khiKKOpw_heYI6bANN0pIhzMzqXvHstjeDJR2DR7QEUg.80go8fJX0HNJqZb_GJTY_uhr-_cQhl8RHjNWfQt73Pgg.JPEG/video_thumbnail.jpg",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTBfMjE2/MDAxNzg5MDM0Nzc4MTgw._2qj6oxzpXgr1hJJp5oVEGZnTHJvt31AFRNpyEYbacgg.Uxweq1wsO562mR_MwdND3FfuXZS_LYCSaAt9Lu7Im-cg.JPEG/20260910_185019.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTBfMTEz/MDAxNzg5MDM0Nzc4MDk5.kw_Hzi7hpRUpVjNqVJ75WVOLm9nbjf4D1D_vJmHxufYg.gvdsmp-uObgBzPYUDpcAN4xuqzHPPA8gEaiWXNsUNvcg.JPEG/20260910_184454.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "매력루시"
+      },
+      {
+        "body": "타지에서 내려온 친구랑 한옥 카페를 가고 싶었는데 전에 와봤어서 매장이 예쁘고 음료랑 디저트가 맛있다는건 이미 알고 있었어요^~^ 오랜만에 다시오니 분위기도 조용하고 힐링되는 느낌이라 너무 좋았어요^^\n다음에 또 방문할게요~!!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MjlfNDAg/MDAxNzg3OTkxNDk3MjMy.lYdxJ9J37QDzSMEcdt0A4BqkNcMkmmkq7C0UhU7R7I0g.3hcJtGqlXUF3CQx8TeHziRaFmH0ayGuuMnm8NopHEyAg.JPEG/20260829_165639.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MjlfNDMg/MDAxNzg3OTkxNDk3NzAy.FLMrZ3vej5yC8MeUBxut8CX0s9eNGHQTNW3TFo4Pccgg.AnrFR7h1RT1xDa1Y9fxRk8ZI9vYj6nnaeF9t-46c7JEg.JPEG/20260829_165612.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MjlfOTkg/MDAxNzg3OTkxNDk2Nzg4.dHupiSmOOEuoruDX6a5cO6VmqdhlqvzRN1X0aSfolyQg.ujCJzv6Zv4_mIXveUchQyuvuffbqLdzbMQ5nYOl_g2cg.JPEG/20260829_165453.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "소두목"
+      },
+      {
+        "body": "더운 여름날\n시원한 홍시 한 입 🧊\n홍시 소스 \n홍시와 함께 먹는 우유빙수 \n우유 빙수 사이 사이 곶감, 떡, 해바라기씨, 콘프레이크 \n조화가 좋았어요. \n\n음료는 홍시 바나나\n바나나 맛이 어울러져서 든든하게 \n숟가락으로 퍼먹퍼먹했어요. \n\n또 오고픈 홍시궁! \n다음에는 다른 디저트도 같이 먹고 보고파요(^ □  ^)",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTJfNSAg/MDAxNzg5MjAzNTkyNTQ0.7ASzQ22-tk_znsTZeUEEwxxUoopp3fms50tv5SE301Eg.fV52TBYy3vD1nDE8Df3fYBAqvkRw3fxl5C8WKWrRkOcg.JPEG/12848.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTJfMTM1/MDAxNzg5MjAzNTkyNTQz.6ukKd27pVjthjaO8T0KwQ1FE0BssF-DMpVItOi3DFVAg.UHrddgwbANn6YAhIvmtMNJ1J94VAoaQn4uoR8pLJwIAg.JPEG/12846.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MTJfMjQ0/MDAxNzg5MjAzNTkyNjMx.2CARFtldTbddmBrOV0cY-omYSQAwcRVTUcCn1oyRnyEg.UH2ME42MrGEfikNp5ldii6H3bI3S7CYAQ-STebccjIog.JPEG/12845.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "My Hand"
+      },
+      {
+        "body": "객리단길에 있는 홍시궁에 왔어요\n들어가기전부터 가게외관도 너무너무 예뻤는데 가게안도 굉장히 예쁘고 넓어서 이야기하며 쉬기 편하고 좋았습니다\n직원분도 굉장히 친절하시고요 무엇보다 다른곳에서 먹을 수 없는 디저트를 먹을 수 있는 장점이 있는 곳이에요\n홍시로 만든 여러가지 음료와 디저트를 먹을 수 있는데 홍시파르페와 홍시 화채 두가지를 시켜서 먹었어요\n많이 달지",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MDZfMjQ3/MDAxNzg2MDEyNzk0MjQ2.XbyVVjvfJUrarCknDNGAQPcsre-fM9fTyR8I0oGqoNAg.VBEHd1ssesJWvhUkKAVYd0rKElh2WpIJ0Z-6gL9RQg0g.JPEG/20260806_193757.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MDZfMjQ0/MDAxNzg2MDEyODE0MzA0.5_rRi5xgp_mYClh0Qlma7aIlExzbwaz3Hw3O8qq27mog.p81KzDvcArG2EGiWQb1qwFld_P-BP9SYnEP2bgwGnGEg.JPEG/20260806_192550.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MDZfMTgw/MDAxNzg2MDEyODE1MDgy.DmE4JtCN7LVY4H4ZpMMjNNfMnWJhtSGRl_xiwABGJXAg.7wqros1UDm55Pou7c2-Hi1Hh6AoIt4bPGxDvkjlhdHYg.JPEG/20260806_192951.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "뾰듄"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "1633327950",
+    "name": "거베라",
+    "address": "전북 전주시 완산구 구룡1길 23-4",
+    "roadAddress": "전북 전주시 완산구 구룡1길 23-4 온화빌 1층",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.81198,
+    "lng": 127.10454,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "0507-1370-9612",
+    "hours": "18:40에 라스트오더",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20260702_107/1782978715798tDUcj_JPEG/1000039973.jpg",
+      "https://ldb-phinf.pstatic.net/20250608_48/1749350275453UicsD_JPEG/1000024383.jpg",
+      "https://ldb-phinf.pstatic.net/20260702_43/17829788261124z2fQ_JPEG/1000040049.jpg",
+      "https://ldb-phinf.pstatic.net/20250204_115/1738640461400mePuK_JPEG/1000028166.jpg",
+      "https://ldb-phinf.pstatic.net/20251107_127/1762518963217MVgwx_JPEG/1000030514.jpg",
+      "https://ldb-phinf.pstatic.net/20250102_170/1735746477527dIBpx_JPEG/1000028030.jpg",
+      "https://ldb-phinf.pstatic.net/20250420_284/1745130293402zjzkd_JPEG/1000023637.jpg",
+      "https://ldb-phinf.pstatic.net/20261208_104/1796708047134rHrfB_JPEG/1000051135.jpg",
+      "https://ldb-phinf.pstatic.net/20260712_152/17838410991761Oh0S_JPEG/1000042064.jpg",
+      "https://ldb-phinf.pstatic.net/20260711_150/1783733419845nKebX_JPEG/1000041976.jpg",
+      "https://ldb-phinf.pstatic.net/20260901_179/1788239762172UOTe5_JPEG/1000043230.jpg",
+      "https://ldb-phinf.pstatic.net/20260702_270/1782979447110cP8YJ_JPEG/1000041699.jpg",
+      "https://ldb-phinf.pstatic.net/20260520_273/1779242090834goqfW_JPEG/1000040140.jpg",
+      "https://ldb-phinf.pstatic.net/20260520_43/1779241672416bnswE_JPEG/1000040139.jpg",
+      "https://ldb-phinf.pstatic.net/20260702_135/1782979241526qYPxu_JPEG/1000041711.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20260702_107/1782978715798tDUcj_JPEG/1000039973.jpg",
+    "reviews": "방문자 리뷰 1,806",
+    "naverPlaceUrl": "https://m.place.naver.com/place/1633327950",
+    "instagramUrl": "https://www.instagram.com/cafe_gerbera",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "특별한 날 선물하기 좋은 예쁜 케이크",
+    "conveniences": [
+      "포장",
+      "유아의자",
+      "무선 인터넷",
+      "예약",
+      "간편결제",
+      "주차"
+    ],
+    "roadGuide": "데시앙아파트와 효자휴먼시아5단지 사이에 있는 길 끝으로 오시면 gs25편의점이 있고 편의점 뒷편 골목 오른쪽 3번째 빌라 1층 주차장 안쪽에 있습니다.\n\n신시가지 쪽에서 오신다면 전주우체국 무지개 우체통 있는 곳에서 길 건너신 후 20m정도 직진하면 나오는 첫번째 골목으로 우회전하셔서 길 끝까지 직진하시고 좌회전 하셔서 놀이터 지나면 왼쪽 빌라 1층 주차장 안쪽에 있습니다.",
+    "nearestSubway": null,
+    "seatInfo": [
+      {
+        "name": "단체석",
+        "description": "최소 4명 ~ 최대 6명"
+      },
+      {
+        "name": "입식",
+        "description": ""
+      }
+    ],
+    "blogReviews": [
+      {
+        "title": "전주 효자동 케이크 카페 거베라 (꽃 구매 가능)",
+        "url": "https://m.blog.naver.com/remember96m/224453423466",
+        "name": "ONL 기록"
+      },
+      {
+        "title": "[전주/효자동 카페] 거베라 / 숨은 존예 디저트 카페 / 기념일에 오기 좋은",
+        "url": "https://m.blog.naver.com/alwaysmukburim/224459154777",
+        "name": "이르치의 이르기"
+      },
+      {
+        "title": "아그작케이크 맛집 거베라 | 전주여행 디저트 맛집",
+        "url": "https://m.blog.naver.com/hamyeo0225/224480411905",
+        "name": "맛도리 못 참고 예쁜 건 더 못 참아"
+      }
+    ],
+    "reviewTotal": 1806,
+    "imageReviewCount": 1435,
+    "reviewThemes": [
+      "만족도",
+      "맛",
+      "분위기",
+      "서비스",
+      "목적"
+    ],
+    "visitorReviews": [
+      {
+        "body": "부모님과 같이 전주여행을 왔는데 첫날 들린 디저트집인 거베라입니다. 거베라라는 꽃이 있는데 그래서인지 테이블마다 한송이씩 예쁘게 꽂아두셨더라구요. 인기 많은 디저트집이라 피스타치오 아망드랑 몽블랑은 인스타로 미리 예약하고 방문했습니다. 들어가니 친절하게 직원분께서 맞이해주셨고 예쁘고 작은 디저트들이 장식장에 있었습니다. 음료는 아메리카노, 바닐라라떼, 청귤",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjlfMjY1/MDAxNzkzMjUzODc4NTE2.3aJ9qNx5sBE5WkFRmVGm4ypXuZDkoc4TqFJ6VC86k9Eg.hjQ4Q5K_6RR1X3Hcj-IUtrIICLXIQkIZAQEZ71QnBxEg.JPEG/1793253442828.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjlfMTMz/MDAxNzkzMjUzODc4NDg1.oz5Wo1rlLkebe7jtilz7nsc-frN1R0HsucDhnHHabZEg.gP00iY2T52A957u_07anUZWCyoyIJwBJOCORSC1XUWAg.JPEG/1793253352710.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjlfMTI5/MDAxNzkzMjUzODc3ODg5.er-H1MbGNRhLlbKgrUd89FJwgXgYlikijEk7M81YCwYg.72jpT3u-uBsR2Hbqe-2XxR5h4W3pX0YQ7FvnoDZGWiQg.JPEG/20261029_145337.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "gwg****"
+      },
+      {
+        "body": "음식도 맛있고 매장 분위기도 좋아서 기분 좋게 포장하고 왔어요 😊 직원분들도 친절하시고 음식도 정성스럽게 나와서 만족스러웠습니다! 전체적으로 편안하고 즐거운 시간이었어요. 다음에도 전주 오면 또 방문하고 싶어요 ❤️ 추천합니다!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDVfMTcw/MDAxNzkzODYyMDcxMjE3.d5lL3qqrttPTAEfeSoVaNd_vBt3-U-cpemoWtx0ERkMg.IanwLNJcoujreFilqXquAczCvP3ofmzt40mfPZma3SAg.JPEG/B037695E-80B9-4E74-945A-17B00155F266.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDVfMjE2/MDAxNzkzODYyMDcyNzgx.yibB_qCTfbWdbOhcQ4BS-uJNuaj6tp4RQmRB2asccAEg.wLeb9j6-1K8LKn942ZV-oa98VySnVUMLYwjv4vRO-j0g.JPEG/8623EF05-BFE3-4FDB-95CC-3288044769D8.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDVfMTQ1/MDAxNzkzODYyMDczNjg2.Wxb4IbayujnWJH6avFA4QmEM0SRP4pwC26-Ak4FZmxwg.9mSpvsu9UllmaW2eAAZVb0Dyzf5yyr0J-HURKUSQh-og.JPEG/4BC9504D-D535-45CD-9C07-FA5C210F9C42.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "hurrii"
+      },
+      {
+        "body": "눈으로 먼저 먹게 되는 예쁜 디저트들 \n\n블루베리가 한가득 올라간 보랏빛 디저트는 비주얼부터 남달랐던 거배라\n\n꽃 모양으로 예쁘게 장식된 디저트도 너무 감성적이더라고요. \n\n깔끔하고 화사한 분위기에 디저트 하나하나 정성이 느껴지는 곳.\n\n예쁜 디저트와 따뜻한 차 한 잔으로 소소한 힐링을 즐기기 좋았어요.",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjlfMjM4/MDAxNzkzMjQ2MDI3MTcz.j28gmnouYIFwK83vMgK1W4MCJahvQIAhF2DKfrNb3sUg.0c1r_BSpa4Mx14_KMAqKsTcciAecZwQyks8_JIkGjeEg.JPEG/20261029_125133.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjlfNTgg/MDAxNzkzMjQ2MDI2OTQw.rzd6-hu_qzCYYDuAIAFrewCXCMRoxGuf5QJKMf4qKBcg.D7bEH1x9kct1FvMboCjSUBdV8_79kxS1oKTwo-_D5_cg.JPEG/20261029_125146.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjlfMjI2/MDAxNzkzMjQ2MDI3MjAz.oHfC-2fUKmIgSUFJYxpvRjWpcvuSMnqldG3BoCDWi20g.G3-I4OnMhK2Q28_aUJWMk0xEtfQkm6FM4S8dDQsXgWMg.JPEG/20261029_125138.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "로망끄"
+      },
+      {
+        "body": "간판이 잘 안보여서 찾기 쉽지않은 디저트 맛집 이네요 뭘 먹어도 너무 맛있고 분위기도 조용하고 너무 좋아요 커피도 훌륭하네요",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTFfMjQ4/MDAxNzk0Mzg2NjMwMjYz.KhQgP-SFRFukADINNazDxJOBnJCF78KQ2aL58CATd88g.NrPS9PpqjjTjrM7Mo7jYH9s4-Aoqaf9x1rhSWw7NPY4g.JPEG/88B10825-563B-44CC-896A-642BDB6AD1DF.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTFfMTQy/MDAxNzk0Mzg2NjMwMTk3.r-3Sl3CLFBTkJG0kuDep4qn2UN3Rqs3zrqgGgpnKofEg.y-WFEiEysTut_xVmyiZn01D7r3CyO3pAK5DBZrc_f_sg.JPEG/9AF33998-047A-45B3-BE0D-CE90E25986A1.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMTFfMjUw/MDAxNzk0Mzg2NjMxMzk5.trsb61neQBwk_1TnZdIG60rxrDefyCzPnQu5Fa4gfBkg.BDxhX2wfT0OZiiEZT3-id7EPm0MiiyEZycGTZgrCO_cg.JPEG/FA723925-7374-44ED-A3B5-0A15556E8E89.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "1008girl"
+      },
+      {
+        "body": "오랜만에 정말 만족스러운 케이크를 먹었어요! 🍰\n케이크도 너무 맛있고 커피도 디저트와 잘 어울려서 더 좋았어요. 특히 초콜릿이 정말 맛있더라고요 \n전체적으로 너무 만족스러웠고, 선물용으로도 좋을 것 같아요. 재방문하고 싶은 곳!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjhfNjAg/MDAxNzk1ODQ5NzkyMzY4.1QxMANUsBy618DA2DMtd-C9TN5RJ0cPulfoVNEzuxtkg.5SParcjCMZsp6_byaZ6uvO5pwMYTDoGDaU8ZLi0Ri9Eg.JPEG/IMG_8567.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "ZXhee"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "35886106",
+    "name": "듀숑",
+    "address": "전북 전주시 완산구 전주객사3길 26-7",
+    "roadAddress": "전북 전주시 완산구 전주객사3길 26-7 스파오와 전주영화제작소 사이 우산 매달린 골목 안쪽",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.81875,
+    "lng": 127.14286,
+    "category": "디저트",
+    "mcid": "CAFE",
+    "naverCategory": "카페,디저트",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "21:30에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20260907_42/1788792892944jbVk0_JPEG/21795.jpg.jpg",
+      "https://ldb-phinf.pstatic.net/20260128_201/1769590428303Pd3Ut_PNG/KakaoTalk_20260111_181300583.png",
+      "https://ldb-phinf.pstatic.net/20260907_140/1788792896966aX9MV_JPEG/21801.jpg",
+      "https://ldb-phinf.pstatic.net/20260128_254/1769590428509l8eR8_JPEG/KakaoTalk_20260111_181300583_01.jpg",
+      "https://ldb-phinf.pstatic.net/20220914_28/1663083934210D4GED_JPEG/IMG_20220911_124422_044.jpg",
+      "https://ldb-phinf.pstatic.net/20220914_206/1663083913547lTQG7_JPEG/IMG_20220912_122358_907.jpg",
+      "https://ldb-phinf.pstatic.net/20220914_172/1663083980477MyaAM_JPEG/20220904_114955.jpg",
+      "https://ldb-phinf.pstatic.net/20260906_244/17887031914423oofd_JPEG/21795.jpg.jpg",
+      "https://ldb-phinf.pstatic.net/20260906_124/1788703403658N9R7U_JPEG/22536.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20260907_42/1788792892944jbVk0_JPEG/21795.jpg.jpg",
+    "reviews": "방문자 리뷰 475",
+    "naverPlaceUrl": "https://m.place.naver.com/place/35886106",
+    "instagramUrl": "https://www.instagram.com/deuxsons",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "크림과 과일의 완벽한 하모니",
+    "conveniences": [
+      "포장",
+      "배달",
+      "무선 인터넷",
+      "예약",
+      "간편결제",
+      "반려동물 동반"
+    ],
+    "roadGuide": "전주 객사 영화제작소 사거리에서 NC백화점 또는 스파오 방향으로 50m쯤 올라오다가 왼쪽에 우산 매달린 골목으로 들어오세요. 사거리에서 '디스코팡팡' 간판이 보이는 방향입니다.\n바로 옆에 유료 주차장인 국도주차장이 있습니다.",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "[전주/객사 카페] 듀숑 / 골목 안쪽에 숨어있는 다양한 타르트가 있는 카페 / 애견동반 가능 / 솔직후기",
+        "url": "https://m.blog.naver.com/alwaysmukburim/224467361142",
+        "name": "이르치의 이르기"
+      },
+      {
+        "title": "전주 고사동 카페 | 전주 객사 타르트 카페 추천 | 듀숑 방문 후기",
+        "url": "https://m.blog.naver.com/qkrwlgml1027/224445729098",
+        "name": "전주 맛집, 카페, 여행"
+      },
+      {
+        "title": "전주한옥마을카페 듀숑 | 객사 근처 디저트카페 객리단길 타르트 추천 정리",
+        "url": "https://m.blog.naver.com/jcitywhere/224466266597",
+        "name": "유백설"
+      }
+    ],
+    "reviewTotal": 475,
+    "imageReviewCount": 254,
+    "reviewThemes": [
+      "맛",
+      "만족도",
+      "서비스",
+      "분위기",
+      "목적"
+    ],
+    "visitorReviews": [
+      {
+        "body": "디저트 좋아하시는 분들이라면 한 번쯤 들어보셨을 전주 객리단길 타르트 전문점 '듀숑'에 다녀왔어요!\n​쇼케이스를 열자마자 알록달록 상큼한 과일 타르트부터 고소하고 부드러운 타르트까지 종류가 다양해서 눈부터 즐거워지는 곳이랍니다.\n\n​바삭하고 고소한 타르트지: 도톰하면서도 바삭한 식감이 살아있어 크림과 과일의 조합이 정말 잘 어울려요.\n\n​아낌없이 올라간 과",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjVfMjQy/MDAxNzkyOTE2NDQ5NTU1.Qk2CZ517_rPyQq3PyqeMTrqla07FnouLbJ_NTNDenWEg.WJ9mrS8RVrNaO8gD39ex_3WDTDmwiOC23gkhjUDwY2wg.JPEG/49112.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "전북유니"
+      },
+      {
+        "body": "당도랑 인기도가 같이 설명되어 있어서 고르기 편했어요 맛있는 타르트가 종류별로 많아요\n음료 가격도 비싸지 않고 좋은거 같아요\n다음에 또 올게요 !!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDFfNzgg/MDAxNzkzNTMwMDYwNzg1.2O342xg3v1BfaRwXOV-XPJ4ffeqW_pB5uDZUQTmSCxEg.3AGfnxBzTmejxbjdhtiHOZmFQ0Nutefp7cUPkR0-t6cg.JPEG/20261101_194204.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDFfMTc4/MDAxNzkzNTMwMDYwNzQ4.T5kBVVgha1DngeSsgxKNM3ikm1B23C7S64JuGrjy8xwg.cYMiaOJhTwsQiVZdg39cWcqhtLKYuIexUVGPBwBaOx8g.JPEG/20261101_194334.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "les****"
+      },
+      {
+        "body": "근처 지나면 꼭 들러서 먹어요! 진짜 맛있어요ㅠㅠ🤍",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjFfMTI2/MDAxNzk1MjMyODc3MTA5.P6BuZkOVJWFeMzH9Y2BnKI4_UJtLAxSk-g2Lw47U1Tsg.zuTEFEO63FJjDvEoZkZ3QsOq7KCyPCn6Xmt-bCuM8gog.JPEG/IMG_1393.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMjFfMjg0/MDAxNzk1MjMyODc2OTg1.c_QvjKvXUx7XMfueVwfbg6-sXXWPi049kgNd4MrHTbIg.0A5VL-lt8S6DCoh6euWvTx15i2FGDpOtgqXt65Y3nG0g.JPEG/IMG_1394.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "lhjS2h"
+      },
+      {
+        "body": "타르트가 다양하고 맛있는 디자트카페 오늘은 배가불러 자몽허니블랙티 한잔!!다음엔 맛있어보이는 망고타르트를 먹어야겠어요!!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDhfNzEg/MDAxNzkxNDQ1MzAzODc3.8skdygSww8T0MW95aqKNSX2J5UNJgyNW7xQDeFRD2CIg.VKxIHx0gqrp98clsuco_qMRvGQSi8jCpufz-itxKDsUg.JPEG/20261008_163349.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMDhfMjc1/MDAxNzkxNDQ1MzAzNzE5.iJJih6mDPm6AcB_XJTcTuxkX2yebRFKPy7LANsKsIykg.vyNfinYDFN8F2V5Crp-k3ydtJpeKDVzx4C-ZtDqsRKIg.JPEG/20261008_164008.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "lov****"
+      },
+      {
+        "body": "좋아하는 유튜버가 추천한 타르트집이라 와보고 싶었는데 여행 온 김에 방문했어요!\n시즌 메뉴(복숭아, 무화과, 애플망고) 타르트 다 너무 맛있어요!♡\n음료도 큰 기대 안 했는데 다 맛있습니댜•• 얼그레이 초코 밀크티 추천!",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MjdfMjQx/MDAxNzg3ODE0NTE5OTQz.hjPDexv86U6vAdUjJbIP3u_xPnqTNoec7jLx2GIzOAwg.ovBEyiQEG1PKqUCiry23zJXcT-DIYYe1jGMBgfTt-Y8g.JPEG/3881BEC8-3EF4-4E9A-9DB8-94DB04B6ED37.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MjdfMjMw/MDAxNzg3ODE0NTE5OTg5.wJkvWlQdNbzOwUZ3_Asn2ZEAGABlcRw4F_6jofkBEVwg.gYXJb2IU3oVjfwwrNSeuDyFehuDa-dn30twZykEMFn0g.JPEG/9D2F3960-DF9A-4B38-B674-9F2806C03A9A.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "westkite1702"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "34648661",
+    "name": "삼양다방",
+    "address": "전북 전주시 완산구 동문길 94",
+    "roadAddress": "전북 전주시 완산구 동문길 94 1층",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.8182,
+    "lng": 127.14882,
+    "category": "카페",
+    "mcid": "CAFE",
+    "naverCategory": "다방",
+    "phone": "",
+    "virtualPhone": "",
+    "hours": "22:30에 라스트오더",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20151209_54/1449632500333TYtYa_JPEG/167159527157352_17.jpg",
+      "https://naverbooking-phinf.pstatic.net/20231115_299/1700019540802enRoa_JPEG/%C0%FC%C1%D6%BD%D6%C8%AD%C2%F7.JPG",
+      "https://ldb-phinf.pstatic.net/20200722_40/1595428822187IUReV_JPEG/QVh4-KHcoiNIShxF_t8idgDp.jpg",
+      "https://ldb-phinf.pstatic.net/20220527_2/1653660969740WtPvm_JPEG/1653486053979.jpg",
+      "https://ldb-phinf.pstatic.net/20220429_223/1651160724441jBy4h_JPEG/JPEG_20220420_013908.jpg",
+      "https://ldb-phinf.pstatic.net/20220429_19/1651160675710vrIhW_JPEG/JPEG_20220420_013908.jpg",
+      "https://ldb-phinf.pstatic.net/20200724_204/1595527423163rwWbb_JPEG/hDMPM67TdoktP_htPB-ybzFb.jpg",
+      "https://ldb-phinf.pstatic.net/20231115_290/1700019879892cCu8q_JPEG/%C0%FC%C1%D6%BD%D6%C8%AD%C2%F7.JPG",
+      "https://ldb-phinf.pstatic.net/20231115_31/1700019764172RjL38_JPEG/%C0%FC%C1%D6%BD%D6%C8%AD%C2%F7_%B4%DC%C3%BC.JPG",
+      "https://ldb-phinf.pstatic.net/20200724_202/15955275540290vSn2_JPEG/iQUeMpQAJmYyFuqgGMzAw5Wg.jpg",
+      "https://ldb-phinf.pstatic.net/20200724_179/1595527486261BpvkJ_JPEG/u2cF80jagDAS-jHbSUtJtKct.jpg",
+      "https://ldb-phinf.pstatic.net/20220429_6/1651160575991mVl3T_JPEG/20220423_212308.jpg",
+      "https://ldb-phinf.pstatic.net/20231115_91/1700020439439fBEIx_JPEG/%B8%DE%B4%BA%C6%C7.jpg",
+      "https://ldb-phinf.pstatic.net/20231115_280/1700020435048J4Bct_JPEG/%BB%EF%BE%E7%B4%D9%B9%E6_%B8%DE%B4%BA%C6%C7.jpg",
+      "https://ldb-phinf.pstatic.net/20220429_169/1651160417166Gl2Ic_JPEG/20220412_174430.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20151209_54/1449632500333TYtYa_JPEG/167159527157352_17.jpg",
+    "reviews": "방문자 리뷰 360",
+    "naverPlaceUrl": "https://m.place.naver.com/place/34648661",
+    "instagramUrl": "",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [],
+    "microReview": "시원한 팥빙수와 고소한 미숫가루 조합",
+    "conveniences": [
+      "단체 이용 가능",
+      "포장",
+      "배달",
+      "무선 인터넷",
+      "예약",
+      "반려동물 동반",
+      "남/녀 화장실 구분",
+      "주차",
+      "발렛파킹"
+    ],
+    "roadGuide": "홍지서림 사거리, 구 아리랑제과 사거리건너 건물.\n전주시 완산구 동문길 94 전주삼양다방\n063-231-2238",
+    "nearestSubway": null,
+    "seatInfo": [
+      {
+        "name": "단체석",
+        "description": "최소 6명 ~ 최대 100명"
+      },
+      {
+        "name": "좌식",
+        "description": ""
+      },
+      {
+        "name": "연인석",
+        "description": ""
+      }
+    ],
+    "blogReviews": [
+      {
+        "title": "전주삼양다방 놀면뭐하니 촬영지 내돈내산 미숫가루 후기",
+        "url": "https://m.blog.naver.com/jdjgfeb/224423166258",
+        "name": "무난한 나의 하루"
+      },
+      {
+        "title": "Since1952 대한민국 최고령 다방 | 전주 삼양다방",
+        "url": "https://m.blog.naver.com/libbie/224419859248",
+        "name": "성북구에 살아요"
+      },
+      {
+        "title": "[카페] 전주 삼양다방 | 대한민국 최고령 다방 | 가장 오래된 다방",
+        "url": "https://m.blog.naver.com/ddrin_/224420372085",
+        "name": "또리린의 또 하루"
+      }
+    ],
+    "reviewTotal": 360,
+    "imageReviewCount": 103,
+    "reviewThemes": [
+      "만족도",
+      "맛",
+      "분위기",
+      "서비스",
+      "위치"
+    ],
+    "visitorReviews": [
+      {
+        "body": "주차가능합니다\n삼양다방은 커피와 쌍화차 젤라또 수제맥주 모든.음료가 다 되는곳이라 취향껏 마실 수 있어서 좋았어요\n친구들이랑 10명이 갔었는데 저녁에 쌍화차 정말 맛있게 마셨어요 초란을 띄워주셔서 더 고소했어요 감사합니다",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MDhfMTEg/MDAxNzg2MTY4MzExMjQw.liiHIiEDaX-oTLv7HFuxv7b-Bgeces8O0eobVnkZPOog.4bVrIzW6loCGLHmwfXynt4nAeVdu3EX6B28q2xacOQUg.JPEG/20260806_205151.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MDhfMTgy/MDAxNzg2MTY4NDE3ODAw.FsoeoGQ8MMTOnJuDwD7sRvdzOX9oRy9mYhEVGYJHEb8g._ElVd7PFwc0_XGJ0v0StMhJHKW64M6nvFKj3EhOBd9Ig.JPEG/20260806_205107.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA4MDhfMjE3/MDAxNzg2MTY4MjE0Nzgx.rLI1sbfn_E3cdFNJN-2675sBZIO36Ad4q7YtidQxHVkg.BZEkjf7drjQUda9dOJeXGSjW1iSOIgR5in-YLkNTB3Eg.JPEG/20260806_205045.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "도보여행가 김도경"
+      },
+      {
+        "body": "삼양다방 [놀면뭐하니]에서보고\n전주 여행으로 방문했어요!\n의미있는 카페라서 더 좋았고, 카페내부에 구경할것도 많아 신기했어요!^-^\n미숫가루가 정말 맛있어서 다음에 또 방문할께요~",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjZfMTkz/MDAxNzkwNDAzODU2NTk5.6qJDL1XcKX4O8726-W4JuCXaO36f5-SuWhnuB0Vay14g.FmJJoS3AKGpwtB8qRkU1V5ZmunHnv2WqXFV3TTm_pd0g.JPEG/20260919_150354.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjZfMjg2/MDAxNzkwNDAzODU2Mzk5.edyVDI9fL8lAXtnGOWMmP4FDZiy_Cn6I32583GwDCoEg.pSwbhsYSB3Nq9DjiFlzplEZvRj57EFzNUDdmQPFkJ5Eg.JPEG/20260919_150549.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjZfOTEg/MDAxNzkwNDAzODU2MzMx.psse8ZfF4iy7foq7Y4HZZl30bk1m58y254TjQN41xW4g.lNNeTtfRanRpBFjvSkT7IwBMROngAtZ2fyI09WErv8Mg.JPEG/20260919_150622.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "무난한HARU"
+      },
+      {
+        "body": "전주한옥마을에서 가깝고 전 건강에 좋은 쌍화차로 마시고 왔어요",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjdfMjg0/MDAxNzkwNTA2NDgxODM5.EgTnv0rwOgNBDFU9MmtOAraoK8Pw6rvMl2_LgBvF9Uog.m6LstvxgDssTuXBGcMGfnOJaYaMawbqNeddOelu6FgUg.JPEG/20260919_140342.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjA5MjdfMzUg/MDAxNzkwNTA2NTY4ODkw.oJoBYz4FZ2ndRNjCNzreFnSFbikSUSCfITAdf6Axnzcg.9szTHzqaYg7OzXf4xmzEDsipAfBVGYJHYwPOwqaXHqUg.JPEG/20260919_140551.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "sue****"
+      },
+      {
+        "body": "유명한 ㄱㅅ빌 (옆집)치킨도 주문해서 먹을 수 있고\n브루잉 맥주도 마실 수 있는 문화다방!\n팥빙수도 맛있어요. 오늘은 비온다고 전부치시길래 송명섭막걸리 마시며 전 맛보았습니다. 짱맛!\n#전주다방#전주맥주#전주가맥#삼양다방#전주카페",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA1MjBfMTcw/MDAxNzc5MjU4NTU0NDE4.cgSo2XLgYPhVSYix8Uz-WJnsPtZbGyz3lbs7hC0rPekg.4PaMO3iInSDfQhP-oKWws9QYPCiBv43vReR4huLefAkg.JPEG/7BD89306-CEE6-4A25-9F9A-0C22D10F04A9.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "홍연잉"
+      },
+      {
+        "body": "항상 자주 오는곳^^\n분위기는 옛스러운 분위기 \n편안하고 아늑함^^\n아이스크림과 미숫가루가 진해서 만족한다♡",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjA3MTdfMjA4/MDAxNzg0MjY2MjA5MDg2.WRIDVq5ol9WbuFQONX0rb7t1y21lFie9nPpWZdGDwogg.WAFvmDT7QJLaB5ley5Nx685Rcuarj13hUVa7x_TgSVEg.JPEG/20260717_142756.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "cut****"
+      }
+    ],
+    "folderName": "카페 빵집"
+  },
+  {
+    "id": "141500297",
+    "name": "전시장색장정미소",
+    "address": "전북 전주시 완산구 원색장길 2-15",
+    "roadAddress": "전북 전주시 완산구 원색장길 2-15",
+    "region": "전북",
+    "district": "전주시",
+    "subRegion": "전주시",
+    "lat": 35.79757,
+    "lng": 127.18745,
+    "category": "카페",
+    "mcid": "SHOPPING",
+    "naverCategory": "예술품,골동품",
+    "phone": "",
+    "virtualPhone": "0507-1421-2463",
+    "hours": "21:00에 영업 종료",
+    "images": [
+      "https://ldb-phinf.pstatic.net/20251231_226/1767175512237qTVNm_JPEG/KakaoTalk_20251027_114101774_01.jpg",
+      "https://ldb-phinf.pstatic.net/20251231_265/1767175512151QuYuk_JPEG/KakaoTalk_20251027_114101774_02.jpg",
+      "https://ldb-phinf.pstatic.net/20251231_100/1767175512133EjVhA_JPEG/KakaoTalk_20251027_114101774_03.jpg",
+      "https://ldb-phinf.pstatic.net/20251231_262/1767175512214meJlS_JPEG/20251024%A3%DF140555.jpg",
+      "https://ldb-phinf.pstatic.net/20250614_227/1749888370470jIYqX_JPEG/1000025104.jpg"
+    ],
+    "thumbnail": "https://ldb-phinf.pstatic.net/20251231_226/1767175512237qTVNm_JPEG/KakaoTalk_20251027_114101774_01.jpg",
+    "reviews": "방문자 리뷰 660",
+    "naverPlaceUrl": "https://m.place.naver.com/place/141500297",
+    "instagramUrl": "",
+    "blogUrl": "",
+    "homepageUrl": "",
+    "menus": [
+      {
+        "name": "아메리카노",
+        "price": "6000",
+        "image": ""
+      },
+      {
+        "name": "카페라떼",
+        "price": "6500",
+        "image": ""
+      },
+      {
+        "name": "아포카토",
+        "price": "6000",
+        "image": ""
+      },
+      {
+        "name": "아이스크림",
+        "price": "5000",
+        "image": ""
+      },
+      {
+        "name": "오미자차",
+        "price": "6000",
+        "image": ""
+      },
+      {
+        "name": "오미자에이드",
+        "price": "6000",
+        "image": ""
+      },
+      {
+        "name": "생강식혜",
+        "price": "6000",
+        "image": ""
+      },
+      {
+        "name": "칡 식혜",
+        "price": "6000",
+        "image": ""
+      },
+      {
+        "name": "자몽보숭이",
+        "price": "9000",
+        "image": ""
+      },
+      {
+        "name": "망고하이",
+        "price": "9000",
+        "image": ""
+      }
+    ],
+    "microReview": "",
+    "conveniences": [
+      "남/녀 화장실 구분",
+      "무선 인터넷",
+      "단체 이용 가능",
+      "주차",
+      "반려동물 동반"
+    ],
+    "roadGuide": "전주한옥마을에서 차로 약 5분 거리 입니다.\n\n대중교통 이용 시 752번 초록버스 색장동 버스정류장 입구 입니다",
+    "nearestSubway": null,
+    "seatInfo": [],
+    "blogReviews": [
+      {
+        "title": "전시장색장정미소 전주 이색카페, 쟈기랑 떠난 어린 시절 추억 여행 &quot;라떼는 말이야&quot;",
+        "url": "https://m.blog.naver.com/rosebay779_/224503160588",
+        "name": "로즈베이"
+      },
+      {
+        "title": "전주 지브리 감성 레트로 카페 색장정미소",
+        "url": "https://m.blog.naver.com/fuski/224479234419",
+        "name": "궁그밍의 어떤하루"
+      },
+      {
+        "title": "전주 색장정미소, 한옥 감성과 레트로 분위기가 매력적인 감성카페 ☕️",
+        "url": "https://m.blog.naver.com/mingming_love7/224499287197",
+        "name": "밍밍이의 Daily BITE & Trip"
+      }
+    ],
+    "reviewTotal": 660,
+    "imageReviewCount": 357,
+    "reviewThemes": [],
+    "visitorReviews": [
+      {
+        "body": "📍색장정미소\n\n•카페라떼 6,000원\n•이강조차 8,000원\n•가래떡 6,000원\n\n전부터 지브리 느낌의 카페라 가보고 싶었는데 비가 추적추적 오길래 엄마랑 시간보낼려고 방문했어요!\n내부 분위기가 고즈넉하니 옛날 골동품들도 많더라고요\n구경하는 재미도 있고 고양이도 있어서 진짜 너무 귀여워요ㅎㅎ\n차도 맛있고 가래떡도 엄청 많아서 배부르네요!\n힐링되는 찻집이",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDhfMTQ4/MDAxNzk2NzEwNjcwMzEy.ToRNhblVHGA_UqVEJ9ukZSd31r7iMRzWsz_oRnaD_4gg.8bJN3t5oSkdUhfvsahb33OZOP9KaSldRHs7KwhXLJd0g.JPEG/FB4DFF9A-64E7-44C2-B47D-76501D3139D0.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDhfMjY2/MDAxNzk2NzEwNjcwMzg0.C_k2diRI7n4oKDSsZqR_fRXmTjBeGG8CUDCgnwvN5Aog.jcgT2avh9l2QfVvZZAZtIsy2lwXOt6x0487klwUs4dwg.JPEG/C8F30D44-2D65-46D1-B43A-CB043565B13F.jpeg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDhfMjc4/MDAxNzk2NzEwNjcxMjUz.s5FZndJnAkV-9lzDhhSinEyf9oW_cHb9dGnfwZ33zzwg.tBrbKDUg03lXhIlA7CKk9P9XTQAjCloriKQvqWwYansg.JPEG/7E120B18-6222-4E01-B98B-A786265E350F.jpeg?type=w1500_60_sharpen"
+        ],
+        "author": "백잼"
+      },
+      {
+        "body": "전주가면 종종 들리는 곳\n상주하는 고양이도 너무 귀엽고\n전통차도 맛있고\n분위기도 좋음",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEyMDJfMjgg/MDAxNzk2MTM4NTU3NjEw.4JjuRDxC2BW9bthAmGesBUxDOa_mykS_dePqe2ThAN4g.5QMDPvwJa9M-V0s3rnGpEAYgcxPKvl015x1qFhlSwkEg.JPEG/20261125_150624.jpg.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "둥이집사"
+      },
+      {
+        "body": "독특한 분위기~사진은 멋있게~\n잘 마시고 왔어요",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDlfMjEw/MDAxNzk0MjI3MzgzNTkw.ed7EcOy5Wkylf2Y3P8vCJf7kQ35bkqSNlTaH8OTjLX0g.s9mEsngJrEApjm7zVqscp2uppurQ7inDzdWD-OPghU8g.JPEG/1000088668.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDlfODUg/MDAxNzk0MjI3Mzg0MDM2.1X-y3wms6mopTsrGbYXbKaTUygYFD5Z00gnkFqZPvRgg.DLQZUGLWSZISFTvuDtAL0EaVJFTpf-WarNwvG-1gQ5Ug.JPEG/1000088660.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjExMDlfMTM3/MDAxNzk0MjI3Mzg0MjY2.PCDtK7YS8r2aPcuZUMb1EuWd7Ewei7ZvKUCOf8lGduUg.gRtrSoYxvWuJW6MX6iiaSr3s_r69GppdJTtbuhAcZ-Qg.JPEG/1000088665.jpg?type=w1500_60_sharpen"
+        ],
+        "author": "are****"
+      },
+      {
+        "body": "맛있는 가래떡과 식혜조합 추천요\n사진찍기도 좋은 색장정미소",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjZfMjgw/MDAxNzkzMDA4ODE3MDQ2.9aNLzwjBMc8mgz0hsFxFzSSZSTguvYXCqp3V4R5rgHsg.O8zPAsdJ1y2Wx-kgixvIHINXKSG__VMK-e1vIbuTKssg.JPEG/20261026_183658.jpg.jpg?type=w1500_60_sharpen",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMjZfMjAg/MDAxNzkzMDA4ODE2NTUy.Ts99dtno04LfZW76vm-eKxoIHk8i7LlUMVcComAj3g4g.clJhwwFXWkymhYC7mcA8B2Xjl4OtgDpH8ulT7Ho_p4Eg.JPEG/video_thumbnail.jpg"
+        ],
+        "author": "칭칭나리"
+      },
+      {
+        "body": "너무 이색적이고 이쁜곳이예요! ㅎㅎ 고양이 토끼도 있고! 음료도 가래떡도 다 맛있어요! ㅎㅎ",
+        "images": [
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTdfMjI0/MDAxNzkyMjMwMjk4MTEz.GVzD0xIrbfBIcBbaC0crQcj2SMoO_MVuT11kEtgZxzMg.lnVmz0M1gZuU1U2kR63n_4hSOZ0peZ3eZkI4NVmkK0Eg.JPEG/066999BB-96CF-4398-9059-565BC279793C.jpeg",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTdfMjIy/MDAxNzkyMjMwMjk4MTQ0.LtEdrVOe-WrfWU3tkemFdHJnVAa7PANKOK-d-WoQ884g.MHjgfDDsYoM6bHwYIfceQgbF7_HklwLu0QHn67Io0s8g.JPEG/FECD3F7F-B253-43A4-9859-FD9E530D844E.jpeg",
+          "https://pup-review-phinf.pstatic.net/MjAyNjEwMTdfMTI3/MDAxNzkyMjMwMzA1MDkz.PS5eXzzo4LTnUFdUYkZpmHPm49qbi025g7cBvTxgTLQg._9YgxRm_rPs9h88NCOh4EKj-6lq_FUPsOmdw2p_laIsg.JPEG/AFB008D2-886B-49BC-AB9E-996B6315252B.jpeg"
+        ],
+        "author": "kim****"
       }
     ],
     "folderName": "카페 빵집"
